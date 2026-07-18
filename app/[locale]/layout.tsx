@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 
 import type { Metadata } from "next";
 
+import { Analytics } from "@vercel/analytics/next";
+
 import { fontLoew, fontArabic } from "@/shared/lib/fonts";
 
 import { Toaster } from "@/components/ui/toast";
@@ -145,6 +147,8 @@ export default async function LocaleLayout({ children, params }: Props) {
           </NextIntlClientProvider>
 
         </ThemeProvider>
+
+        <Analytics />
 
       </body>
 
