@@ -1,0 +1,134 @@
+{
+  "title": "Orders",
+  "subtitle": "Manage customer orders.",
+  "searchPlaceholder": "Search by order number, customer name, or phone...",
+  "filter": "Filter",
+  "export": "Export",
+  "noData": "—",
+  "emptyTitle": "You don't have any orders yet",
+  "emptyDescription": "When customers purchase from your store, their orders will appear here.",
+  "emptyAction": "Start selling products",
+  "emptyFilteredTitle": "No matching orders",
+  "emptyFilteredDescription": "Try adjusting your search or clearing filters.",
+  "status": {
+    "new": "New",
+    "confirmed": "Confirmed",
+    "preparing": "Preparing",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "returned": "Returned"
+  },
+  "payment": {
+    "cod": "Cash on delivery",
+    "cib": "CIB",
+    "edahabia": "Edahabia",
+    "bank_transfer": "Bank transfer"
+  },
+  "delivery": {
+    "yalidine": "Yalidine",
+    "zr_express": "ZR Express",
+    "maystro": "Maystro",
+    "north_delivery": "North Delivery",
+    "colis_express": "Colis Express",
+    "other": "Other"
+  },
+  "table": {
+    "orderNumber": "Order Number",
+    "customer": "Customer",
+    "phone": "Phone",
+    "province": "Province",
+    "products": "Products",
+    "total": "Total",
+    "payment": "Payment",
+    "status": "Status",
+    "createdAt": "Created At",
+    "actions": "Actions"
+  },
+  "filters": {
+    "status": "Status",
+    "dateRange": "Period",
+    "paymentMethod": "Payment Method",
+    "province": "Province",
+    "deliveryCompany": "Delivery Company",
+    "all": "All",
+    "clear": "Clear filters",
+    "date": {
+      "all": "All time",
+      "today": "Today",
+      "week": "This week",
+      "month": "This month"
+    }
+  },
+  "pagination": {
+    "showing": "Showing {from}–{to} of {total}",
+    "pageSize": "Per page",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "actions": {
+    "menu": "Order actions",
+    "view": "View",
+    "editStatus": "Edit Status",
+    "print": "Print",
+    "delete": "Delete"
+  },
+  "statusDialog": {
+    "title": "Update order status",
+    "description": "Choose a new status for order {orderNumber}.",
+    "close": "Close"
+  },
+  "deleteDialog": {
+    "title": "Delete order",
+    "description": "Are you sure you want to delete order {orderNumber}? This action cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "toasts": {
+    "statusUpdated": "Order status updated",
+    "deleted": "Order deleted"
+  },
+  "errors": {
+    "auth_required": "You must sign in",
+    "store_not_found": "Store not found",
+    "not_found": "Order not found",
+    "update_failed": "Could not update order",
+    "delete_failed": "Could not delete order",
+    "unknown": "An unexpected error occurred"
+  },
+  "detail": {
+    "fallbackTitle": "Order details",
+    "pageTitle": "Order {orderNumber}",
+    "orderLabel": "Order",
+    "back": "Back to orders",
+    "changeStatus": "Change status",
+    "timelineEmpty": "No order history yet.",
+    "timelineUser": "By {name}",
+    "timelineSystem": "System",
+    "sections": {
+      "orderInfo": "Order Information",
+      "customer": "Customer",
+      "products": "Products",
+      "summary": "Summary",
+      "timeline": "Timeline"
+    },
+    "fields": {
+      "orderNumber": "Order Number",
+      "date": "Date",
+      "status": "Status",
+      "paymentMethod": "Payment Method",
+      "customerName": "Customer Name",
+      "phone": "Phone",
+      "province": "Province",
+      "address": "Address",
+      "notes": "Notes",
+      "variant": "Variant",
+      "quantity": "Quantity",
+      "price": "Price",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "discount": "Discount",
+      "total": "Total"
+    }
+  }
+}

@@ -1,0 +1,230 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-loew);
+  --font-display: var(--font-loew);
+  --font-arabic: var(--font-cairo);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-success: var(--winmax-success);
+  --color-purple: var(--winmax-purple);
+  --color-amber: var(--winmax-amber);
+  --color-surface: var(--winmax-surface);
+  --color-surface-elevated: var(--winmax-surface-elevated);
+  --color-surface-blue: var(--winmax-surface-blue);
+  --color-gold-subtle: rgba(201, 169, 98, 0.35);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 16px);
+}
+
+/* WinMax — modern white SaaS (blue primary, semantic accents) */
+:root {
+  --radius: 0.875rem;
+
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172a;
+  --muted: #f8fafc;
+  --muted-foreground: #64748b;
+  --accent: #eff6ff;
+  --accent-foreground: #1d4ed8;
+  --destructive: #ef4444;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #2563eb;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #475569;
+  --sidebar-border: #e2e8f0;
+  --sidebar-accent: #f8fafc;
+  --sidebar-accent-foreground: #0f172a;
+
+  --winmax-blue: #2563eb;
+  --winmax-blue-light: #3b82f6;
+  --winmax-blue-soft: #eff6ff;
+  --winmax-success: #10b981;
+  --winmax-purple: #8b5cf6;
+  --winmax-amber: #f59e0b;
+  --winmax-surface: #f8fafc;
+  --winmax-surface-elevated: #ffffff;
+  --winmax-surface-blue: #f0f7ff;
+  --winmax-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.06);
+  --winmax-shadow-md: 0 4px 16px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+  --winmax-shadow-lg: 0 12px 40px -8px rgba(15, 23, 42, 0.1), 0 4px 12px -4px rgba(15, 23, 42, 0.05);
+  --winmax-shadow-blue: 0 8px 24px -4px rgba(37, 99, 235, 0.18);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    * {
+      outline-color: color-mix(in oklab, var(--ring) 50%, transparent);
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: var(--font-loew), system-ui, sans-serif;
+    line-height: 1.65;
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-cairo), var(--font-loew), system-ui, sans-serif;
+  }
+
+  [dir="rtl"] {
+    text-align: start;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+    line-height: 1.15;
+  }
+}
+
+@layer utilities {
+  .flip-rtl:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+    rotate: 180deg;
+  }
+
+  .font-display {
+    font-family: var(--font-loew), system-ui, sans-serif;
+  }
+
+  [dir="rtl"] .font-display {
+    font-family: var(--font-cairo), var(--font-loew), system-ui, sans-serif;
+  }
+
+  .shadow-soft {
+    box-shadow: var(--winmax-shadow);
+  }
+
+  .shadow-soft-md {
+    box-shadow: var(--winmax-shadow-md);
+  }
+
+  .shadow-soft-lg {
+    box-shadow: var(--winmax-shadow-lg);
+  }
+
+  .shadow-primary {
+    box-shadow: var(--winmax-shadow-blue);
+  }
+
+  .gradient-text {
+    color: var(--primary);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .winmax-card {
+    border-radius: var(--radius-2xl);
+    border: 1px solid var(--border);
+    background-color: var(--card);
+    box-shadow: var(--winmax-shadow-md);
+  }
+
+  .winmax-card-elevated {
+    border-radius: var(--radius-2xl);
+    border: 1px solid var(--border);
+    background-color: var(--card);
+    box-shadow: var(--winmax-shadow-lg);
+  }
+
+  .winmax-card-featured {
+    border-radius: var(--radius-2xl);
+    border: 1px solid var(--primary);
+    background-color: var(--card);
+    box-shadow: var(--winmax-shadow-blue);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .winmax-card-featured {
+      border-color: color-mix(in oklab, var(--primary) 20%, transparent);
+    }
+  }
+
+  .winmax-section {
+    padding-block: 5rem;
+  }
+
+  @media (min-width: 640px) {
+    .winmax-section {
+      padding-block: 7rem;
+    }
+  }
+
+  .winmax-container {
+    margin-inline: auto;
+    max-width: 80rem;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .winmax-container {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .winmax-container {
+      padding-inline: 2rem;
+    }
+  }
+
+  .winmax-surface-blue {
+    background-color: var(--winmax-surface-blue);
+  }
+}

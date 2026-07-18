@@ -1,0 +1,260 @@
+{
+  "panelLabel": "لوحة التاجر",
+  "searchPlaceholder": "ابحث في لوحة التحكم...",
+  "notifications": "الإشعارات",
+  "profile": "الملف الشخصي",
+  "viewStore": "عرض المتجر",
+  "noData": "—",
+  "comingSoon": "قريباً",
+  "navGroups": {
+    "main": "الرئيسية",
+    "growth": "النمو",
+    "store": "المتجر",
+    "settings": "الإعدادات"
+  },
+  "nav": {
+    "overview": "نظرة عامة",
+    "products": "المنتجات",
+    "orders": "الطلبات",
+    "customers": "العملاء",
+    "analytics": "التحليلات",
+    "marketing": "التسويق",
+    "discounts": "الخصومات",
+    "apps": "التطبيقات",
+    "themes": "القوالب",
+    "storeSettings": "إعدادات المتجر",
+    "accountSettings": "إعدادات الحساب"
+  },
+  "home": {
+    "welcome": "مرحباً بك في WinMax",
+    "title": "مرحباً بك في متجرك",
+    "subtitle": "ابدأ بإعداد متجرك وتابع أداء عملك من مكان واحد.",
+    "stats": {
+      "revenue": "الإيرادات",
+      "orders": "الطلبات",
+      "customers": "العملاء",
+      "conversion": "معدل التحويل"
+    },
+    "quickActions": {
+      "title": "إجراءات سريعة",
+      "addProduct": "إضافة منتج",
+      "viewOrders": "عرض الطلبات",
+      "customizeTheme": "تخصيص القالب",
+      "storeSettings": "إعدادات المتجر"
+    },
+    "onboarding": {
+      "title": "ابدأ بإعداد متجرك",
+      "description": "أكمل هذه الخطوات لإطلاق متجرك الأول.",
+      "addProduct": "أضف أول منتج",
+      "customizeTheme": "خصّص قالب المتجر",
+      "setupShipping": "إعداد الشحن",
+      "setupPayments": "إعداد الدفع",
+      "addLogo": "أضف شعار المتجر"
+    },
+    "recentOrders": {
+      "title": "آخر الطلبات",
+      "emptyTitle": "لا توجد طلبات بعد",
+      "emptyDescription": "ستظهر الطلبات الجديدة هنا فور استلامها.",
+      "viewAll": "عرض كل الطلبات"
+    },
+    "recentProducts": {
+      "title": "المنتجات",
+      "emptyTitle": "لا توجد منتجات بعد",
+      "emptyDescription": "أضف منتجك الأول لبدء البيع.",
+      "viewAll": "عرض كل المنتجات"
+    }
+  },
+  "products": {
+    "title": "المنتجات",
+    "subtitle": "أدر منتجات متجرك وأضف منتجات جديدة بسهولة.",
+    "addProduct": "إضافة منتج",
+    "searchPlaceholder": "ابحث عن منتج...",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "emptyTitle": "لا توجد منتجات",
+    "emptyDescription": "ابدأ بإضافة منتجك الأول. يمكنك إضافة الصور والأسعار والمخزون لاحقاً.",
+    "emptyAction": "إضافة منتج"
+  },
+  "orders": {
+    "title": "الطلبات",
+    "subtitle": "تابع طلبات العملاء وحدّث حالتها.",
+    "searchPlaceholder": "ابحث برقم الطلب أو اسم العميل...",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "emptyTitle": "لا توجد طلبات",
+    "emptyDescription": "عندما يشتري العملاء من متجرك، ستظهر طلباتهم هنا.",
+    "emptyAction": "عرض المتجر"
+  },
+  "customers": {
+    "title": "العملاء",
+    "subtitle": "تعرّف على عملائك وتابع تاريخ مشترياتهم.",
+    "searchPlaceholder": "ابحث بالاسم أو البريد...",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "emptyTitle": "لا يوجد عملاء",
+    "emptyDescription": "سيظهر العملاء هنا بعد أول عملية شراء من متجرك.",
+    "emptyAction": "مشاركة المتجر"
+  },
+  "analytics": {
+    "title": "التحليلات",
+    "subtitle": "تابع مبيعاتك وأداء متجرك.",
+    "stats": {
+      "revenue": "إجمالي الإيرادات",
+      "orders": "عدد الطلبات",
+      "visitors": "الزوار",
+      "conversion": "معدل التحويل"
+    },
+    "charts": {
+      "revenue": "الإيرادات",
+      "orders": "الطلبات",
+      "emptyTitle": "لا توجد بيانات بعد",
+      "emptyDescription": "ستظهر الرسوم البيانية عند بدء استلام الطلبات."
+    },
+    "topProducts": {
+      "title": "أفضل المنتجات",
+      "emptyTitle": "لا توجد بيانات",
+      "emptyDescription": "ستظهر المنتجات الأكثر مبيعاً هنا."
+    }
+  },
+  "marketing": {
+    "title": "التسويق",
+    "subtitle": "نمِّ متجرك بأدوات تسويق بسيطة وفعّالة.",
+    "discounts": {
+      "title": "الخصومات",
+      "description": "أنشئ أكواد خصم وعروضاً لعملائك."
+    },
+    "seo": {
+      "title": "تحسين محركات البحث",
+      "description": "حسّن ظهور متجرك في نتائج البحث."
+    },
+    "campaigns": {
+      "title": "الحملات",
+      "description": "أرسل رسائل ترويجية لعملائك."
+    }
+  },
+  "discounts": {
+    "title": "الخصومات",
+    "subtitle": "أنشئ أكواد خصم لجذب المزيد من العملاء.",
+    "createDiscount": "إنشاء خصم",
+    "searchPlaceholder": "ابحث عن كود خصم...",
+    "emptyTitle": "لا توجد خصومات",
+    "emptyDescription": "أنشئ كود خصم أول لتحفيز عملائك على الشراء.",
+    "emptyAction": "إنشاء خصم"
+  },
+  "apps": {
+    "title": "التطبيقات",
+    "subtitle": "وسّع إمكانيات متجرك بتطبيقات جاهزة.",
+    "browse": "استكشاف المتجر",
+    "installed": "التطبيقات المثبتة",
+    "available": "تطبيقات مقترحة",
+    "install": "تثبيت",
+    "emptyTitle": "لا توجد تطبيقات مثبتة",
+    "emptyDescription": "استكشف متجر التطبيقات لتوسيع متجرك.",
+    "emptyAction": "استكشاف التطبيقات",
+    "items": {
+      "shipping": {
+        "name": "الشحن السريع",
+        "description": "إدارة الشحن والتتبع بسهولة."
+      },
+      "sms": {
+        "name": "إشعارات SMS",
+        "description": "أرسل تحديثات الطلبات عبر الرسائل."
+      },
+      "reviews": {
+        "name": "تقييمات العملاء",
+        "description": "اجمع آراء العملاء في منتجاتك."
+      }
+    }
+  },
+  "themes": {
+    "title": "القوالب",
+    "subtitle": "اختر مظهراً يناسب علامتك التجارية.",
+    "customize": "تخصيص",
+    "preview": "معاينة",
+    "active": "نشط",
+    "free": "مجاني",
+    "items": {
+      "default": {
+        "name": "WinMax الافتراضي",
+        "description": "تصميم نظيف وعصري يناسب جميع المتاجر."
+      },
+      "minimal": {
+        "name": "WinMax البسيط",
+        "description": "تركيز على المنتجات بتصميم هادئ."
+      },
+      "bold": {
+        "name": "WinMax الجريء",
+        "description": "تصميم بصري قوي لعلامات مميزة."
+      }
+    }
+  },
+  "storeSettings": {
+    "title": "إعدادات المتجر",
+    "subtitle": "اضبط معلومات متجرك وطرق الدفع والشحن.",
+    "sections": {
+      "general": "عام",
+      "payments": "الدفع",
+      "shipping": "الشحن",
+      "notifications": "الإشعارات"
+    },
+    "general": {
+      "storeName": "اسم المتجر",
+      "storeNamePlaceholder": "مثال: متجر الأناقة",
+      "storeSlug": "رابط المتجر",
+      "contactEmail": "البريد الإلكتروني",
+      "contactEmailPlaceholder": "hello@example.com",
+      "contactPhone": "رقم الهاتف",
+      "contactPhonePlaceholder": "0555 00 00 00",
+      "wilaya": "الولاية",
+      "wilayaPlaceholder": "اختر الولاية"
+    },
+    "payments": {
+      "cod": "الدفع عند الاستلام",
+      "codDescription": "اسمح للعملاء بالدفع نقداً عند التسليم.",
+      "bankTransfer": "تحويل بنكي",
+      "bankTransferDescription": "عرض تفاصيل الحساب البنكي للعملاء."
+    },
+    "shipping": {
+      "flatRate": "سعر ثابت",
+      "flatRateDescription": "سعر شحن واحد لجميع الطلبات.",
+      "freeShipping": "شحن مجاني",
+      "freeShippingDescription": "شحن مجاني فوق حد معيّن."
+    },
+    "save": "حفظ التغييرات"
+  },
+  "accountSettings": {
+    "title": "إعدادات الحساب",
+    "subtitle": "أدر ملفك الشخصي وتفضيلات حسابك.",
+    "sections": {
+      "profile": "الملف الشخصي",
+      "security": "الأمان",
+      "preferences": "التفضيلات"
+    },
+    "profile": {
+      "fullName": "الاسم الكامل",
+      "fullNamePlaceholder": "اسمك الكامل",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "you@example.com",
+      "phone": "رقم الهاتف",
+      "phonePlaceholder": "0555 00 00 00"
+    },
+    "security": {
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "changePassword": "تغيير كلمة المرور"
+    },
+    "preferences": {
+      "language": "لغة لوحة التحكم",
+      "languageDescription": "اختر اللغة التي تفضلها في لوحة التحكم."
+    },
+    "save": "حفظ التغييرات"
+  },
+  "sidebarHint": {
+    "title": "WinMax AI",
+    "description": "مساعدك الذكي لإنشاء المنتجات، تحسين المبيعات، وتخصيص متجرك."
+  },
+  "aiAssistant": {
+    "cta": "اسأل WinMax AI"
+  }
+}

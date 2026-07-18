@@ -1,0 +1,57 @@
+{
+  "title": "Des tarifs simples et",
+  "titleHighlight": "transparents",
+  "description": "Choisissez le plan adapté à votre activité. Changez à tout moment. Tous les plans incluent 14 jours d'essai gratuit.",
+  "mostPopular": "Le plus populaire",
+  "period": "/mois",
+  "cta": {
+    "title": "Des questions ?",
+    "description": "Notre équipe est là pour vous aider à trouver le plan idéal.",
+    "primary": "Nous contacter",
+    "secondary": "Voir les fonctionnalités"
+  },
+  "plans": {
+    "starter": {
+      "name": "Starter",
+      "description": "Tout pour lancer votre première boutique.",
+      "price": "3 900 DA",
+      "cta": "Essai gratuit",
+      "features": {
+        "storefront": "Vitrine en ligne",
+        "products": "Produits illimités",
+        "analytics": "Analyses de base",
+        "support": "Support par e-mail",
+        "domain": "Domaine personnalisé",
+        "reports": "Rapports avancés"
+      }
+    },
+    "growth": {
+      "name": "Growth",
+      "description": "Pour les marques prêtes à scaler.",
+      "price": "9 900 DA",
+      "cta": "Essai gratuit",
+      "features": {
+        "starter": "Tout du Starter",
+        "domain": "Domaine personnalisé",
+        "analytics": "Analyses avancées",
+        "support": "Support prioritaire",
+        "multichannel": "Vente multicanal",
+        "api": "Accès API"
+      }
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "description": "Solutions sur mesure pour gros volumes.",
+      "price": "Sur devis",
+      "cta": "Contacter les ventes",
+      "features": {
+        "growth": "Tout du Growth",
+        "manager": "Account manager dédié",
+        "integrations": "Intégrations personnalisées",
+        "sla": "Garantie SLA",
+        "security": "Sécurité avancée",
+        "whitelabel": "Options white-label"
+      }
+    }
+  }
+}

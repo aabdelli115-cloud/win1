@@ -1,0 +1,57 @@
+{
+  "title": "Simple, transparent",
+  "titleHighlight": "pricing",
+  "description": "Choose the plan that fits your business. Upgrade or downgrade anytime. All plans include a 14-day free trial.",
+  "mostPopular": "Most popular",
+  "period": "/month",
+  "cta": {
+    "title": "Still have questions?",
+    "description": "Our team is here to help you find the perfect plan for your business.",
+    "primary": "Contact us",
+    "secondary": "View features"
+  },
+  "plans": {
+    "starter": {
+      "name": "Starter",
+      "description": "Everything you need to launch your first store.",
+      "price": "3,900 DA",
+      "cta": "Start trial",
+      "features": {
+        "storefront": "Online storefront",
+        "products": "Unlimited products",
+        "analytics": "Basic analytics",
+        "support": "Email support",
+        "domain": "Custom domain",
+        "reports": "Advanced reports"
+      }
+    },
+    "growth": {
+      "name": "Growth",
+      "description": "For brands ready to scale their commerce operations.",
+      "price": "9,900 DA",
+      "cta": "Start trial",
+      "features": {
+        "starter": "Everything in Starter",
+        "domain": "Custom domain",
+        "analytics": "Advanced analytics",
+        "support": "Priority support",
+        "multichannel": "Multi-channel selling",
+        "api": "API access"
+      }
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "description": "Tailored solutions for high-volume commerce.",
+      "price": "Custom",
+      "cta": "Contact sales",
+      "features": {
+        "growth": "Everything in Growth",
+        "manager": "Dedicated account manager",
+        "integrations": "Custom integrations",
+        "sla": "SLA guarantee",
+        "security": "Advanced security",
+        "whitelabel": "White-label options"
+      }
+    }
+  }
+}

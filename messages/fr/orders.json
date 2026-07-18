@@ -1,0 +1,134 @@
+{
+  "title": "Commandes",
+  "subtitle": "Gérez les commandes clients.",
+  "searchPlaceholder": "Rechercher par numéro, client ou téléphone...",
+  "filter": "Filtrer",
+  "export": "Exporter",
+  "noData": "—",
+  "emptyTitle": "Vous n'avez pas encore de commandes",
+  "emptyDescription": "Lorsque vos clients achètent, leurs commandes apparaîtront ici.",
+  "emptyAction": "Commencer à vendre",
+  "emptyFilteredTitle": "Aucune commande correspondante",
+  "emptyFilteredDescription": "Essayez d'ajuster la recherche ou de retirer les filtres.",
+  "status": {
+    "new": "Nouvelle",
+    "confirmed": "Confirmée",
+    "preparing": "En préparation",
+    "shipped": "Expédiée",
+    "delivered": "Livrée",
+    "cancelled": "Annulée",
+    "returned": "Retournée"
+  },
+  "payment": {
+    "cod": "Paiement à la livraison",
+    "cib": "CIB",
+    "edahabia": "Edahabia",
+    "bank_transfer": "Virement bancaire"
+  },
+  "delivery": {
+    "yalidine": "Yalidine",
+    "zr_express": "ZR Express",
+    "maystro": "Maystro",
+    "north_delivery": "North Delivery",
+    "colis_express": "Colis Express",
+    "other": "Autre"
+  },
+  "table": {
+    "orderNumber": "N° commande",
+    "customer": "Client",
+    "phone": "Téléphone",
+    "province": "Wilaya",
+    "products": "Produits",
+    "total": "Total",
+    "payment": "Paiement",
+    "status": "Statut",
+    "createdAt": "Créée le",
+    "actions": "Actions"
+  },
+  "filters": {
+    "status": "Statut",
+    "dateRange": "Période",
+    "paymentMethod": "Mode de paiement",
+    "province": "Wilaya",
+    "deliveryCompany": "Transporteur",
+    "all": "Tous",
+    "clear": "Effacer les filtres",
+    "date": {
+      "all": "Toute période",
+      "today": "Aujourd'hui",
+      "week": "Cette semaine",
+      "month": "Ce mois"
+    }
+  },
+  "pagination": {
+    "showing": "Affichage {from}–{to} sur {total}",
+    "pageSize": "Par page",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
+  "actions": {
+    "menu": "Actions commande",
+    "view": "Voir",
+    "editStatus": "Modifier le statut",
+    "print": "Imprimer",
+    "delete": "Supprimer"
+  },
+  "statusDialog": {
+    "title": "Modifier le statut",
+    "description": "Choisissez un nouveau statut pour la commande {orderNumber}.",
+    "close": "Fermer"
+  },
+  "deleteDialog": {
+    "title": "Supprimer la commande",
+    "description": "Voulez-vous vraiment supprimer la commande {orderNumber} ? Cette action est irréversible.",
+    "cancel": "Annuler",
+    "confirm": "Supprimer"
+  },
+  "toasts": {
+    "statusUpdated": "Statut mis à jour",
+    "deleted": "Commande supprimée"
+  },
+  "errors": {
+    "auth_required": "Connexion requise",
+    "store_not_found": "Boutique introuvable",
+    "not_found": "Commande introuvable",
+    "update_failed": "Échec de la mise à jour",
+    "delete_failed": "Échec de la suppression",
+    "unknown": "Une erreur inattendue s'est produite"
+  },
+  "detail": {
+    "fallbackTitle": "Détails de la commande",
+    "pageTitle": "Commande {orderNumber}",
+    "orderLabel": "Commande",
+    "back": "Retour aux commandes",
+    "changeStatus": "Changer le statut",
+    "timelineEmpty": "Aucun historique pour le moment.",
+    "timelineUser": "Par {name}",
+    "timelineSystem": "Système",
+    "sections": {
+      "orderInfo": "Informations commande",
+      "customer": "Client",
+      "products": "Produits",
+      "summary": "Récapitulatif",
+      "timeline": "Historique"
+    },
+    "fields": {
+      "orderNumber": "N° commande",
+      "date": "Date",
+      "status": "Statut",
+      "paymentMethod": "Mode de paiement",
+      "customerName": "Nom du client",
+      "phone": "Téléphone",
+      "province": "Wilaya",
+      "address": "Adresse",
+      "notes": "Notes",
+      "variant": "Variante",
+      "quantity": "Quantité",
+      "price": "Prix",
+      "subtotal": "Sous-total",
+      "shipping": "Livraison",
+      "discount": "Remise",
+      "total": "Total"
+    }
+  }
+}

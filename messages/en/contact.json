@@ -1,0 +1,31 @@
+{
+  "title": "Get in",
+  "titleHighlight": "touch",
+  "description": "Have a question or want to learn more? We'd love to hear from you.",
+  "form": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "firstNamePlaceholder": "John",
+    "lastNamePlaceholder": "Doe",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "How can we help?",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your project...",
+    "submit": "Send message",
+    "submitting": "Sending..."
+  },
+  "toast": {
+    "title": "Message sent!",
+    "description": "We'll get back to you as soon as possible."
+  },
+  "info": {
+    "email": "Email",
+    "emailValue": "hello@winmax.dz",
+    "phone": "Phone",
+    "phoneValue": "+213 000 000 000",
+    "office": "Office",
+    "officeValue": "Algiers, Algeria"
+  }
+}

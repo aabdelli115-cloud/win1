@@ -1,0 +1,17 @@
+{
+  "description": "La plateforme e-commerce moderne conçue pour la vitesse, l'échelle et des vitrines remarquables.",
+  "tagline": "Le commerce, sublimé.",
+  "product": "Produit",
+  "company": "Entreprise",
+  "legal": "Légal",
+  "links": {
+    "features": "Fonctionnalités",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "about": "À propos",
+    "careers": "Carrières",
+    "blog": "Blog",
+    "privacy": "Confidentialité",
+    "terms": "Conditions"
+  }
+}

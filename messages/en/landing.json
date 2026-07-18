@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "badge": "The modern commerce platform for Algeria",
+    "title": "Build a store people",
+    "titleHighlight": "trust instantly",
+    "description": "WinMax helps you launch, manage, and grow your online business with a clean, professional experience — no technical skills required.",
+    "primaryCta": "Start free trial",
+    "secondaryCta": "View pricing",
+    "footnote": "14-day free trial · No credit card · Cancel anytime",
+    "preview": {
+      "title": "Your store dashboard",
+      "subtitle": "Everything in one calm, clear workspace"
+    },
+    "cards": {
+      "sales": "Total sales",
+      "orders": "New orders",
+      "customers": "Customers"
+    },
+    "floating": {
+      "ai": "WinMax AI",
+      "ready": "Online 24/7",
+      "launch": "Go live",
+      "minutes": "In under 10 minutes"
+    }
+  },
+  "features": {
+    "title": "Everything to run",
+    "titleHighlight": "your commerce",
+    "description": "Purpose-built tools that feel simple on day one and powerful as you scale.",
+    "items": {
+      "store": {
+        "title": "Beautiful storefronts",
+        "description": "Launch a polished store with themes designed for conversion."
+      },
+      "speed": {
+        "title": "Fast by default",
+        "description": "Quick pages and a smooth checkout that keeps customers moving."
+      },
+      "mobile": {
+        "title": "Mobile-first",
+        "description": "Looks great on every phone — where most of your buyers are."
+      },
+      "analytics": {
+        "title": "Clear analytics",
+        "description": "See sales, orders, and customers without digging through spreadsheets."
+      },
+      "security": {
+        "title": "Secure infrastructure",
+        "description": "Enterprise-grade reliability for your business and customer data."
+      },
+      "global": {
+        "title": "Room to grow",
+        "description": "From first product to full catalog — WinMax scales with your ambition."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "description": "Three simple steps from signup to your first sale.",
+    "stepLabel": "Step {step}",
+    "steps": {
+      "signup": {
+        "title": "Create your account",
+        "description": "Sign up in minutes and get your merchant workspace instantly."
+      },
+      "customize": {
+        "title": "Customize your store",
+        "description": "Add products, choose a theme, and set up payments and shipping."
+      },
+      "launch": {
+        "title": "Launch and sell",
+        "description": "Share your store link and start receiving orders right away."
+      }
+    }
+  },
+  "benefits": {
+    "title": "Built to grow your business",
+    "description": "WinMax is designed for merchants who want clarity, speed, and confidence — not complexity.",
+    "highlights": {
+      "speed": "Launch faster with guided setup and smart defaults.",
+      "conversion": "Convert more visitors with a clean, trustworthy storefront."
+    },
+    "items": {
+      "speed": {
+        "title": "Save time",
+        "description": "Automate repetitive tasks and focus on products and customers."
+      },
+      "conversion": {
+        "title": "Increase sales",
+        "description": "Professional design and optimized checkout drive more completed orders."
+      },
+      "support": {
+        "title": "Local support",
+        "description": "A team that understands Algerian merchants — in Arabic and French."
+      },
+      "growth": {
+        "title": "Scale confidently",
+        "description": "Analytics and AI insights help you make smarter business decisions."
+      }
+    }
+  },
+  "ai": {
+    "badge": "WinMax AI",
+    "title": "AI that helps you",
+    "titleHighlight": "sell smarter",
+    "description": "Your built-in commerce assistant for product copy, pricing ideas, customer replies, and growth insights.",
+    "features": {
+      "descriptions": "Write product descriptions that convert",
+      "pricing": "Get smart pricing suggestions",
+      "support": "Draft replies to customer questions",
+      "insights": "Spot opportunities in your sales data"
+    },
+    "cta": "Try WinMax AI free",
+    "assistant": {
+      "name": "WinMax AI",
+      "role": "Your commerce co-pilot",
+      "prompt": "Write a compelling description for my new product…",
+      "responseLabel": "Suggested copy",
+      "response": "A clear, benefit-led description ready to publish — optimized for trust and conversion."
+    }
+  },
+  "testimonials": {
+    "title": "Merchants love WinMax",
+    "description": "Real stories from businesses growing with WinMax across Algeria.",
+    "items": {
+      "one": {
+        "quote": "We launched in a single afternoon. The dashboard is clean and my customers trust the store immediately.",
+        "initials": "MB",
+        "name": "Mohamed Benali",
+        "role": "Fashion brand — Algiers"
+      },
+      "two": {
+        "quote": "WinMax AI saves me hours every week. It feels like having a marketing assistant on my team.",
+        "initials": "SK",
+        "name": "Sarah Khelifi",
+        "role": "Beauty store — Oran"
+      },
+      "three": {
+        "quote": "Finally a platform that looks global but understands our market. Setup was simple and support was fast.",
+        "initials": "YM",
+        "name": "Yassine Merabet",
+        "role": "Electronics — Constantine"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Simple, honest pricing",
+    "description": "Start free. Upgrade when you're ready. All plans include a 14-day trial."
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "description": "Everything you need to know before getting started.",
+    "items": {
+      "trial": {
+        "question": "Is the trial really free?",
+        "answer": "Yes — 14 days, no credit card. Explore every feature and cancel anytime."
+      },
+      "payments": {
+        "question": "Which payment methods are supported?",
+        "answer": "Cash on delivery and bank transfer today. More local methods are coming soon."
+      },
+      "shipping": {
+        "question": "Can I configure shipping for all wilayas?",
+        "answer": "Yes. Set zones, rates, and delivery rules that match how you operate."
+      },
+      "support": {
+        "question": "What support do you offer?",
+        "answer": "Email and chat support in Arabic and French, with guides to help you launch fast."
+      },
+      "migration": {
+        "question": "Can I move from another platform?",
+        "answer": "Our team can help migrate products and basic store data when you're ready."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to launch your store?",
+    "description": "Join merchants building on WinMax. Start your free trial today.",
+    "primary": "Get started free",
+    "secondary": "Talk to sales"
+  }
+}

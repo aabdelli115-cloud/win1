@@ -1,0 +1,49 @@
+{
+  "title": "Fonctionnalités puissantes,",
+  "titleHighlight": "exécution élégante",
+  "description": "Tous les outils pour créer, gérer et développer votre boutique — sans complexité.",
+  "items": {
+    "performance": {
+      "title": "Performance fulgurante",
+      "description": "Vitrines optimisées qui se chargent instantanément et convertissent mieux."
+    },
+    "themes": {
+      "title": "Thèmes premium",
+      "description": "Des designs luxueux et personnalisables pour distinguer votre marque."
+    },
+    "commerce": {
+      "title": "Commerce local et global",
+      "description": "Multi-devises, multilingue et paiements régionaux intégrés."
+    },
+    "security": {
+      "title": "Sécurité entreprise",
+      "description": "Chiffrement et conformité pour protéger votre activité."
+    },
+    "analytics": {
+      "title": "Analyses intelligentes",
+      "description": "Des insights actionnables pour comprendre vos clients et croître."
+    },
+    "support": {
+      "title": "Support dédié",
+      "description": "Une assistance experte du lancement à la montée en charge."
+    }
+  },
+  "capabilities": {
+    "builder": {
+      "title": "Constructeur de boutique",
+      "desc": "Personnalisez votre vitrine facilement avec des thèmes premium."
+    },
+    "payments": {
+      "title": "Paiements",
+      "desc": "Acceptez les principaux moyens de paiement avec un checkout fluide."
+    },
+    "inventory": {
+      "title": "Stock",
+      "desc": "Gestion des stocks en temps réel sur tous les canaux."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "desc": "SEO intégré, e-mails et outils de remises."
+    }
+  }
+}

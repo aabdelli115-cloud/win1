@@ -1,0 +1,47 @@
+{
+  "home": {
+    "title": "WinMax",
+    "description": "منصة التجارة الإلكترونية الحديثة للسوق الجزائري — سريعة، أنيقة، وقابلة للتوسع."
+  },
+  "pricing": {
+    "title": "الأسعار",
+    "description": "أسعار بسيطة وشفافة لكل مرحلة من مراحل نموّ عملك."
+  },
+  "features": {
+    "title": "الميزات",
+    "description": "اكتشف الأدوات القوية التي تجعل WinMax منصة التجارة المفضلة."
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "description": "تواصل مع فريق WinMax."
+  },
+  "login": {
+    "title": "تسجيل الدخول"
+  },
+  "register": {
+    "title": "إنشاء حساب"
+  },
+  "forgotPassword": {
+    "title": "استعادة كلمة المرور"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "products": "المنتجات",
+    "orders": "الطلبات",
+    "customers": "العملاء",
+    "analytics": "التحليلات",
+    "marketing": "التسويق",
+    "discounts": "الخصومات",
+    "apps": "التطبيقات",
+    "themes": "القوالب",
+    "storeSettings": "إعدادات المتجر",
+    "accountSettings": "إعدادات الحساب"
+  },
+  "admin": {
+    "title": "الإدارة"
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة"
+  },
+  "template": "%s | WinMax"
+}

@@ -1,0 +1,134 @@
+{
+  "title": "الطلبات",
+  "subtitle": "إدارة طلبات العملاء.",
+  "searchPlaceholder": "ابحث برقم الطلب، اسم العميل أو رقم الهاتف...",
+  "filter": "تصفية",
+  "export": "تصدير",
+  "noData": "—",
+  "emptyTitle": "ليس لديك أي طلبات بعد",
+  "emptyDescription": "عندما يشتري العملاء من متجرك، ستظهر طلباتهم هنا.",
+  "emptyAction": "ابدأ ببيع المنتجات",
+  "emptyFilteredTitle": "لا توجد طلبات مطابقة",
+  "emptyFilteredDescription": "جرّب تعديل البحث أو إزالة عوامل التصفية.",
+  "status": {
+    "new": "جديد",
+    "confirmed": "مؤكد",
+    "preparing": "قيد التحضير",
+    "shipped": "تم الشحن",
+    "delivered": "تم التسليم",
+    "cancelled": "ملغى",
+    "returned": "مرتجع"
+  },
+  "payment": {
+    "cod": "الدفع عند الاستلام",
+    "cib": "CIB",
+    "edahabia": "Edahabia",
+    "bank_transfer": "تحويل بنكي"
+  },
+  "delivery": {
+    "yalidine": "Yalidine",
+    "zr_express": "ZR Express",
+    "maystro": "Maystro",
+    "north_delivery": "North Delivery",
+    "colis_express": "Colis Express",
+    "other": "أخرى"
+  },
+  "table": {
+    "orderNumber": "رقم الطلب",
+    "customer": "العميل",
+    "phone": "الهاتف",
+    "province": "الولاية",
+    "products": "المنتجات",
+    "total": "الإجمالي",
+    "payment": "الدفع",
+    "status": "الحالة",
+    "createdAt": "تاريخ الإنشاء",
+    "actions": "إجراءات"
+  },
+  "filters": {
+    "status": "الحالة",
+    "dateRange": "الفترة",
+    "paymentMethod": "طريقة الدفع",
+    "province": "الولاية",
+    "deliveryCompany": "شركة التوصيل",
+    "all": "الكل",
+    "clear": "مسح التصفية",
+    "date": {
+      "all": "كل الفترات",
+      "today": "اليوم",
+      "week": "هذا الأسبوع",
+      "month": "هذا الشهر"
+    }
+  },
+  "pagination": {
+    "showing": "عرض {from}–{to} من {total}",
+    "pageSize": "لكل صفحة",
+    "prev": "السابق",
+    "next": "التالي"
+  },
+  "actions": {
+    "menu": "إجراءات الطلب",
+    "view": "عرض",
+    "editStatus": "تعديل الحالة",
+    "print": "طباعة",
+    "delete": "حذف"
+  },
+  "statusDialog": {
+    "title": "تعديل حالة الطلب",
+    "description": "اختر الحالة الجديدة للطلب {orderNumber}.",
+    "close": "إغلاق"
+  },
+  "deleteDialog": {
+    "title": "حذف الطلب",
+    "description": "هل أنت متأكد من حذف الطلب {orderNumber}؟ لا يمكن التراجع عن هذا الإجراء.",
+    "cancel": "إلغاء",
+    "confirm": "حذف"
+  },
+  "toasts": {
+    "statusUpdated": "تم تحديث حالة الطلب",
+    "deleted": "تم حذف الطلب"
+  },
+  "errors": {
+    "auth_required": "يجب تسجيل الدخول",
+    "store_not_found": "المتجر غير موجود",
+    "not_found": "الطلب غير موجود",
+    "update_failed": "تعذّر تحديث الطلب",
+    "delete_failed": "تعذّر حذف الطلب",
+    "unknown": "حدث خطأ غير متوقع"
+  },
+  "detail": {
+    "fallbackTitle": "تفاصيل الطلب",
+    "pageTitle": "طلب {orderNumber}",
+    "orderLabel": "طلب",
+    "back": "العودة إلى الطلبات",
+    "changeStatus": "تغيير الحالة",
+    "timelineEmpty": "لا يوجد سجل للطلب بعد.",
+    "timelineUser": "بواسطة {name}",
+    "timelineSystem": "النظام",
+    "sections": {
+      "orderInfo": "معلومات الطلب",
+      "customer": "العميل",
+      "products": "المنتجات",
+      "summary": "الملخص",
+      "timeline": "السجل"
+    },
+    "fields": {
+      "orderNumber": "رقم الطلب",
+      "date": "التاريخ",
+      "status": "الحالة",
+      "paymentMethod": "طريقة الدفع",
+      "customerName": "اسم العميل",
+      "phone": "الهاتف",
+      "province": "الولاية",
+      "address": "العنوان",
+      "notes": "ملاحظات",
+      "variant": "المتغير",
+      "quantity": "الكمية",
+      "price": "السعر",
+      "subtotal": "المجموع الفرعي",
+      "shipping": "الشحن",
+      "discount": "الخصم",
+      "total": "الإجمالي"
+    }
+  }
+}

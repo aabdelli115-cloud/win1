@@ -1,0 +1,31 @@
+{
+  "title": "تواصل",
+  "titleHighlight": "معنا",
+  "description": "لديك سؤال أو تريد معرفة المزيد؟ يسعدنا سماعك.",
+  "form": {
+    "firstName": "الاسم",
+    "lastName": "اللقب",
+    "firstNamePlaceholder": "محمد",
+    "lastNamePlaceholder": "بن علي",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "you@company.com",
+    "subject": "الموضوع",
+    "subjectPlaceholder": "كيف يمكننا مساعدتك؟",
+    "message": "الرسالة",
+    "messagePlaceholder": "أخبرنا عن مشروعك...",
+    "submit": "إرسال الرسالة",
+    "submitting": "جاري الإرسال..."
+  },
+  "toast": {
+    "title": "تم إرسال الرسالة!",
+    "description": "سنعود إليك في أقرب وقت ممكن."
+  },
+  "info": {
+    "email": "البريد الإلكتروني",
+    "emailValue": "hello@winmax.dz",
+    "phone": "الهاتف",
+    "phoneValue": "+213 000 000 000",
+    "office": "المكتب",
+    "officeValue": "الجزائر العاصمة، الجزائر"
+  }
+}

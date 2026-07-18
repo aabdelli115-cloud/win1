@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Créer votre boutique",
+    "description": "Lancez votre boutique en ligne avec WinMax en moins d'une minute."
+  },
+  "progress": {
+    "label": "Étape {current} sur {total}"
+  },
+  "welcome": {
+    "headline": "Bienvenue sur WinMax",
+    "subtitle": "Nous créons votre boutique en moins d'une minute.",
+    "cta": "Commencer",
+    "assistantHint": "Votre assistant intelligent est prêt"
+  },
+  "category": {
+    "title": "Que vendez-vous ?",
+    "subtitle": "Choisissez une catégorie — modifiable plus tard.",
+    "continue": "Continuer",
+    "items": {
+      "electronics": "Électronique",
+      "fashion": "Mode",
+      "home": "Maison & cuisine",
+      "beauty": "Beauté",
+      "baby": "Mère & bébé",
+      "auto": "Automobile",
+      "general": "Produits variés",
+      "other": "Autre"
+    }
+  },
+  "name": {
+    "title": "Quel est le nom de votre boutique ?",
+    "subtitle": "Choisissez un nom qui reflète votre marque.",
+    "placeholder": "Ex. Smartix",
+    "continue": "Continuer",
+    "suggestMore": "✨ Suggérer d'autres noms",
+    "aiHint": "Suggestions intelligentes selon votre catégorie"
+  },
+  "personality": {
+    "title": "Choisissez la personnalité de votre boutique",
+    "subtitle": "Nous adaptons l'expérience visuelle à votre style.",
+    "continue": "Continuer",
+    "items": {
+      "simple": {
+        "label": "Simple",
+        "description": "Propre, calme et clair"
+      },
+      "luxury": {
+        "label": "Luxe",
+        "description": "Élégant, premium et distinctif"
+      },
+      "modern": {
+        "label": "Moderne",
+        "description": "Contemporain, tech et dynamique"
+      },
+      "bold": {
+        "label": "Audacieux",
+        "description": "Vif, coloré et mémorable"
+      }
+    }
+  },
+  "logo": {
+    "title": "Avez-vous un logo ?",
+    "subtitle": "Ajoutez-le maintenant ou plus tard.",
+    "continue": "Continuer",
+    "options": {
+      "upload_later": {
+        "label": "Oui, je l'ajouterai plus tard",
+        "description": "Commencez maintenant depuis le tableau de bord"
+      },
+      "ai_generate": {
+        "label": "Créer un logo avec l'IA",
+        "description": "Nous vous aiderons à en concevoir un plus tard"
+      }
+    }
+  },
+  "building": {
+    "title": "🤖 Création de votre boutique...",
+    "subtitle": "WinMax prépare tout pour vous",
+    "tasks": {
+      "identity": "Création de l'identité visuelle",
+      "colors": "Sélection des couleurs",
+      "homepage": "Préparation de la page d'accueil",
+      "productPage": "Configuration de la page produit",
+      "dashboard": "Préparation du tableau de bord",
+      "store": "Création de la boutique"
+    }
+  },
+  "success": {
+    "headline": "🎉 Votre boutique est prête",
+    "subtitle": "Votre boutique est en ligne — commencez à vendre.",
+    "storeName": "Nom de la boutique",
+    "storeUrl": "URL de la boutique",
+    "currentPlan": "Forfait actuel",
+    "plans": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "enterprise": "Enterprise"
+    },
+    "enterDashboard": "Accéder au tableau de bord",
+    "visitStore": "Visiter la boutique"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue. Réessayez."
+  }
+}

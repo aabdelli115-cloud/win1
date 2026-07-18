@@ -1,0 +1,52 @@
+{
+  "form": {
+    "badge": "Complete your order",
+    "title": "Order now",
+    "subtitle": "Fill in your information and we will contact you shortly to confirm your order.",
+    "customerName": "Customer Name",
+    "customerNamePlaceholder": "Enter your full name",
+    "phone": "Phone Number",
+    "phonePlaceholder": "0550XXXXXX",
+    "province": "Province",
+    "provincePlaceholder": "Select province",
+    "municipality": "Municipality",
+    "municipalityPlaceholder": "Select municipality",
+    "searchPlaceholder": "Search...",
+    "noResults": "No results found",
+    "quantity": "Quantity",
+    "increaseQuantity": "Increase quantity",
+    "decreaseQuantity": "Decrease quantity",
+    "submit": "Confirm Order",
+    "processing": "Processing..."
+  },
+  "summary": {
+    "productPrice": "Product Price",
+    "shipping": "Shipping",
+    "discount": "Discount",
+    "total": "Total",
+    "free": "Free"
+  },
+  "trust": {
+    "cod": "Cash on Delivery",
+    "delivery": "Fast Delivery",
+    "privacy": "Your information is protected"
+  },
+  "variants": {
+    "size": "Size",
+    "color": "Color",
+    "material": "Material"
+  },
+  "success": {
+    "title": "Your order has been received successfully",
+    "message": "Our team will contact you shortly to confirm your order.",
+    "continue": "Continue Shopping"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalid": "Invalid value",
+    "store_unavailable": "This store is currently unavailable",
+    "product_unavailable": "This product is unavailable",
+    "create_failed": "Could not place your order. Please try again.",
+    "validation_failed": "Please check the form fields"
+  }
+}

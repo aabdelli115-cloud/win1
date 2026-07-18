@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Create your store",
+    "description": "Launch your online store with WinMax in under a minute."
+  },
+  "progress": {
+    "label": "Step {current} of {total}"
+  },
+  "welcome": {
+    "headline": "Welcome to WinMax",
+    "subtitle": "We'll create your store in under a minute.",
+    "cta": "Get started",
+    "assistantHint": "Your intelligent assistant is ready"
+  },
+  "category": {
+    "title": "What will you sell?",
+    "subtitle": "Pick one category — you can change it later.",
+    "continue": "Continue",
+    "items": {
+      "electronics": "Electronics",
+      "fashion": "Fashion",
+      "home": "Home & kitchen",
+      "beauty": "Beauty",
+      "baby": "Mother & baby",
+      "auto": "Automotive",
+      "general": "General products",
+      "other": "Other"
+    }
+  },
+  "name": {
+    "title": "What's your store name?",
+    "subtitle": "Choose a name that reflects your brand.",
+    "placeholder": "e.g. Smartix",
+    "continue": "Continue",
+    "suggestMore": "✨ Suggest new names",
+    "aiHint": "Smart suggestions based on your category"
+  },
+  "personality": {
+    "title": "Choose your store personality",
+    "subtitle": "We tailor the visual experience to your style.",
+    "continue": "Continue",
+    "items": {
+      "simple": {
+        "label": "Simple",
+        "description": "Clean, calm, and clear"
+      },
+      "luxury": {
+        "label": "Luxury",
+        "description": "Elegant, premium, and refined"
+      },
+      "modern": {
+        "label": "Modern",
+        "description": "Contemporary, tech-forward, fresh"
+      },
+      "bold": {
+        "label": "Bold",
+        "description": "Vivid, colorful, and striking"
+      }
+    }
+  },
+  "logo": {
+    "title": "Do you have a logo?",
+    "subtitle": "Add it now or come back to it later.",
+    "continue": "Continue",
+    "options": {
+      "upload_later": {
+        "label": "Yes, I'll upload it later",
+        "description": "Start now and add your logo from the dashboard"
+      },
+      "ai_generate": {
+        "label": "Generate a logo with AI",
+        "description": "We'll help you design one later"
+      }
+    }
+  },
+  "building": {
+    "title": "🤖 Building your store...",
+    "subtitle": "WinMax is setting everything up for you",
+    "tasks": {
+      "identity": "Creating visual identity",
+      "colors": "Choosing colors",
+      "homepage": "Preparing homepage",
+      "productPage": "Setting up product page",
+      "dashboard": "Preparing dashboard",
+      "store": "Creating your store"
+    }
+  },
+  "success": {
+    "headline": "🎉 Your store is ready",
+    "subtitle": "Your store is live — start selling now.",
+    "storeName": "Store name",
+    "storeUrl": "Store URL",
+    "currentPlan": "Current plan",
+    "plans": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "enterprise": "Enterprise"
+    },
+    "enterDashboard": "Go to dashboard",
+    "visitStore": "Visit store"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again."
+  }
+}

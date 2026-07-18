@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "WinMax",
+    "description": "La plateforme e-commerce moderne pour le marché algérien — rapide, élégante et scalable."
+  },
+  "pricing": {
+    "title": "Tarifs",
+    "description": "Des tarifs simples et transparents pour chaque étape de votre croissance."
+  },
+  "features": {
+    "title": "Fonctionnalités",
+    "description": "Découvrez les outils puissants qui font de WinMax la plateforme de commerce de référence."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Contactez l'équipe WinMax."
+  },
+  "login": { "title": "Connexion" },
+  "register": { "title": "Créer un compte" },
+  "forgotPassword": { "title": "Mot de passe oublié" },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "products": "Produits",
+    "orders": "Commandes",
+    "customers": "Clients",
+    "analytics": "Analytiques",
+    "marketing": "Marketing",
+    "discounts": "Remises",
+    "apps": "Applications",
+    "themes": "Thèmes",
+    "storeSettings": "Paramètres boutique",
+    "accountSettings": "Paramètres compte"
+  },
+  "admin": { "title": "Administration" },
+  "notFound": { "title": "Page introuvable" },
+  "template": "%s | WinMax"
+}

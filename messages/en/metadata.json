@@ -1,0 +1,37 @@
+{
+  "home": {
+    "title": "WinMax",
+    "description": "The modern ecommerce platform for the Algerian market — fast, elegant, and scalable."
+  },
+  "pricing": {
+    "title": "Pricing",
+    "description": "Simple, transparent pricing for every stage of your business."
+  },
+  "features": {
+    "title": "Features",
+    "description": "Discover the powerful tools that make WinMax the commerce platform of choice."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Get in touch with the WinMax team."
+  },
+  "login": { "title": "Sign in" },
+  "register": { "title": "Create account" },
+  "forgotPassword": { "title": "Forgot password" },
+  "dashboard": {
+    "title": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "customers": "Customers",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "discounts": "Discounts",
+    "apps": "Applications",
+    "themes": "Themes",
+    "storeSettings": "Store settings",
+    "accountSettings": "Account settings"
+  },
+  "admin": { "title": "Admin" },
+  "notFound": { "title": "Page not found" },
+  "template": "%s | WinMax"
+}

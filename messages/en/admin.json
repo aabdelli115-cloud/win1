@@ -1,0 +1,15 @@
+{
+  "title": "Admin",
+  "subtitle": "Platform administration overview.",
+  "panelLabel": "Admin panel",
+  "emptyTitle": "Admin panel coming soon",
+  "emptyDescription": "The admin dashboard is prepared and ready for implementation. Connect your backend to manage stores and users.",
+  "emptyAction": "Back to home",
+  "nav": {
+    "overview": "Overview",
+    "stores": "Stores",
+    "users": "Users",
+    "billing": "Billing",
+    "system": "System"
+  }
+}

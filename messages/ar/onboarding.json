@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "إنشاء متجرك",
+    "description": "أنشئ متجرك الإلكتروني مع WinMax في أقل من دقيقة."
+  },
+  "progress": {
+    "label": "الخطوة {current} من {total}"
+  },
+  "welcome": {
+    "headline": "مرحبًا بك في WinMax",
+    "subtitle": "سننشئ متجرك في أقل من دقيقة.",
+    "cta": "ابدأ الآن",
+    "assistantHint": "مساعدك الذكي جاهز للبدء"
+  },
+  "category": {
+    "title": "ماذا ستبيع؟",
+    "subtitle": "اختر فئة واحدة — يمكنك تغييرها لاحقًا.",
+    "continue": "متابعة",
+    "items": {
+      "electronics": "إلكترونيات",
+      "fashion": "ملابس",
+      "home": "المنزل والمطبخ",
+      "beauty": "التجميل",
+      "baby": "الأم والطفل",
+      "auto": "السيارات",
+      "general": "منتجات متنوعة",
+      "other": "أخرى"
+    }
+  },
+  "name": {
+    "title": "ما اسم متجرك؟",
+    "subtitle": "اختر اسمًا يعكس هوية علامتك.",
+    "placeholder": "مثال: Smartix",
+    "continue": "متابعة",
+    "suggestMore": "✨ اقترح أسماء جديدة",
+    "aiHint": "اقتراحات ذكية بناءً على فئتك"
+  },
+  "personality": {
+    "title": "اختر شخصية متجرك",
+    "subtitle": "نصمّم تجربة بصرية تناسب أسلوبك.",
+    "continue": "متابعة",
+    "items": {
+      "simple": {
+        "label": "بسيط",
+        "description": "نظيف، هادئ، وواضح"
+      },
+      "luxury": {
+        "label": "فاخر",
+        "description": "أناقة، فخامة، وتميّز"
+      },
+      "modern": {
+        "label": "عصري",
+        "description": "حديث، تقني، ومتجدد"
+      },
+      "bold": {
+        "label": "جريء",
+        "description": "حيوي، ملون، وجذاب"
+      }
+    }
+  },
+  "logo": {
+    "title": "هل لديك شعار؟",
+    "subtitle": "يمكنك إضافة الشعار الآن أو لاحقًا.",
+    "continue": "متابعة",
+    "options": {
+      "upload_later": {
+        "label": "نعم، سأرفعه لاحقًا",
+        "description": "ابدأ الآن وأضف شعارك من لوحة التحكم"
+      },
+      "ai_generate": {
+        "label": "أنشئ شعارًا بالذكاء الاصطناعي",
+        "description": "سنساعدك في تصميم شعار لاحقًا"
+      }
+    }
+  },
+  "building": {
+    "title": "🤖 جاري إنشاء متجرك...",
+    "subtitle": "WinMax يجهّز كل شيء لك",
+    "tasks": {
+      "identity": "إنشاء الهوية البصرية",
+      "colors": "اختيار الألوان",
+      "homepage": "تجهيز الصفحة الرئيسية",
+      "productPage": "إعداد صفحة المنتج",
+      "dashboard": "تجهيز لوحة التحكم",
+      "store": "إنشاء المتجر"
+    }
+  },
+  "success": {
+    "headline": "🎉 تم إنشاء متجرك بنجاح",
+    "subtitle": "متجرك جاهز — ابدأ البيع الآن.",
+    "storeName": "اسم المتجر",
+    "storeUrl": "رابط المتجر",
+    "currentPlan": "الباقة الحالية",
+    "plans": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "enterprise": "Enterprise"
+    },
+    "enterDashboard": "دخول لوحة التحكم",
+    "visitStore": "زيارة المتجر"
+  },
+  "errors": {
+    "generic": "حدث خطأ. حاول مرة أخرى."
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "panelLabel": "Panneau marchand",
+  "searchPlaceholder": "Rechercher dans le tableau de bord...",
+  "notifications": "Notifications",
+  "profile": "Profil",
+  "viewStore": "Voir la boutique",
+  "noData": "—",
+  "comingSoon": "Bientôt",
+  "navGroups": {
+    "main": "Principal",
+    "growth": "Croissance",
+    "store": "Boutique",
+    "settings": "Paramètres"
+  },
+  "nav": {
+    "overview": "Aperçu",
+    "products": "Produits",
+    "orders": "Commandes",
+    "customers": "Clients",
+    "analytics": "Analytiques",
+    "marketing": "Marketing",
+    "discounts": "Remises",
+    "apps": "Applications",
+    "themes": "Thèmes",
+    "storeSettings": "Paramètres boutique",
+    "accountSettings": "Paramètres compte"
+  },
+  "home": {
+    "welcome": "Bienvenue sur WinMax",
+    "title": "Bienvenue dans votre boutique",
+    "subtitle": "Configurez votre boutique et suivez vos performances en un seul endroit.",
+    "stats": {
+      "revenue": "Revenus",
+      "orders": "Commandes",
+      "customers": "Clients",
+      "conversion": "Taux de conversion"
+    },
+    "quickActions": {
+      "title": "Actions rapides",
+      "addProduct": "Ajouter un produit",
+      "viewOrders": "Voir les commandes",
+      "customizeTheme": "Personnaliser le thème",
+      "storeSettings": "Paramètres boutique"
+    },
+    "onboarding": {
+      "title": "Préparez votre boutique",
+      "description": "Complétez ces étapes pour lancer votre première boutique.",
+      "addProduct": "Ajoutez votre premier produit",
+      "customizeTheme": "Personnalisez le thème",
+      "setupShipping": "Configurer la livraison",
+      "setupPayments": "Configurer les paiements",
+      "addLogo": "Ajoutez le logo"
+    },
+    "recentOrders": {
+      "title": "Commandes récentes",
+      "emptyTitle": "Aucune commande",
+      "emptyDescription": "Les nouvelles commandes apparaîtront ici dès leur réception.",
+      "viewAll": "Voir toutes les commandes"
+    },
+    "recentProducts": {
+      "title": "Produits",
+      "emptyTitle": "Aucun produit",
+      "emptyDescription": "Ajoutez votre premier produit pour commencer à vendre.",
+      "viewAll": "Voir tous les produits"
+    }
+  },
+  "products": {
+    "title": "Produits",
+    "subtitle": "Gérez votre catalogue et ajoutez facilement de nouveaux produits.",
+    "addProduct": "Ajouter un produit",
+    "searchPlaceholder": "Rechercher un produit...",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "emptyTitle": "Aucun produit",
+    "emptyDescription": "Commencez par ajouter votre premier produit. Images, prix et stock viendront ensuite.",
+    "emptyAction": "Ajouter un produit"
+  },
+  "orders": {
+    "title": "Commandes",
+    "subtitle": "Suivez les commandes clients et mettez à jour leur statut.",
+    "searchPlaceholder": "Rechercher par numéro ou client...",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "emptyTitle": "Aucune commande",
+    "emptyDescription": "Quand vos clients achètent, leurs commandes apparaîtront ici.",
+    "emptyAction": "Voir la boutique"
+  },
+  "customers": {
+    "title": "Clients",
+    "subtitle": "Découvrez vos clients et leur historique d'achats.",
+    "searchPlaceholder": "Rechercher par nom ou email...",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "emptyTitle": "Aucun client",
+    "emptyDescription": "Les clients apparaîtront ici après leur premier achat.",
+    "emptyAction": "Partager la boutique"
+  },
+  "analytics": {
+    "title": "Analytiques",
+    "subtitle": "Suivez vos ventes et la performance de votre boutique.",
+    "stats": {
+      "revenue": "Revenus totaux",
+      "orders": "Commandes",
+      "visitors": "Visiteurs",
+      "conversion": "Taux de conversion"
+    },
+    "charts": {
+      "revenue": "Revenus",
+      "orders": "Commandes",
+      "emptyTitle": "Pas encore de données",
+      "emptyDescription": "Les graphiques apparaîtront dès vos premières commandes."
+    },
+    "topProducts": {
+      "title": "Meilleurs produits",
+      "emptyTitle": "Pas de données",
+      "emptyDescription": "Les produits les plus vendus apparaîtront ici."
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "subtitle": "Développez votre boutique avec des outils marketing simples.",
+    "discounts": {
+      "title": "Remises",
+      "description": "Créez des codes promo et offres pour vos clients."
+    },
+    "seo": {
+      "title": "SEO",
+      "description": "Améliorez la visibilité de votre boutique."
+    },
+    "campaigns": {
+      "title": "Campagnes",
+      "description": "Envoyez des messages promotionnels à vos clients."
+    }
+  },
+  "discounts": {
+    "title": "Remises",
+    "subtitle": "Créez des codes promo pour attirer plus de clients.",
+    "createDiscount": "Créer une remise",
+    "searchPlaceholder": "Rechercher un code promo...",
+    "emptyTitle": "Aucune remise",
+    "emptyDescription": "Créez votre premier code promo pour encourager les achats.",
+    "emptyAction": "Créer une remise"
+  },
+  "apps": {
+    "title": "Applications",
+    "subtitle": "Étendez votre boutique avec des applications prêtes à l'emploi.",
+    "browse": "Parcourir",
+    "installed": "Applications installées",
+    "available": "Applications suggérées",
+    "install": "Installer",
+    "emptyTitle": "Aucune application installée",
+    "emptyDescription": "Parcourez la marketplace pour étendre votre boutique.",
+    "emptyAction": "Parcourir les apps",
+    "items": {
+      "shipping": {
+        "name": "Livraison rapide",
+        "description": "Gérez la livraison et le suivi facilement."
+      },
+      "sms": {
+        "name": "Notifications SMS",
+        "description": "Envoyez les mises à jour de commande par SMS."
+      },
+      "reviews": {
+        "name": "Avis clients",
+        "description": "Collectez les retours sur vos produits."
+      }
+    }
+  },
+  "themes": {
+    "title": "Thèmes",
+    "subtitle": "Choisissez un style adapté à votre marque.",
+    "customize": "Personnaliser",
+    "preview": "Aperçu",
+    "active": "Actif",
+    "free": "Gratuit",
+    "items": {
+      "default": {
+        "name": "WinMax Default",
+        "description": "Design épuré et moderne pour toutes les boutiques."
+      },
+      "minimal": {
+        "name": "WinMax Minimal",
+        "description": "Mise en avant des produits, layout calme."
+      },
+      "bold": {
+        "name": "WinMax Bold",
+        "description": "Design visuel fort pour marques distinctives."
+      }
+    }
+  },
+  "storeSettings": {
+    "title": "Paramètres boutique",
+    "subtitle": "Configurez les infos, paiements et livraison de votre boutique.",
+    "sections": {
+      "general": "Général",
+      "payments": "Paiements",
+      "shipping": "Livraison",
+      "notifications": "Notifications"
+    },
+    "general": {
+      "storeName": "Nom de la boutique",
+      "storeNamePlaceholder": "ex. Boutique Élégance",
+      "storeSlug": "URL boutique",
+      "contactEmail": "Email de contact",
+      "contactEmailPlaceholder": "hello@example.com",
+      "contactPhone": "Téléphone",
+      "contactPhonePlaceholder": "0555 00 00 00",
+      "wilaya": "Wilaya",
+      "wilayaPlaceholder": "Choisir une wilaya"
+    },
+    "payments": {
+      "cod": "Paiement à la livraison",
+      "codDescription": "Permettre le paiement en espèces à la livraison.",
+      "bankTransfer": "Virement bancaire",
+      "bankTransferDescription": "Afficher les coordonnées bancaires."
+    },
+    "shipping": {
+      "flatRate": "Tarif fixe",
+      "flatRateDescription": "Un prix de livraison pour toutes les commandes.",
+      "freeShipping": "Livraison gratuite",
+      "freeShippingDescription": "Livraison gratuite au-dessus d'un seuil."
+    },
+    "save": "Enregistrer"
+  },
+  "accountSettings": {
+    "title": "Paramètres compte",
+    "subtitle": "Gérez votre profil et vos préférences.",
+    "sections": {
+      "profile": "Profil",
+      "security": "Sécurité",
+      "preferences": "Préférences"
+    },
+    "profile": {
+      "fullName": "Nom complet",
+      "fullNamePlaceholder": "Votre nom complet",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "0555 00 00 00"
+    },
+    "security": {
+      "currentPassword": "Mot de passe actuel",
+      "newPassword": "Nouveau mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "changePassword": "Changer le mot de passe"
+    },
+    "preferences": {
+      "language": "Langue du tableau de bord",
+      "languageDescription": "Choisissez la langue de l'interface."
+    },
+    "save": "Enregistrer"
+  },
+  "sidebarHint": {
+    "title": "WinMax AI",
+    "description": "Votre assistant intelligent pour les produits, les ventes et la personnalisation."
+  },
+  "aiAssistant": {
+    "cta": "Demander à WinMax AI"
+  }
+}

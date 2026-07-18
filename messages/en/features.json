@@ -1,0 +1,49 @@
+{
+  "title": "Powerful features,",
+  "titleHighlight": "elegant execution",
+  "description": "Every tool you need to build, manage, and scale your online store — without the complexity.",
+  "items": {
+    "performance": {
+      "title": "Blazing performance",
+      "description": "Edge-optimized storefronts that load instantly and convert better."
+    },
+    "themes": {
+      "title": "Premium themes",
+      "description": "Luxurious, customizable designs that make your brand stand out."
+    },
+    "commerce": {
+      "title": "Local and global commerce",
+      "description": "Multi-currency, multi-language, and regional payment support built in."
+    },
+    "security": {
+      "title": "Enterprise security",
+      "description": "Bank-grade encryption and compliance to protect your business."
+    },
+    "analytics": {
+      "title": "Smart analytics",
+      "description": "Actionable insights to understand customers and grow revenue."
+    },
+    "support": {
+      "title": "Dedicated support",
+      "description": "Expert assistance when you need it, from launch to scale."
+    }
+  },
+  "capabilities": {
+    "builder": {
+      "title": "Store builder",
+      "desc": "Drag-and-drop storefront customization with premium themes."
+    },
+    "payments": {
+      "title": "Payments",
+      "desc": "Accept all major payment methods with seamless checkout."
+    },
+    "inventory": {
+      "title": "Inventory",
+      "desc": "Real-time stock management across all sales channels."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "desc": "Built-in SEO, email campaigns, and discount tools."
+    }
+  }
+}

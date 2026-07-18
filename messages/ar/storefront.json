@@ -1,0 +1,52 @@
+{
+  "form": {
+    "badge": "أكمل طلبك",
+    "title": "اطلب الآن",
+    "subtitle": "أدخل معلوماتك وسنتواصل معك قريباً لتأكيد طلبك.",
+    "customerName": "اسم العميل",
+    "customerNamePlaceholder": "أدخل اسمك الكامل",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "0550XXXXXX",
+    "province": "الولاية",
+    "provincePlaceholder": "اختر الولاية",
+    "municipality": "البلدية",
+    "municipalityPlaceholder": "اختر البلدية",
+    "searchPlaceholder": "ابحث...",
+    "noResults": "لا توجد نتائج",
+    "quantity": "الكمية",
+    "increaseQuantity": "زيادة الكمية",
+    "decreaseQuantity": "تقليل الكمية",
+    "submit": "تأكيد الطلب",
+    "processing": "جاري المعالجة..."
+  },
+  "summary": {
+    "productPrice": "سعر المنتج",
+    "shipping": "الشحن",
+    "discount": "الخصم",
+    "total": "الإجمالي",
+    "free": "مجاني"
+  },
+  "trust": {
+    "cod": "الدفع عند الاستلام",
+    "delivery": "توصيل سريع",
+    "privacy": "معلوماتك محمية"
+  },
+  "variants": {
+    "size": "المقاس",
+    "color": "اللون",
+    "material": "الخامة"
+  },
+  "success": {
+    "title": "تم استلام طلبك بنجاح",
+    "message": "سيتواصل معك فريقنا قريباً لتأكيد طلبك.",
+    "continue": "متابعة التسوق"
+  },
+  "errors": {
+    "required": "هذا الحقل مطلوب",
+    "invalid": "قيمة غير صالحة",
+    "store_unavailable": "المتجر غير متاح حالياً",
+    "product_unavailable": "المنتج غير متاح",
+    "create_failed": "تعذّر إرسال الطلب. حاول مرة أخرى.",
+    "validation_failed": "يرجى التحقق من الحقول"
+  }
+}

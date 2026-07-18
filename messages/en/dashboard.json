@@ -1,0 +1,260 @@
+{
+  "panelLabel": "Merchant panel",
+  "searchPlaceholder": "Search dashboard...",
+  "notifications": "Notifications",
+  "profile": "Profile",
+  "viewStore": "View store",
+  "noData": "—",
+  "comingSoon": "Coming soon",
+  "navGroups": {
+    "main": "Main",
+    "growth": "Growth",
+    "store": "Store",
+    "settings": "Settings"
+  },
+  "nav": {
+    "overview": "Overview",
+    "products": "Products",
+    "orders": "Orders",
+    "customers": "Customers",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "discounts": "Discounts",
+    "apps": "Applications",
+    "themes": "Themes",
+    "storeSettings": "Store settings",
+    "accountSettings": "Account settings"
+  },
+  "home": {
+    "welcome": "Welcome to WinMax",
+    "title": "Welcome to your store",
+    "subtitle": "Set up your store and track performance from one place.",
+    "stats": {
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "customers": "Customers",
+      "conversion": "Conversion rate"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "addProduct": "Add product",
+      "viewOrders": "View orders",
+      "customizeTheme": "Customize theme",
+      "storeSettings": "Store settings"
+    },
+    "onboarding": {
+      "title": "Get your store ready",
+      "description": "Complete these steps to launch your first store.",
+      "addProduct": "Add your first product",
+      "customizeTheme": "Customize store theme",
+      "setupShipping": "Set up shipping",
+      "setupPayments": "Set up payments",
+      "addLogo": "Add store logo"
+    },
+    "recentOrders": {
+      "title": "Recent orders",
+      "emptyTitle": "No orders yet",
+      "emptyDescription": "New orders will appear here as soon as you receive them.",
+      "viewAll": "View all orders"
+    },
+    "recentProducts": {
+      "title": "Products",
+      "emptyTitle": "No products yet",
+      "emptyDescription": "Add your first product to start selling.",
+      "viewAll": "View all products"
+    }
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Manage your catalog and add new products easily.",
+    "addProduct": "Add product",
+    "searchPlaceholder": "Search products...",
+    "filter": "Filter",
+    "export": "Export",
+    "emptyTitle": "No products",
+    "emptyDescription": "Start by adding your first product. You can add images, prices, and inventory later.",
+    "emptyAction": "Add product"
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "Track customer orders and update their status.",
+    "searchPlaceholder": "Search by order number or customer...",
+    "filter": "Filter",
+    "export": "Export",
+    "emptyTitle": "No orders",
+    "emptyDescription": "When customers buy from your store, their orders will appear here.",
+    "emptyAction": "View store"
+  },
+  "customers": {
+    "title": "Customers",
+    "subtitle": "Get to know your customers and their purchase history.",
+    "searchPlaceholder": "Search by name or email...",
+    "filter": "Filter",
+    "export": "Export",
+    "emptyTitle": "No customers",
+    "emptyDescription": "Customers will appear here after their first purchase.",
+    "emptyAction": "Share store"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "Track your sales and store performance.",
+    "stats": {
+      "revenue": "Total revenue",
+      "orders": "Orders",
+      "visitors": "Visitors",
+      "conversion": "Conversion rate"
+    },
+    "charts": {
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "emptyTitle": "No data yet",
+      "emptyDescription": "Charts will appear once you start receiving orders."
+    },
+    "topProducts": {
+      "title": "Top products",
+      "emptyTitle": "No data",
+      "emptyDescription": "Best-selling products will appear here."
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "subtitle": "Grow your store with simple, effective marketing tools.",
+    "discounts": {
+      "title": "Discounts",
+      "description": "Create discount codes and offers for your customers."
+    },
+    "seo": {
+      "title": "SEO",
+      "description": "Improve your store visibility in search results."
+    },
+    "campaigns": {
+      "title": "Campaigns",
+      "description": "Send promotional messages to your customers."
+    }
+  },
+  "discounts": {
+    "title": "Discounts",
+    "subtitle": "Create discount codes to attract more customers.",
+    "createDiscount": "Create discount",
+    "searchPlaceholder": "Search discount codes...",
+    "emptyTitle": "No discounts",
+    "emptyDescription": "Create your first discount code to encourage purchases.",
+    "emptyAction": "Create discount"
+  },
+  "apps": {
+    "title": "Applications",
+    "subtitle": "Extend your store with ready-made apps.",
+    "browse": "Browse store",
+    "installed": "Installed apps",
+    "available": "Suggested apps",
+    "install": "Install",
+    "emptyTitle": "No installed apps",
+    "emptyDescription": "Browse the app marketplace to extend your store.",
+    "emptyAction": "Browse apps",
+    "items": {
+      "shipping": {
+        "name": "Fast Shipping",
+        "description": "Manage shipping and tracking with ease."
+      },
+      "sms": {
+        "name": "SMS Notifications",
+        "description": "Send order updates via text message."
+      },
+      "reviews": {
+        "name": "Customer Reviews",
+        "description": "Collect feedback on your products."
+      }
+    }
+  },
+  "themes": {
+    "title": "Themes",
+    "subtitle": "Choose a look that fits your brand.",
+    "customize": "Customize",
+    "preview": "Preview",
+    "active": "Active",
+    "free": "Free",
+    "items": {
+      "default": {
+        "name": "WinMax Default",
+        "description": "Clean, modern design for every store."
+      },
+      "minimal": {
+        "name": "WinMax Minimal",
+        "description": "Product-focused with a calm layout."
+      },
+      "bold": {
+        "name": "WinMax Bold",
+        "description": "Strong visual design for standout brands."
+      }
+    }
+  },
+  "storeSettings": {
+    "title": "Store settings",
+    "subtitle": "Configure your store info, payments, and shipping.",
+    "sections": {
+      "general": "General",
+      "payments": "Payments",
+      "shipping": "Shipping",
+      "notifications": "Notifications"
+    },
+    "general": {
+      "storeName": "Store name",
+      "storeNamePlaceholder": "e.g. Elegance Store",
+      "storeSlug": "Store URL",
+      "contactEmail": "Contact email",
+      "contactEmailPlaceholder": "hello@example.com",
+      "contactPhone": "Phone number",
+      "contactPhonePlaceholder": "0555 00 00 00",
+      "wilaya": "Wilaya",
+      "wilayaPlaceholder": "Select wilaya"
+    },
+    "payments": {
+      "cod": "Cash on delivery",
+      "codDescription": "Let customers pay in cash on delivery.",
+      "bankTransfer": "Bank transfer",
+      "bankTransferDescription": "Show bank details for customer transfers."
+    },
+    "shipping": {
+      "flatRate": "Flat rate",
+      "flatRateDescription": "One shipping price for all orders.",
+      "freeShipping": "Free shipping",
+      "freeShippingDescription": "Free shipping above a set threshold."
+    },
+    "save": "Save changes"
+  },
+  "accountSettings": {
+    "title": "Account settings",
+    "subtitle": "Manage your profile and account preferences.",
+    "sections": {
+      "profile": "Profile",
+      "security": "Security",
+      "preferences": "Preferences"
+    },
+    "profile": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "0555 00 00 00"
+    },
+    "security": {
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm password",
+      "changePassword": "Change password"
+    },
+    "preferences": {
+      "language": "Dashboard language",
+      "languageDescription": "Choose your preferred dashboard language."
+    },
+    "save": "Save changes"
+  },
+  "sidebarHint": {
+    "title": "WinMax AI",
+    "description": "Your intelligent assistant for products, sales, and store customization."
+  },
+  "aiAssistant": {
+    "cta": "Ask WinMax AI"
+  }
+}

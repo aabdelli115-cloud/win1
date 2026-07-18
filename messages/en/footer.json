@@ -1,0 +1,17 @@
+{
+  "description": "The modern ecommerce platform built for speed, scale, and stunning storefronts.",
+  "tagline": "Commerce, elevated.",
+  "product": "Product",
+  "company": "Company",
+  "legal": "Legal",
+  "links": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "about": "About",
+    "careers": "Careers",
+    "blog": "Blog",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}

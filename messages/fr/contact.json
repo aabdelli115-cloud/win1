@@ -1,0 +1,31 @@
+{
+  "title": "Contactez",
+  "titleHighlight": "-nous",
+  "description": "Une question ou envie d'en savoir plus ? Nous serions ravis de vous lire.",
+  "form": {
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "firstNamePlaceholder": "Jean",
+    "lastNamePlaceholder": "Dupont",
+    "email": "E-mail",
+    "emailPlaceholder": "you@company.com",
+    "subject": "Sujet",
+    "subjectPlaceholder": "Comment pouvons-nous vous aider ?",
+    "message": "Message",
+    "messagePlaceholder": "Parlez-nous de votre projet...",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi..."
+  },
+  "toast": {
+    "title": "Message envoyé !",
+    "description": "Nous vous répondrons dès que possible."
+  },
+  "info": {
+    "email": "E-mail",
+    "emailValue": "hello@winmax.dz",
+    "phone": "Téléphone",
+    "phoneValue": "+213 000 000 000",
+    "office": "Bureau",
+    "officeValue": "Alger, Algérie"
+  }
+}

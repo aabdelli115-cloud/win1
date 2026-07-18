@@ -1,0 +1,52 @@
+{
+  "form": {
+    "badge": "Finalisez votre commande",
+    "title": "Commander maintenant",
+    "subtitle": "Renseignez vos informations et nous vous contacterons rapidement pour confirmer votre commande.",
+    "customerName": "Nom du client",
+    "customerNamePlaceholder": "Entrez votre nom complet",
+    "phone": "Numéro de téléphone",
+    "phonePlaceholder": "0550XXXXXX",
+    "province": "Wilaya",
+    "provincePlaceholder": "Choisir une wilaya",
+    "municipality": "Commune",
+    "municipalityPlaceholder": "Choisir une commune",
+    "searchPlaceholder": "Rechercher...",
+    "noResults": "Aucun résultat",
+    "quantity": "Quantité",
+    "increaseQuantity": "Augmenter la quantité",
+    "decreaseQuantity": "Diminuer la quantité",
+    "submit": "Confirmer la commande",
+    "processing": "Traitement..."
+  },
+  "summary": {
+    "productPrice": "Prix du produit",
+    "shipping": "Livraison",
+    "discount": "Remise",
+    "total": "Total",
+    "free": "Gratuit"
+  },
+  "trust": {
+    "cod": "Paiement à la livraison",
+    "delivery": "Livraison rapide",
+    "privacy": "Vos informations sont protégées"
+  },
+  "variants": {
+    "size": "Taille",
+    "color": "Couleur",
+    "material": "Matière"
+  },
+  "success": {
+    "title": "Votre commande a bien été reçue",
+    "message": "Notre équipe vous contactera bientôt pour confirmer votre commande.",
+    "continue": "Continuer vos achats"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "invalid": "Valeur invalide",
+    "store_unavailable": "Cette boutique est indisponible",
+    "product_unavailable": "Ce produit est indisponible",
+    "create_failed": "Impossible d'envoyer la commande. Réessayez.",
+    "validation_failed": "Veuillez vérifier le formulaire"
+  }
+}

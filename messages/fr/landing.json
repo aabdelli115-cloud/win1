@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "badge": "La plateforme commerce moderne pour l'Algérie",
+    "title": "Créez une boutique",
+    "titleHighlight": "de confiance",
+    "description": "WinMax vous aide à lancer, gérer et développer votre activité en ligne — sans compétences techniques.",
+    "primaryCta": "Essai gratuit",
+    "secondaryCta": "Voir les tarifs",
+    "footnote": "14 jours d'essai · Sans carte · Annulation à tout moment",
+    "preview": {
+      "title": "Votre tableau de bord",
+      "subtitle": "Tout dans un espace clair et serein"
+    },
+    "cards": {
+      "sales": "Ventes totales",
+      "orders": "Nouvelles commandes",
+      "customers": "Clients"
+    },
+    "floating": {
+      "ai": "WinMax AI",
+      "ready": "Disponible 24/7",
+      "launch": "Lancez-vous",
+      "minutes": "En moins de 10 minutes"
+    }
+  },
+  "features": {
+    "title": "Tout pour gérer",
+    "titleHighlight": "votre commerce",
+    "description": "Des outils simples dès le premier jour, puissants à mesure que vous grandissez.",
+    "items": {
+      "store": {
+        "title": "Boutiques élégantes",
+        "description": "Lancez une vitrine professionnelle conçue pour convertir."
+      },
+      "speed": {
+        "title": "Rapide par défaut",
+        "description": "Pages légères et checkout fluide pour vos clients."
+      },
+      "mobile": {
+        "title": "Mobile d'abord",
+        "description": "Parfait sur mobile — là où vos clients achètent."
+      },
+      "analytics": {
+        "title": "Analyses claires",
+        "description": "Suivez ventes, commandes et clients sans tableurs."
+      },
+      "security": {
+        "title": "Infrastructure sécurisée",
+        "description": "Fiabilité entreprise pour vos données et celles de vos clients."
+      },
+      "global": {
+        "title": "Prêt à grandir",
+        "description": "Du premier produit au catalogue complet — WinMax évolue avec vous."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "description": "Trois étapes simples de l'inscription à la première vente.",
+    "stepLabel": "Étape {step}",
+    "steps": {
+      "signup": {
+        "title": "Créez votre compte",
+        "description": "Inscrivez-vous en minutes et accédez à votre espace marchand."
+      },
+      "customize": {
+        "title": "Personnalisez votre boutique",
+        "description": "Ajoutez produits, thème, paiements et livraison."
+      },
+      "launch": {
+        "title": "Lancez et vendez",
+        "description": "Partagez votre lien et recevez vos premières commandes."
+      }
+    }
+  },
+  "benefits": {
+    "title": "Conçu pour votre croissance",
+    "description": "WinMax pour les commerçants qui veulent clarté, rapidité et confiance.",
+    "highlights": {
+      "speed": "Lancement plus rapide avec configuration guidée.",
+      "conversion": "Plus de conversions grâce à une boutique claire et rassurante."
+    },
+    "items": {
+      "speed": {
+        "title": "Gagnez du temps",
+        "description": "Automatisez les tâches répétitives et concentrez-vous sur l'essentiel."
+      },
+      "conversion": {
+        "title": "Augmentez les ventes",
+        "description": "Design pro et checkout optimisé pour plus de commandes."
+      },
+      "support": {
+        "title": "Support local",
+        "description": "Une équipe qui comprend le marché algérien — en arabe et français."
+      },
+      "growth": {
+        "title": "Scalez sereinement",
+        "description": "Analyses et IA pour des décisions plus intelligentes."
+      }
+    }
+  },
+  "ai": {
+    "badge": "WinMax AI",
+    "title": "L'IA qui vous aide",
+    "titleHighlight": "à vendre mieux",
+    "description": "Votre assistant intégré pour textes produits, tarifs, réponses clients et insights.",
+    "features": {
+      "descriptions": "Rédigez des descriptions qui convertissent",
+      "pricing": "Suggestions de prix intelligentes",
+      "support": "Brouillons de réponses clients",
+      "insights": "Repérez les opportunités dans vos ventes"
+    },
+    "cta": "Essayer WinMax AI gratuitement",
+    "assistant": {
+      "name": "WinMax AI",
+      "role": "Votre co-pilote commerce",
+      "prompt": "Rédige une description convaincante pour mon produit…",
+      "responseLabel": "Texte suggéré",
+      "response": "Une description claire, orientée bénéfices — prête à publier."
+    }
+  },
+  "testimonials": {
+    "title": "Ils choisissent WinMax",
+    "description": "Des commerçants algériens qui grandissent avec WinMax.",
+    "items": {
+      "one": {
+        "quote": "Lancé en un après-midi. Interface claire, clients rassurés immédiatement.",
+        "initials": "MB",
+        "name": "Mohamed Benali",
+        "role": "Mode — Alger"
+      },
+      "two": {
+        "quote": "WinMax AI me fait gagner des heures chaque semaine.",
+        "initials": "SK",
+        "name": "Sarah Khelifi",
+        "role": "Beauté — Oran"
+      },
+      "three": {
+        "quote": "Enfin une plateforme globale qui comprend notre marché.",
+        "initials": "YM",
+        "name": "Yassine Merabet",
+        "role": "Électronique — Constantine"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Tarifs simples et honnêtes",
+    "description": "Commencez gratuitement. Évoluez quand vous voulez. Essai 14 jours inclus."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "description": "Tout savoir avant de démarrer.",
+    "items": {
+      "trial": {
+        "question": "L'essai est-il vraiment gratuit ?",
+        "answer": "Oui — 14 jours, sans carte. Testez tout et annulez à tout moment."
+      },
+      "payments": {
+        "question": "Quels moyens de paiement ?",
+        "answer": "Paiement à la livraison et virement bancaire. D'autres options bientôt."
+      },
+      "shipping": {
+        "question": "Livraison pour toutes les wilayas ?",
+        "answer": "Oui. Configurez zones, tarifs et règles selon votre activité."
+      },
+      "support": {
+        "question": "Quel support proposez-vous ?",
+        "answer": "Email et chat en arabe et français, avec guides de lancement."
+      },
+      "migration": {
+        "question": "Migration depuis une autre plateforme ?",
+        "answer": "Notre équipe peut vous aider à migrer produits et données de base."
+      }
+    }
+  },
+  "cta": {
+    "title": "Prêt à lancer votre boutique ?",
+    "description": "Rejoignez les commerçants qui construisent sur WinMax. Essai gratuit aujourd'hui.",
+    "primary": "Commencer gratuitement",
+    "secondary": "Parler aux ventes"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Administration",
+  "subtitle": "Aperçu de l'administration de la plateforme.",
+  "panelLabel": "Espace admin",
+  "emptyTitle": "Panneau admin bientôt disponible",
+  "emptyDescription": "L'espace admin est prêt. Connectez votre backend pour gérer boutiques et utilisateurs.",
+  "emptyAction": "Retour à l'accueil",
+  "nav": {
+    "overview": "Aperçu",
+    "stores": "Boutiques",
+    "users": "Utilisateurs",
+    "billing": "Facturation",
+    "system": "Système"
+  }
+}
