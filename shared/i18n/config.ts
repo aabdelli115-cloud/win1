@@ -40,6 +40,12 @@ export const messageNamespaces = [
   "products",
   "orders",
   "storefront",
+  "settingsStore",
+  "integrations",
+  "seo",
+  "themeBuilder",
+  "apps",
+  "pages",
   "admin",
   "notFound",
 ] as const;

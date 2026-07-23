@@ -12,6 +12,12 @@ import type onboarding from "../../messages/ar/onboarding.json";
 import type products from "../../messages/ar/products.json";
 import type orders from "../../messages/ar/orders.json";
 import type storefront from "../../messages/ar/storefront.json";
+import type settingsStore from "../../messages/ar/settingsStore.json";
+import type integrations from "../../messages/ar/integrations.json";
+import type seo from "../../messages/ar/seo.json";
+import type themeBuilder from "../../messages/ar/themeBuilder.json";
+import type apps from "../../messages/ar/apps.json";
+import type pages from "../../messages/ar/pages.json";
 import type admin from "../../messages/ar/admin.json";
 import type notFound from "../../messages/ar/notFound.json";
 
@@ -30,6 +36,12 @@ type Messages = {
   products: typeof products;
   orders: typeof orders;
   storefront: typeof storefront;
+  settingsStore: typeof settingsStore;
+  integrations: typeof integrations;
+  seo: typeof seo;
+  themeBuilder: typeof themeBuilder;
+  apps: typeof apps;
+  pages: typeof pages;
   admin: typeof admin;
   notFound: typeof notFound;
 };

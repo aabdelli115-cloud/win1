@@ -1,15 +1,54 @@
 {
-  "title": "Admin",
-  "subtitle": "Platform administration overview.",
-  "panelLabel": "Admin panel",
-  "emptyTitle": "Admin panel coming soon",
-  "emptyDescription": "The admin dashboard is prepared and ready for implementation. Connect your backend to manage stores and users.",
-  "emptyAction": "Back to home",
+  "title": "Platform Admin",
+  "subtitle": "Operate WinMax securely across stores, users, subscriptions, and trust workflows.",
+  "panelLabel": "Platform admin",
+  "actions": {
+    "save": "Save",
+    "suspend": "Suspend",
+    "activate": "Activate",
+    "pause": "Pause",
+    "resolve": "Resolve",
+    "dismiss": "Dismiss",
+    "approve": "Approve",
+    "reject": "Reject"
+  },
+  "overview": {
+    "stores": "Stores",
+    "activeStores": "Active stores",
+    "users": "Users",
+    "newUsers": "New users this month",
+    "orders": "Orders",
+    "gmv": "Platform GMV",
+    "subscriptions": "Active subscriptions",
+    "pastDue": "Past due subscriptions"
+  },
+  "table": {
+    "name": "Name",
+    "owner": "Owner",
+    "status": "Status",
+    "plan": "Plan",
+    "created": "Created",
+    "actions": "Actions",
+    "email": "Email",
+    "role": "Role",
+    "target": "Target",
+    "reason": "Reason",
+    "actor": "Actor",
+    "action": "Action",
+    "entity": "Entity",
+    "periodEnd": "Period end"
+  },
+  "empty": "No records found.",
   "nav": {
     "overview": "Overview",
     "stores": "Stores",
     "users": "Users",
+    "organizations": "Organizations",
     "billing": "Billing",
-    "system": "System"
+    "system": "Global settings",
+    "analytics": "Analytics",
+    "audit": "Audit logs",
+    "reports": "Reports",
+    "moderation": "Moderation"
   }
 }

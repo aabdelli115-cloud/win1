@@ -1,16 +1,121 @@
 {
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "main": "Navigation boutique",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "search": "Rechercher"
+  },
+  "home": {
+    "welcome": "Bienvenue chez",
+    "subtitle": "Découvrez des produits de qualité avec livraison rapide en Algérie.",
+    "shopNow": "Acheter maintenant",
+    "collections": "Collections",
+    "allProducts": "Tous les produits",
+    "productsCount": "{count, plural, one {# produit} other {# produits}}",
+    "emptyTitle": "Aucun produit",
+    "emptyDescription": "Cette boutique se prépare. Revenez bientôt."
+  },
+  "collection": {
+    "emptyTitle": "Aucun produit dans cette collection",
+    "emptyDescription": "Les produits apparaîtront ici lorsqu'ils seront ajoutés."
+  },
+  "product": {
+    "soldOut": "Épuisé",
+    "details": "Détails du produit"
+  },
+  "search": {
+    "title": "Recherche",
+    "placeholder": "Rechercher des produits et collections…",
+    "close": "Fermer la recherche",
+    "noResults": "Aucun résultat",
+    "noResultsDescription": "Essayez d'autres mots-clés ou parcourez tous les produits.",
+    "collection": "Collection",
+    "viewAll": "Voir tous les résultats",
+    "resultsFor": "Résultats pour « {query} »",
+    "emptyQueryTitle": "Commencer la recherche",
+    "emptyQueryDescription": "Entrez un nom de produit, une catégorie ou une collection.",
+    "collectionsHeading": "Collections",
+    "productsHeading": "{count, plural, one {# produit} other {# produits}}"
+  },
+  "catalog": {
+    "sort": "Trier par",
+    "sortFeatured": "En vedette",
+    "sortNewest": "Plus récent",
+    "sortPriceAsc": "Prix : croissant",
+    "sortPriceDesc": "Prix : décroissant",
+    "sortName": "Nom : A–Z",
+    "category": "Catégorie",
+    "allCategories": "Toutes les catégories",
+    "inStockOnly": "En stock uniquement",
+    "onSaleOnly": "En promotion uniquement",
+    "results": "{count, plural, one {# résultat} other {# résultats}}",
+    "emptyTitle": "Aucun produit correspondant",
+    "emptyDescription": "Essayez d'ajuster vos filtres.",
+    "loadMore": "Charger plus"
+  },
+  "discovery": {
+    "newArrivals": "Nouveautés",
+    "trending": "Tendances",
+    "related": "Produits similaires",
+    "recommended": "Recommandés pour vous",
+    "recentlyViewed": "Récemment consultés"
+  },
+  "reviews": {
+    "title": "Avis clients",
+    "verified": "Achat vérifié",
+    "count": "{count, plural, one {# avis} other {# avis}}"
+  },
+  "wishlist": {
+    "title": "Liste de souhaits",
+    "subtitle": "Produits enregistrés pour plus tard.",
+    "add": "Ajouter à la liste",
+    "remove": "Retirer de la liste",
+    "added": "Ajouté à la liste",
+    "removed": "Retiré de la liste",
+    "emptyTitle": "Votre liste est vide",
+    "emptyDescription": "Enregistrez vos produits favoris avec l'icône cœur."
+  },
+  "compare": {
+    "title": "Comparer les produits",
+    "subtitle": "Comparez jusqu'à 4 produits côte à côte.",
+    "add": "Ajouter à la comparaison",
+    "added": "Ajouté à la comparaison",
+    "removed": "Retiré de la comparaison",
+    "full": "Liste pleine (max 4)",
+    "remove": "Retirer de la comparaison",
+    "price": "Prix",
+    "category": "Catégorie",
+    "brand": "Marque",
+    "emptyTitle": "Rien à comparer",
+    "emptyDescription": "Ajoutez des produits via l'icône balance sur les cartes produit."
+  },
+  "quickView": {
+    "title": "Aperçu rapide",
+    "viewDetails": "Voir les détails"
+  },
+  "quickBuy": {
+    "title": "Achat rapide"
+  },
+  "footer": {
+    "tagline": "Expérience premium avec paiement à la livraison.",
+    "shop": "Boutique",
+    "copyright": "© {year} {storeName}. Tous droits réservés.",
+    "codOnly": "Paiement à la livraison disponible"
+  },
   "form": {
     "badge": "Finalisez votre commande",
-    "title": "Commander maintenant",
-    "subtitle": "Renseignez vos informations et nous vous contacterons rapidement pour confirmer votre commande.",
-    "customerName": "Nom du client",
+    "title": "Commander",
+    "subtitle": "Remplissez vos informations et nous vous contacterons pour confirmer.",
+    "customerName": "Nom complet",
     "customerNamePlaceholder": "Entrez votre nom complet",
     "phone": "Numéro de téléphone",
     "phonePlaceholder": "0550XXXXXX",
     "province": "Wilaya",
-    "provincePlaceholder": "Choisir une wilaya",
+    "provincePlaceholder": "Sélectionner la wilaya",
     "municipality": "Commune",
-    "municipalityPlaceholder": "Choisir une commune",
+    "municipalityPlaceholder": "Sélectionner la commune",
     "searchPlaceholder": "Rechercher...",
     "noResults": "Aucun résultat",
     "quantity": "Quantité",
@@ -37,16 +142,19 @@
     "material": "Matière"
   },
   "success": {
-    "title": "Votre commande a bien été reçue",
-    "message": "Notre équipe vous contactera bientôt pour confirmer votre commande.",
+    "title": "Commande reçue avec succès",
+    "message": "Notre équipe vous contactera bientôt pour confirmer.",
     "continue": "Continuer vos achats"
   },
   "errors": {
-    "required": "Ce champ est obligatoire",
+    "required": "Ce champ est requis",
     "invalid": "Valeur invalide",
     "store_unavailable": "Cette boutique est indisponible",
     "product_unavailable": "Ce produit est indisponible",
-    "create_failed": "Impossible d'envoyer la commande. Réessayez.",
-    "validation_failed": "Veuillez vérifier le formulaire"
+    "create_failed": "Impossible de passer la commande. Réessayez.",
+    "validation_failed": "Vérifiez les champs du formulaire",
+    "genericTitle": "Une erreur s'est produite",
+    "genericDescription": "Impossible de charger ce contenu. Veuillez réessayer.",
+    "retry": "Réessayer"
   }
 }

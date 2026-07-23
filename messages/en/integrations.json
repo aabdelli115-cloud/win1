@@ -1,0 +1,330 @@
+{
+  "nav": {
+    "label": "Integrations navigation",
+    "home": "All integrations",
+    "webhooks": "Webhooks",
+    "apiKeys": "API keys",
+    "sync": "Sync center",
+    "logs": "Logs"
+  },
+  "home": {
+    "title": "Integrations",
+    "subtitle": "Connect marketing tools, analytics, messaging, and external services from one place.",
+    "searchPlaceholder": "Search integrations...",
+    "developerTools": "Developer tools",
+    "webhooksHint": "Outgoing and incoming webhooks with delivery logs",
+    "apiKeysHint": "Generate and manage API keys with scoped permissions",
+    "emptyTitle": "No integrations match your search",
+    "emptyDescription": "Try a different keyword or category filter.",
+    "stats": {
+      "connected": "Connected",
+      "webhooks": "Webhooks",
+      "apiKeys": "Active API keys"
+    }
+  },
+  "categories": {
+    "all": "All",
+    "advertising": "Advertising",
+    "analytics": "Analytics",
+    "data": "Data",
+    "messaging": "Messaging",
+    "developer": "Developer"
+  },
+  "status": {
+    "disconnected": "Not connected",
+    "connected": "Connected",
+    "error": "Error",
+    "pending": "Pending"
+  },
+  "health": {
+    "healthy": "Healthy",
+    "degraded": "Degraded",
+    "unhealthy": "Unhealthy",
+    "unknown": "Unknown"
+  },
+  "card": {
+    "actions": "Actions",
+    "configure": "Configure",
+    "connect": "Connect",
+    "enable": "Enable integration",
+    "remove": "Remove",
+    "reconnect": "Reconnect",
+    "testConnection": "Test connection",
+    "lastSync": "Last sync"
+  },
+  "config": {
+    "save": "Save",
+    "enabled": "Enable this integration",
+    "secretPlaceholder": "Leave blank to keep existing secret",
+    "events": "Supported events",
+    "autoSync": "Auto sync",
+    "autoSyncDescription": "Run background sync on a schedule",
+    "syncInterval": "Sync interval (minutes)",
+    "syncNow": "Sync now",
+    "testConnection": "Test connection",
+    "testEmail": "Test email address",
+    "testPhone": "Test phone number",
+    "sendTest": "Send test"
+  },
+  "fields": {
+    "pixelId": "Pixel ID",
+    "accessToken": "Access token",
+    "datasetId": "Dataset ID",
+    "testEventCode": "Test event code",
+    "autoEventMapping": "Automatic event mapping",
+    "measurementId": "Measurement ID",
+    "measurementIdPlaceholder": "G-XXXXXXXXXX",
+    "containerId": "Container ID",
+    "siteUrl": "Site URL",
+    "verificationToken": "Verification token",
+    "merchantId": "Merchant ID",
+    "customerId": "Customer ID",
+    "conversionId": "Conversion ID",
+    "conversionLabel": "Conversion label",
+    "projectId": "Project ID",
+    "heatmapsEnabled": "Enable heatmaps",
+    "sessionRecordingEnabled": "Enable session recording",
+    "eventMapping": "Event mapping (JSON)",
+    "spreadsheetId": "Spreadsheet ID",
+    "worksheetName": "Worksheet name",
+    "exportOrders": "Export orders",
+    "exportCustomers": "Export customers",
+    "exportProducts": "Export products",
+    "exportInventory": "Export inventory",
+    "exportLeads": "Export leads",
+    "smtpHost": "SMTP host",
+    "smtpPort": "SMTP port",
+    "smtpUsername": "SMTP username",
+    "password": "Password",
+    "fromEmail": "From email",
+    "fromName": "From name",
+    "useTls": "Use TLS",
+    "apiKey": "API key",
+    "mailgunDomain": "Mailgun domain",
+    "accessKeyId": "Access key ID",
+    "secretAccessKey": "Secret access key",
+    "awsRegion": "AWS region",
+    "authToken": "Auth token",
+    "accountSid": "Account SID",
+    "fromNumber": "From number",
+    "phoneNumberId": "Phone number ID",
+    "businessAccountId": "Business account ID",
+    "webhookVerifyToken": "Webhook verify token"
+  },
+  "events": {
+    "purchase": "Purchase",
+    "initiate_checkout": "Initiate checkout",
+    "add_to_cart": "Add to cart",
+    "view_content": "View content",
+    "lead": "Lead",
+    "complete_registration": "Complete registration",
+    "custom": "Custom events"
+  },
+  "providers": {
+    "meta_pixel": {
+      "name": "Meta Pixel",
+      "description": "Track conversions and optimize Meta ad campaigns."
+    },
+    "meta_conversions_api": {
+      "name": "Meta Conversions API",
+      "description": "Server-side event tracking with dataset ID and access token."
+    },
+    "google_analytics_4": {
+      "name": "Google Analytics 4",
+      "description": "Measure traffic and conversions with GA4 measurement ID."
+    },
+    "google_tag_manager": {
+      "name": "Google Tag Manager",
+      "description": "Manage marketing tags without code changes."
+    },
+    "google_search_console": {
+      "name": "Google Search Console",
+      "description": "Monitor search performance and verify site ownership."
+    },
+    "google_merchant_center": {
+      "name": "Google Merchant Center",
+      "description": "Sync product catalog to Google Shopping."
+    },
+    "google_ads": {
+      "name": "Google Ads",
+      "description": "Conversion tracking for Google Ads campaigns."
+    },
+    "microsoft_clarity": {
+      "name": "Microsoft Clarity",
+      "description": "Heatmaps and session recordings for your storefront."
+    },
+    "tiktok_pixel": {
+      "name": "TikTok Pixel",
+      "description": "Track TikTok ad performance and conversions."
+    },
+    "tiktok_events_api": {
+      "name": "TikTok Events API",
+      "description": "Server-side TikTok event tracking with access token."
+    },
+    "snapchat_pixel": {
+      "name": "Snap Pixel",
+      "description": "Track Snap ad conversions with custom event mapping."
+    },
+    "google_sheets": {
+      "name": "Google Sheets",
+      "description": "Auto-sync orders, customers, products, and inventory to Sheets."
+    },
+    "email_smtp": {
+      "name": "SMTP",
+      "description": "Send transactional email through your SMTP server."
+    },
+    "email_resend": {
+      "name": "Resend",
+      "description": "Modern email API for transactional messages."
+    },
+    "email_mailgun": {
+      "name": "Mailgun",
+      "description": "Reliable email delivery through Mailgun."
+    },
+    "email_sendgrid": {
+      "name": "SendGrid",
+      "description": "SendGrid email API integration."
+    },
+    "email_ses": {
+      "name": "Amazon SES",
+      "description": "Scalable email through Amazon Simple Email Service."
+    },
+    "sms_twilio": {
+      "name": "Twilio SMS",
+      "description": "Send SMS notifications to customers via Twilio."
+    },
+    "whatsapp_cloud": {
+      "name": "WhatsApp Cloud API",
+      "description": "WhatsApp Business messaging with webhook verification."
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "Create outgoing and incoming webhooks with signed payloads and delivery logs.",
+    "create": "Create webhook",
+    "emptyTitle": "No webhooks yet",
+    "emptyDescription": "Create webhooks to receive or send real-time store events.",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "retry": "Retry",
+    "failedDeliveries": "Failed deliveries",
+    "secretLabel": "Signing secret (copy now — shown once)",
+    "direction": {
+      "outgoing": "Outgoing",
+      "incoming": "Incoming"
+    },
+    "form": {
+      "name": "Webhook name",
+      "url": "Destination URL"
+    },
+    "table": {
+      "name": "Name",
+      "direction": "Direction",
+      "url": "URL / endpoint",
+      "status": "Status",
+      "lastTriggered": "Last triggered",
+      "actions": "Actions",
+      "attempts": "Attempts",
+      "error": "Error"
+    }
+  },
+  "apiKeys": {
+    "title": "API keys",
+    "subtitle": "Generate scoped API keys for external integrations.",
+    "create": "Generate key",
+    "emptyTitle": "No API keys yet",
+    "emptyDescription": "Create an API key to connect external tools securely.",
+    "revoked": "Revoked",
+    "copyOnce": "Copy this key now — it won't be shown again",
+    "form": {
+      "name": "Key name",
+      "permissions": "Permissions"
+    },
+    "table": {
+      "name": "Name",
+      "prefix": "Key prefix",
+      "permissions": "Permissions",
+      "usage": "Usage",
+      "expires": "Expires",
+      "actions": "Actions"
+    }
+  },
+  "sync": {
+    "title": "Sync center",
+    "subtitle": "Manual sync, auto sync schedules, and sync history.",
+    "manualSync": "Manual sync",
+    "history": "Sync history",
+    "lastSync": "Last sync",
+    "nextSync": "Next sync",
+    "runNow": "Run sync",
+    "emptyTitle": "No enabled integrations",
+    "emptyDescription": "Enable an integration with auto sync to manage schedules here.",
+    "noHistory": "No sync history",
+    "noHistoryDescription": "Sync runs will appear here after the first sync.",
+    "status": {
+      "pending": "Pending",
+      "running": "Running",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "trigger": {
+      "manual": "Manual",
+      "auto": "Auto",
+      "retry": "Retry"
+    },
+    "table": {
+      "provider": "Integration",
+      "status": "Status",
+      "records": "Records",
+      "trigger": "Trigger",
+      "started": "Started"
+    }
+  },
+  "logs": {
+    "title": "Integration logs",
+    "subtitle": "Connection, sync, error, API, and webhook logs.",
+    "searchPlaceholder": "Search logs...",
+    "export": "Export CSV",
+    "emptyTitle": "No logs yet",
+    "emptyDescription": "Activity will appear here as you connect and use integrations.",
+    "types": {
+      "all": "All",
+      "connection": "Connection",
+      "sync": "Sync",
+      "error": "Error",
+      "api": "API",
+      "webhook": "Webhook"
+    },
+    "table": {
+      "time": "Time",
+      "type": "Type",
+      "level": "Level",
+      "message": "Message"
+    }
+  },
+  "toast": {
+    "success": "Action completed",
+    "saved": "Integration saved",
+    "testPassed": "Connection test passed",
+    "testEmailSent": "Test email queued",
+    "testMessageSent": "Test message validated",
+    "syncCompleted": "Sync completed ({count} records)",
+    "webhookCreated": "Webhook created",
+    "apiKeyCreated": "API key created",
+    "keyRotated": "API key rotated",
+    "deleted": "Deleted successfully",
+    "retryQueued": "Retry queued",
+    "exported": "Logs exported"
+  },
+  "errors": {
+    "auth_required": "Please sign in to continue",
+    "store_not_found": "Store not found",
+    "not_found": "Integration not found",
+    "validation_failed": "Please check your input",
+    "save_failed": "Could not save changes",
+    "delete_failed": "Could not delete",
+    "test_failed": "Connection test failed",
+    "sync_failed": "Sync failed",
+    "encryption_unavailable": "Encryption is not configured on the server"
+  }
+}

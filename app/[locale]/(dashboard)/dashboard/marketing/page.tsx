@@ -35,9 +35,8 @@ export default async function MarketingPage({ params }: Props) {
         <MarketingHubCard
           title={t("marketing.seo.title")}
           description={t("marketing.seo.description")}
+          href="/dashboard/seo"
           icon={Search}
-          comingSoon
-          comingSoonLabel={t("comingSoon")}
         />
         <MarketingHubCard
           title={t("marketing.campaigns.title")}

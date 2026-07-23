@@ -1,0 +1,150 @@
+{
+  "title": "إعدادات المتجر",
+  "subtitle": "إدارة هوية المتجر والعلامة التجارية واللغة ومحركات البحث.",
+  "sections": {
+    "general": "معلومات عامة",
+    "branding": "العلامة التجارية",
+    "localization": "اللغة والمنطقة",
+    "business": "معلومات الشركة",
+    "social": "روابط التواصل",
+    "seo": "تحسين محركات البحث"
+  },
+  "general": {
+    "storeName": "اسم المتجر",
+    "storeNamePlaceholder": "مثال: متجر الأناقة",
+    "storeSlug": "رابط المتجر",
+    "storeSlugPlaceholder": "elegance-store",
+    "storeSlugHint": "واجهة المتجر: winmax.dz/stores/{slug}",
+    "storeDescription": "وصف المتجر",
+    "storeDescriptionPlaceholder": "عرّف عملاءك بمتجرك…",
+    "supportEmail": "البريد للدعم",
+    "supportEmailPlaceholder": "hello@example.com",
+    "supportPhone": "هاتف الدعم",
+    "supportPhonePlaceholder": "+213 555 00 00 00"
+  },
+  "branding": {
+    "description": "ارفع الشعار وصور الغلاف — تُخزَّن بأمان في Supabase.",
+    "logo": "شعار المتجر",
+    "logoDescription": "صورة مربعة، يُفضّل 512×512 بكسل.",
+    "favicon": "أيقونة المتصفح",
+    "faviconDescription": "أيقونة تبويب المتصفح، 32×32 بكسل أو أكبر.",
+    "coverImage": "صورة الغلاف",
+    "coverDescription": "بانر رئيسي لواجهة المتجر.",
+    "uploadHint": "انقر أو اسحب صورة",
+    "replaceImage": "استبدال الصورة",
+    "removeImage": "إزالة الصورة"
+  },
+  "localization": {
+    "currency": "العملة",
+    "language": "اللغة الافتراضية",
+    "timezone": "المنطقة الزمنية",
+    "dateFormat": "تنسيق التاريخ",
+    "languages": {
+      "ar": "العربية",
+      "fr": "الفرنسية",
+      "en": "الإنجليزية"
+    },
+    "currencies": {
+      "DZD": "دينار جزائري (DZD)",
+      "EUR": "يورو (EUR)",
+      "USD": "دولار أمريكي (USD)",
+      "MAD": "درهم مغربي (MAD)",
+      "TND": "دينار تونسي (TND)"
+    },
+    "timezones": {
+      "Africa/Algiers": "الجزائر (UTC+1)",
+      "Africa/Casablanca": "الدار البيضاء",
+      "Africa/Tunis": "تونس",
+      "Europe/Paris": "باريس",
+      "Europe/London": "لندن",
+      "UTC": "UTC"
+    }
+  },
+  "business": {
+    "companyName": "اسم الشركة",
+    "companyNamePlaceholder": "الاسم القانوني للنشاط",
+    "taxNumber": "الرقم الجبائي",
+    "taxNumberPlaceholder": "NIF / رقم TVA",
+    "address": "العنوان",
+    "addressPlaceholder": "عنوان الشارع",
+    "country": "البلد",
+    "city": "المدينة",
+    "cityPlaceholder": "المدينة",
+    "postalCode": "الرمز البريدي",
+    "postalCodePlaceholder": "16000",
+    "countries": {
+      "DZ": "الجزائر",
+      "MA": "المغرب",
+      "TN": "تونس",
+      "FR": "فرنسا",
+      "US": "الولايات المتحدة",
+      "GB": "المملكة المتحدة"
+    }
+  },
+  "social": {
+    "facebook": "فيسبوك",
+    "facebookPlaceholder": "https://facebook.com/your-page",
+    "instagram": "إنستغرام",
+    "instagramPlaceholder": "https://instagram.com/your-page",
+    "tiktok": "تيك توك",
+    "tiktokPlaceholder": "https://tiktok.com/@your-page",
+    "youtube": "يوتيوب",
+    "youtubePlaceholder": "https://youtube.com/@your-channel",
+    "whatsapp": "واتساب",
+    "whatsappPlaceholder": "https://wa.me/213XXXXXXXXX"
+  },
+  "seo": {
+    "metaTitle": "عنوان المeta",
+    "metaTitlePlaceholder": "متجرك — شعارك",
+    "metaTitleHint": "يُفضّل حتى 60 حرفًا.",
+    "metaDescription": "وصف Meta",
+    "metaDescriptionPlaceholder": "ملخص قصير لمحركات البحث…",
+    "metaDescriptionHint": "يُفضّل حتى 160 حرفًا.",
+    "defaultSocialImage": "صورة المشاركة الافتراضية",
+    "defaultSocialImageDescription": "تُستخدم عند مشاركة روابط المتجر."
+  },
+  "saveStatus": {
+    "idle": "تم حفظ كل التغييرات",
+    "dirty": "تغييرات غير محفوظة",
+    "unsaved": "تغييرات غير محفوظة",
+    "saving": "جاري الحفظ…",
+    "saved": "تم حفظ كل التغييرات",
+    "error": "فشل الحفظ"
+  },
+  "toasts": {
+    "saved": "تم حفظ إعدادات المتجر",
+    "saveFailed": "تعذّر حفظ الإعدادات",
+    "imageUploaded": "تم رفع الصورة"
+  },
+  "errors": {
+    "generic": "حدث خطأ. يرجى المحاولة مجددًا.",
+    "auth_required": "يرجى تسجيل الدخول للمتابعة.",
+    "store_not_found": "المتجر غير موجود.",
+    "save_failed": "تعذّر حفظ الإعدادات.",
+    "validation_failed": "يرجى تصحيح الحقول المظللة.",
+    "name_required": "اسم المتجر مطلوب.",
+    "name_too_long": "اسم المتجر طويل جدًا.",
+    "slug_invalid": "استخدم أحرفًا صغيرة وأرقامًا وشرطات (3–63 حرفًا).",
+    "slug_taken": "رابط المتجر مستخدم بالفعل.",
+    "description_too_long": "الوصف طويل جدًا.",
+    "email_invalid": "أدخل بريدًا إلكترونيًا صالحًا.",
+    "phone_too_long": "رقم الهاتف طويل جدًا.",
+    "url_invalid": "أدخل رابطًا صالحًا يبدأ بـ http:// أو https://.",
+    "currency_invalid": "اختر عملة صالحة.",
+    "language_invalid": "اختر لغة صالحة.",
+    "timezone_invalid": "اختر منطقة زمنية صالحة.",
+    "date_format_invalid": "اختر تنسيق تاريخ صالح.",
+    "company_name_too_long": "اسم الشركة طويل جدًا.",
+    "tax_number_too_long": "الرقم الجبائي طويل جدًا.",
+    "address_too_long": "العنوان طويل جدًا.",
+    "country_invalid": "اختر بلدًا صالحًا.",
+    "city_too_long": "اسم المدينة طويل جدًا.",
+    "postal_code_too_long": "الرمز البريدي طويل جدًا.",
+    "meta_title_too_long": "عنوان Meta طويل جدًا.",
+    "meta_description_too_long": "وصف Meta طويل جدًا.",
+    "image_type": "نوع الصورة غير مدعوم.",
+    "image_size": "يجب ألا يتجاوز حجم الصورة 5 ميغابايت.",
+    "storage_upload_failed": "فشل رفع الصورة.",
+    "upload_network_error": "خطأ شبكة أثناء الرفع."
+  }
+}

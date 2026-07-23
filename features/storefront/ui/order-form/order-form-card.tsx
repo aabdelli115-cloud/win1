@@ -47,6 +47,7 @@ type OrderFormCardProps = {
   className?: string;
   showMobileStickySubmit?: boolean;
   onSubmitted?: () => void;
+  disabled?: boolean;
 };
 
 export function OrderFormCard({
@@ -58,6 +59,7 @@ export function OrderFormCard({
   className,
   showMobileStickySubmit = true,
   onSubmitted,
+  disabled = false,
 }: OrderFormCardProps) {
   const t = useTranslations("storefront");
   const variants = product.variants;
@@ -213,7 +215,7 @@ export function OrderFormCard({
   const submitButton = (
     <motion.button
       type="button"
-      disabled={pending}
+      disabled={pending || disabled}
       whileHover={{ scale: pending ? 1 : 1.01 }}
       whileTap={{ scale: pending ? 1 : 0.99 }}
       onClick={handleSubmit}

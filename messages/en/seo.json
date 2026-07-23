@@ -1,0 +1,199 @@
+{
+  "title": "SEO Suite",
+  "subtitle": "Optimize every page of your store for search engines and social sharing.",
+  "tabsLabel": "SEO sections",
+  "tabs": {
+    "overview": "Overview",
+    "global": "Global Settings",
+    "pages": "Page SEO",
+    "social": "Social SEO",
+    "structured": "Structured Data",
+    "sitemap": "Sitemap",
+    "robots": "Robots.txt",
+    "redirects": "Redirects",
+    "brokenLinks": "Broken Links",
+    "images": "Image SEO",
+    "analyzer": "SEO Analyzer",
+    "content": "Content Checker",
+    "searchConsole": "Search Console"
+  },
+  "actions": {
+    "save": "Save changes",
+    "saved": "Saved",
+    "runScan": "Run SEO scan"
+  },
+  "toast": {
+    "saved": "SEO settings saved",
+    "scanComplete": "SEO scan completed",
+    "redirectSaved": "Redirect saved",
+    "imported": "{count} redirects imported",
+    "altUpdated": "Alt text updated"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "auth_required": "You must be signed in.",
+    "store_not_found": "Store not found.",
+    "validation_failed": "Please check the form for errors."
+  },
+  "overview": {
+    "healthScore": "SEO Health Score",
+    "indexedPages": "Indexed Pages",
+    "missingMetaTags": "Missing Meta Tags",
+    "brokenLinks": "Broken Links",
+    "missingAltImages": "Missing Alt Images",
+    "redirectCount": "Redirect Count",
+    "pagesWithErrors": "Pages With Errors",
+    "searchPerformance": "Search Performance",
+    "searchConsolePending": "Connect Search Console"
+  },
+  "global": {
+    "title": "Global SEO Settings",
+    "subtitle": "Default metadata applied across your entire store.",
+    "storeTitle": "Store Title",
+    "storeDescription": "Store Description",
+    "defaultKeywords": "Default Keywords",
+    "keywordsPlaceholder": "ecommerce, algeria, shop",
+    "canonicalDomain": "Canonical Domain",
+    "defaultOgImage": "Default Open Graph Image URL",
+    "brandName": "Brand Name",
+    "favicon": "Favicon URL",
+    "language": "Store Language",
+    "twitterSite": "Twitter @handle"
+  },
+  "pages": {
+    "title": "Page SEO",
+    "subtitle": "SEO status for products, collections, categories, and custom pages.",
+    "empty": "No pages found. Add products to get started.",
+    "complete": "Complete",
+    "incomplete": "Incomplete",
+    "edit": "Edit",
+    "columns": {
+      "title": "Page",
+      "type": "Type",
+      "seoTitle": "SEO Title",
+      "meta": "Meta Status",
+      "actions": "Actions"
+    },
+    "types": {
+      "landing": "Product",
+      "collection": "Collection",
+      "category": "Category",
+      "page": "Custom Page",
+      "blog": "Blog"
+    }
+  },
+  "social": {
+    "title": "Social Previews",
+    "subtitle": "Preview how your store appears when shared on social platforms.",
+    "defaultDescription": "Discover our products and shop online.",
+    "platforms": {
+      "facebook": "Facebook",
+      "twitter": "Twitter / X",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram"
+    }
+  },
+  "structured": {
+    "title": "Structured Data (JSON-LD)",
+    "subtitle": "Enable schema.org markup for rich search results.",
+    "preview": "JSON-LD Preview",
+    "previewHint": "Generated schema based on your enabled types.",
+    "valid": "Schema validation passed.",
+    "invalid": "Validation issues: {errors}",
+    "schemas": {
+      "organization": "Organization",
+      "website": "Website",
+      "product": "Product",
+      "article": "Article",
+      "breadcrumb": "Breadcrumb",
+      "faq": "FAQ",
+      "review": "Review",
+      "localBusiness": "Local Business"
+    }
+  },
+  "sitemap": {
+    "title": "Sitemap Configuration",
+    "subtitle": "Control what appears in your automatic sitemap.xml.",
+    "preview": "Sitemap Preview",
+    "options": {
+      "includeProducts": "Products",
+      "includeCollections": "Collections",
+      "includeCategories": "Categories",
+      "includePages": "Custom Pages",
+      "includeImages": "Images",
+      "includeBlog": "Blog Posts"
+    }
+  },
+  "robots": {
+    "title": "Robots.txt Editor",
+    "subtitle": "Control how search engine crawlers access your store.",
+    "editor": "Robots.txt Content",
+    "preview": "Live Preview"
+  },
+  "redirects": {
+    "title": "Redirect Manager",
+    "subtitle": "Manage 301 and 302 redirects to preserve SEO value.",
+    "add": "Add Redirect",
+    "list": "Active Redirects",
+    "history": "Redirect History",
+    "fromPath": "From Path",
+    "toPath": "To Path",
+    "statusCode": "Status Code",
+    "hits": "Hits",
+    "action": "Action",
+    "date": "Date",
+    "addButton": "Add redirect",
+    "import": "Bulk Import",
+    "export": "Bulk Export",
+    "delete": "Delete"
+  },
+  "brokenLinks": {
+    "title": "Broken Links",
+    "subtitle": "Internal links and images that may return errors.",
+    "empty": "No broken links detected. Run a scan to check.",
+    "url": "URL",
+    "type": "Type",
+    "status": "Status",
+    "suggestion": "Suggestion",
+    "resolve": "Mark resolved"
+  },
+  "images": {
+    "title": "Image SEO",
+    "subtitle": "Alt text, WebP detection, and image optimization status.",
+    "stats": "{total} images · {missing} missing alt · {webp} WebP",
+    "product": "Product",
+    "alt": "Alt Text",
+    "webp": "WebP",
+    "missing": "Missing",
+    "autoFix": "Auto-fix alt"
+  },
+  "analyzer": {
+    "title": "SEO Analyzer",
+    "subtitle": "Scores and recommendations for your store SEO.",
+    "seoScore": "SEO Score",
+    "performanceScore": "Performance",
+    "accessibilityScore": "Accessibility",
+    "bestPractices": "Best Practices",
+    "noIssues": "No issues detected. Your SEO looks great!"
+  },
+  "content": {
+    "title": "Content Checker",
+    "subtitle": "Validate title length, descriptions, keywords, and duplicates.",
+    "titleLength": "Title Length",
+    "descriptionLength": "Description Length",
+    "keywordDensity": "Keyword Density",
+    "headingStructure": "Heading Structure",
+    "duplicateTitles": "Duplicate Titles",
+    "duplicateDescriptions": "Duplicate Descriptions"
+  },
+  "searchConsole": {
+    "title": "Search Console",
+    "subtitle": "Prepare your store for Google Search Console verification.",
+    "verificationToken": "Google Verification Token",
+    "hint": "Add your google-site-verification meta tag content. It will be injected into your store pages.",
+    "siteUrl": "Site URL",
+    "status": "Verification Status",
+    "pending": "Pending verification"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "manager": {
+    "title": "Constructeur de thème",
+    "subtitle": "Personnalisez l'apparence de votre boutique sans écrire de code.",
+    "free": "Gratuit",
+    "active": "Actif",
+    "system": "Intégré",
+    "customize": "Personnaliser",
+    "activate": "Activer",
+    "preview": "Aperçu",
+    "export": "Exporter",
+    "import": "Importer",
+    "duplicate": "Dupliquer",
+    "delete": "Supprimer",
+    "createNew": "Créer un nouveau thème",
+    "moreActions": "Plus d'actions",
+    "customDescription": "Configuration de thème personnalisée",
+    "activateSuccess": "Thème activé avec succès",
+    "createSuccess": "Thème créé avec succès",
+    "duplicateSuccess": "Thème dupliqué avec succès",
+    "deleteSuccess": "Thème supprimé avec succès",
+    "exportSuccess": "Thème exporté avec succès",
+    "importSuccess": "Thème importé avec succès"
+  },
+  "presets": {
+    "default": {
+      "name": "WinMax Par défaut",
+      "description": "Design épuré et moderne pour toute boutique."
+    },
+    "modern": {
+      "name": "Moderne",
+      "description": "Accents bleus audacieux et style contemporain."
+    },
+    "minimal": {
+      "name": "Minimal",
+      "description": "Mise en avant des produits avec une mise en page calme."
+    },
+    "luxury": {
+      "name": "Luxe",
+      "description": "Typographie serif élégante et accents dorés."
+    },
+    "fashion": {
+      "name": "Mode",
+      "description": "Style éditorial pour vêtements et accessoires."
+    },
+    "electronics": {
+      "name": "Électronique",
+      "description": "Palette cyan tech et mise en page nette."
+    },
+    "home": {
+      "name": "Maison",
+      "description": "Verts chaleureux pour produits maison et lifestyle."
+    },
+    "beauty": {
+      "name": "Beauté",
+      "description": "Roses doux et typographie élégante."
+    },
+    "kids": {
+      "name": "Enfants",
+      "description": "Tons violets ludiques et formes arrondies."
+    }
+  },
+  "customizer": {
+    "back": "Retour aux thèmes",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "saved": "Enregistré",
+    "unsaved": "Modifications non enregistrées",
+    "allSaved": "Toutes les modifications enregistrées",
+    "leftSidebar": "Paramètres du thème",
+    "rightSidebar": "Paramètres de section",
+    "viewport": {
+      "label": "Aperçu",
+      "desktop": "Aperçu bureau",
+      "tablet": "Aperçu tablette",
+      "mobile": "Aperçu mobile"
+    },
+    "nav": {
+      "branding": "Image de marque",
+      "colors": "Couleurs",
+      "typography": "Typographie",
+      "buttons": "Boutons",
+      "header": "En-tête",
+      "footer": "Pied de page",
+      "navigation": "Navigation",
+      "productCard": "Fiches produit",
+      "announcementBar": "Bandeau d'annonce",
+      "blog": "Blog",
+      "checkout": "Paiement",
+      "animations": "Animations",
+      "customCss": "CSS personnalisé",
+      "customJs": "JavaScript personnalisé"
+    },
+    "sections": {
+      "branding": {
+        "title": "Image de marque",
+        "logo": "Logo",
+        "favicon": "Favicon",
+        "storeIcon": "Icône boutique",
+        "loadingLogo": "Logo écran de chargement",
+        "browserColor": "Couleur du navigateur",
+        "upload": "Téléverser",
+        "removeImage": "Supprimer l'image"
+      },
+      "colors": {
+        "title": "Couleurs",
+        "mode": "Mode couleur",
+        "contrast": "Ratio de contraste du texte",
+        "modes": {
+          "light": "Clair",
+          "dark": "Sombre",
+          "system": "Système"
+        },
+        "palette": {
+          "primary": "Primaire",
+          "secondary": "Secondaire",
+          "accent": "Accent",
+          "background": "Arrière-plan",
+          "surface": "Surface",
+          "card": "Carte",
+          "border": "Bordure",
+          "text": "Texte",
+          "mutedText": "Texte atténué",
+          "success": "Succès",
+          "warning": "Avertissement",
+          "error": "Erreur",
+          "info": "Info"
+        }
+      },
+      "typography": {
+        "title": "Typographie",
+        "headingFont": "Police des titres",
+        "bodyFont": "Police du corps",
+        "buttonFont": "Police des boutons",
+        "rtlFont": "Police RTL",
+        "baseSize": "Taille de base",
+        "lineHeight": "Hauteur de ligne",
+        "letterSpacing": "Espacement des lettres"
+      },
+      "buttons": {
+        "title": "Boutons",
+        "borderRadius": "Rayon de bordure",
+        "hoverAnimation": "Animation au survol",
+        "focusRing": "Anneau de focus",
+        "animations": {
+          "none": "Aucune",
+          "lift": "Élévation",
+          "glow": "Lueur",
+          "scale": "Échelle"
+        }
+      },
+      "header": {
+        "title": "En-tête",
+        "logoPosition": "Position du logo",
+        "menuPosition": "Position du menu",
+        "search": "Recherche",
+        "wishlist": "Liste de souhaits",
+        "cart": "Panier",
+        "account": "Compte",
+        "languageSwitcher": "Sélecteur de langue",
+        "currencySwitcher": "Sélecteur de devise",
+        "sticky": "En-tête fixe",
+        "transparent": "En-tête transparent",
+        "height": "Hauteur de l'en-tête",
+        "positions": {
+          "left": "Gauche",
+          "center": "Centre",
+          "right": "Droite"
+        }
+      },
+      "footer": {
+        "title": "Pied de page",
+        "newsletter": "Inscription newsletter",
+        "socialLinks": "Liens sociaux",
+        "paymentIcons": "Icônes de paiement",
+        "backgroundColor": "Couleur de fond"
+      },
+      "navigation": {
+        "title": "Navigation",
+        "desktopStyle": "Menu bureau",
+        "mobileStyle": "Menu mobile",
+        "activeState": "État actif",
+        "icons": "Afficher les icônes",
+        "megaMenu": "Méga menu",
+        "megaMenuHint": "Prêt pour l'avenir — support méga menu bientôt disponible",
+        "styles": {
+          "horizontal": "Horizontal",
+          "centered": "Centré",
+          "split": "Divisé",
+          "drawer": "Tiroir",
+          "fullscreen": "Plein écran"
+        },
+        "active": {
+          "underline": "Souligné",
+          "pill": "Pilule",
+          "bold": "Gras"
+        }
+      },
+      "productCard": {
+        "title": "Fiches produit",
+        "imageRatio": "Ratio d'image",
+        "hoverEffect": "Effet au survol",
+        "borderRadius": "Rayon de bordure",
+        "saleBadge": "Badge promo",
+        "discountBadge": "Badge réduction",
+        "quickView": "Aperçu rapide",
+        "addToCart": "Bouton ajouter au panier",
+        "wishlist": "Bouton favoris",
+        "rating": "Note",
+        "stockStatus": "Statut stock",
+        "effects": {
+          "none": "Aucun",
+          "lift": "Élévation",
+          "zoom": "Zoom",
+          "overlay": "Superposition"
+        }
+      },
+      "announcementBar": {
+        "title": "Bandeau d'annonce",
+        "enabled": "Afficher le bandeau",
+        "text": "Texte d'annonce",
+        "dismissible": "Permettre la fermeture"
+      },
+      "blog": {
+        "title": "Blog",
+        "enabled": "Activer la section blog",
+        "layout": "Mise en page",
+        "layouts": {
+          "grid": "Grille",
+          "list": "Liste"
+        }
+      },
+      "checkout": {
+        "title": "Styles de paiement",
+        "layout": "Mise en page",
+        "trustBadges": "Badges de confiance",
+        "layouts": {
+          "single": "Page unique",
+          "multiStep": "Multi-étapes"
+        }
+      },
+      "animations": {
+        "title": "Animations",
+        "pageTransition": "Transition de page",
+        "cardAnimation": "Animation des cartes",
+        "hoverEffects": "Effets au survol",
+        "reducedMotion": "Respecter mouvement réduit",
+        "types": {
+          "none": "Aucune",
+          "fade": "Fondu",
+          "slide": "Glissement",
+          "scale": "Échelle",
+          "fadeUp": "Fondu vers le haut",
+          "stagger": "Décalé"
+        }
+      },
+      "customCss": {
+        "title": "CSS personnalisé",
+        "hint": "Utilisez les variables CSS comme var(--theme-primary). Les motifs dangereux sont bloqués."
+      },
+      "customJs": {
+        "title": "JavaScript personnalisé",
+        "hint": "Optionnel. Restreint pour la sécurité — eval, fetch et accès au stockage sont bloqués."
+      }
+    }
+  },
+  "errors": {
+    "authRequired": "Veuillez vous connecter pour continuer.",
+    "storeNotFound": "Boutique introuvable.",
+    "themeNotFound": "Thème introuvable.",
+    "saveFailed": "Échec de l'enregistrement du thème.",
+    "deleteFailed": "Échec de la suppression du thème.",
+    "activateFailed": "Échec de l'activation du thème.",
+    "duplicateFailed": "Échec de la duplication du thème.",
+    "importFailed": "Échec de l'importation du thème.",
+    "exportFailed": "Échec de l'exportation du thème.",
+    "invalidConfig": "Configuration de thème invalide.",
+    "cssTooLong": "Le CSS personnalisé dépasse la longueur maximale.",
+    "cssUnsafe": "Le CSS personnalisé contient des motifs dangereux.",
+    "jsTooLong": "Le JavaScript personnalisé dépasse la longueur maximale.",
+    "jsUnsafe": "Le JavaScript personnalisé contient des motifs restreints.",
+    "slugTaken": "Un thème avec ce nom existe déjà.",
+    "cannotDeleteSystem": "Les thèmes intégrés ne peuvent pas être supprimés.",
+    "cannotDeleteActive": "Impossible de supprimer le thème actif.",
+    "invalidImport": "Fichier d'importation de thème invalide.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  }
+}

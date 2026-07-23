@@ -19,9 +19,12 @@
     "customers": "Clients",
     "analytics": "Analytiques",
     "marketing": "Marketing",
+    "integrations": "Intégrations",
+    "seo": "SEO",
     "discounts": "Remises",
     "apps": "Applications",
     "themes": "Thèmes",
+    "pages": "Pages de destination",
     "storeSettings": "Paramètres boutique",
     "accountSettings": "Paramètres compte"
   },

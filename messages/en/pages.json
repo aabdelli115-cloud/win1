@@ -1,0 +1,304 @@
+{
+  "title": "Landing pages",
+  "subtitle": "Build high-converting pages with drag and drop.",
+  "createPage": "Create page",
+  "searchPlaceholder": "Search pages…",
+  "filters": {
+    "allStatuses": "All statuses"
+  },
+  "status": {
+    "draft": "Draft",
+    "published": "Published",
+    "scheduled": "Scheduled",
+    "unpublished": "Unpublished"
+  },
+  "table": {
+    "name": "Name",
+    "slug": "Slug",
+    "status": "Status",
+    "views": "Views",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "actions": "Actions"
+  },
+  "pagination": {
+    "showing": "Showing {from}–{to} of {total}",
+    "pageOf": "Page {page} of {totalPages}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "actions": {
+    "edit": "Edit",
+    "preview": "Preview",
+    "publish": "Publish",
+    "draft": "Move to draft",
+    "duplicate": "Duplicate",
+    "delete": "Delete"
+  },
+  "deleteDialog": {
+    "title": "Delete page",
+    "description": "Delete \"{name}\"? This cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "empty": {
+    "title": "No landing pages yet",
+    "description": "Create your first page to start selling with custom layouts."
+  },
+  "toast": {
+    "saved": "Draft saved",
+    "published": "Page published",
+    "drafted": "Moved to draft",
+    "duplicated": "Page duplicated",
+    "deleted": "Page deleted",
+    "restored": "Version restored",
+    "sectionSaved": "Section saved to library",
+    "globalSaved": "Global component saved",
+    "folderCreated": "Folder created",
+    "mediaUploaded": "Media uploaded",
+    "mediaDeleted": "Media deleted"
+  },
+  "errors": {
+    "auth_required": "Sign in required",
+    "store_not_found": "Store not found",
+    "invalid_input": "Invalid input",
+    "slug_conflict": "Slug already in use",
+    "not_found": "Page not found",
+    "unknown": "Something went wrong"
+  },
+  "newPage": {
+    "title": "Create landing page",
+    "subtitle": "Start from a template or blank canvas.",
+    "nameLabel": "Page name",
+    "namePlaceholder": "Summer sale",
+    "create": "Create page"
+  },
+  "builder": {
+    "pageName": "Page name",
+    "devices": {
+      "desktop": "Desktop",
+      "tablet": "Tablet",
+      "mobile": "Mobile"
+    },
+    "history": "History",
+    "saveDraft": "Save draft",
+    "properties": "Properties",
+    "pageSettings": "Page settings",
+    "emptyCanvas": "Add sections from the left panel",
+    "saveAsReusable": "Save as reusable section",
+    "saveSectionPrompt": "Section name",
+    "revisionHistory": "Revision history",
+    "noRevisions": "No revisions yet",
+    "restore": "Restore",
+    "noSavedSections": "No saved sections yet",
+    "tabs": {
+      "sections": "Sections",
+      "blocks": "Blocks",
+      "templates": "Templates",
+      "saved": "Saved",
+      "global": "Global",
+      "media": "Media"
+    }
+  },
+  "seo": {
+    "slug": "URL slug",
+    "metaTitle": "Meta title",
+    "metaDescription": "Meta description",
+    "ogTitle": "Open Graph title",
+    "ogDescription": "Open Graph description",
+    "ogImage": "Open Graph image URL",
+    "twitterTitle": "Twitter title",
+    "twitterDescription": "Twitter description",
+    "canonical": "Canonical URL",
+    "preview": "Search preview"
+  },
+  "global": {
+    "header": "Header",
+    "footer": "Footer",
+    "announcement_bar": "Announcement bar",
+    "sticky_buy_button": "Sticky buy button",
+    "floating_whatsapp": "Floating WhatsApp",
+    "textPlaceholder": "Text content",
+    "urlPlaceholder": "Link URL",
+    "save": "Save"
+  },
+  "media": {
+    "search": "Search media",
+    "folderNamePrompt": "Folder name",
+    "folders": "{count} folders",
+    "empty": "No media uploaded yet"
+  },
+  "sections": {
+    "hero": "Hero",
+    "features": "Features",
+    "benefits": "Benefits",
+    "imageGallery": "Image gallery",
+    "video": "Video",
+    "testimonials": "Testimonials",
+    "beforeAfter": "Before & after",
+    "faq": "FAQ",
+    "pricing": "Pricing",
+    "countdownTimer": "Countdown",
+    "offer": "Offer",
+    "productInformation": "Product info",
+    "productVariants": "Variants",
+    "trustBadges": "Trust badges",
+    "guarantee": "Guarantee",
+    "statistics": "Statistics",
+    "comparisonTable": "Comparison",
+    "cta": "Call to action",
+    "newsletter": "Newsletter",
+    "contact": "Contact",
+    "map": "Map",
+    "instagramFeed": "Instagram",
+    "tiktokFeed": "TikTok",
+    "whatsappButton": "WhatsApp",
+    "footer": "Footer",
+    "customHtml": "Custom HTML",
+    "spacer": "Spacer",
+    "divider": "Divider"
+  },
+  "templates": {
+    "productLanding": {
+      "name": "Product landing",
+      "description": "Hero, product details, features, and CTA."
+    },
+    "blackFriday": {
+      "name": "Black Friday",
+      "description": "Countdown, offer, and pricing blocks."
+    },
+    "flashSale": {
+      "name": "Flash sale",
+      "description": "Urgency-focused layout with trust badges."
+    },
+    "singleProduct": {
+      "name": "Single product",
+      "description": "Focused PDP-style landing page."
+    },
+    "multiProduct": {
+      "name": "Multi product",
+      "description": "Gallery and feature grid for catalogs."
+    },
+    "leadGeneration": {
+      "name": "Lead generation",
+      "description": "Capture emails with benefits and FAQ."
+    },
+    "comingSoon": {
+      "name": "Coming soon",
+      "description": "Launch countdown with newsletter signup."
+    },
+    "thankYou": {
+      "name": "Thank you",
+      "description": "Post-purchase confirmation page."
+    }
+  },
+  "editor": {
+    "content": "Content",
+    "noFields": "This section has no editable fields.",
+    "props": {
+      "headline": "Headline",
+      "subheadline": "Subheadline",
+      "title": "Title",
+      "subtitle": "Subtitle",
+      "description": "Description",
+      "ctaLabel": "Button label",
+      "ctaUrl": "Button URL",
+      "imageUrl": "Image URL",
+      "videoUrl": "Video URL",
+      "html": "HTML",
+      "alignment": "Alignment",
+      "columns": "Columns",
+      "addItem": "Add item",
+      "itemTitle": "Item title",
+      "itemDescription": "Item description",
+      "icon": "Icon",
+      "addImage": "Add image",
+      "altText": "Alt text",
+      "caption": "Caption",
+      "posterUrl": "Poster image URL",
+      "autoplay": "Autoplay",
+      "name": "Name",
+      "quote": "Quote",
+      "rating": "Rating",
+      "avatarUrl": "Avatar URL",
+      "beforeImage": "Before image",
+      "afterImage": "After image",
+      "beforeLabel": "Before label",
+      "afterLabel": "After label",
+      "question": "Question",
+      "answer": "Answer",
+      "addPlan": "Add plan",
+      "planName": "Plan name",
+      "price": "Price",
+      "featuresList": "Features (one per line)",
+      "highlighted": "Highlighted",
+      "endDate": "End date",
+      "showDays": "Show days",
+      "discountLabel": "Discount label",
+      "addVariant": "Add variant",
+      "variantLabel": "Variant label",
+      "variantValue": "Variant value",
+      "addBadge": "Add badge",
+      "label": "Label",
+      "addStat": "Add statistic",
+      "statValue": "Value",
+      "statLabel": "Label",
+      "tableHeaders": "Table headers (one per line)",
+      "tableRows": "Table rows (one per line)",
+      "buttonLabel": "Button label",
+      "placeholder": "Placeholder",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "showForm": "Show form",
+      "embedUrl": "Embed URL",
+      "height": "Height",
+      "profileUrl": "Profile URL",
+      "embedHtml": "Embed HTML",
+      "message": "Message",
+      "copyright": "Copyright text",
+      "addLink": "Add link",
+      "linkLabel": "Link label",
+      "linkUrl": "Link URL",
+      "dividerStyle": "Divider style",
+      "dividerSolid": "Solid",
+      "dividerDashed": "Dashed",
+      "dividerDotted": "Dotted",
+      "dividerColor": "Divider color"
+    },
+    "styles": {
+      "title": "Styles",
+      "breakpointHint": "Editing styles for {breakpoint} breakpoint",
+      "spacing": "Spacing",
+      "paddingTop": "Padding top",
+      "paddingBottom": "Padding bottom",
+      "paddingStart": "Padding start",
+      "paddingEnd": "Padding end",
+      "marginTop": "Margin top",
+      "marginBottom": "Margin bottom",
+      "background": "Background",
+      "backgroundColor": "Background color",
+      "backgroundImage": "Background image URL",
+      "backgroundSize": "Background size",
+      "backgroundPosition": "Background position",
+      "overlayColor": "Overlay color",
+      "overlayOpacity": "Overlay opacity",
+      "typography": "Typography",
+      "textColor": "Text color",
+      "fontSize": "Font size",
+      "fontWeight": "Font weight",
+      "textAlign": "Text align",
+      "alignStart": "Start",
+      "alignCenter": "Center",
+      "alignEnd": "End",
+      "border": "Border",
+      "borderWidth": "Border width",
+      "borderColor": "Border color",
+      "borderRadius": "Radius",
+      "boxShadow": "Shadow",
+      "shadow": "Shadow",
+      "visibility": "Visibility",
+      "hidden": "Hidden on this breakpoint"
+    }
+  }
+}

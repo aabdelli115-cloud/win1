@@ -22,8 +22,8 @@ export const AUTH_ROUTES = [
 /** Role → allowed route prefixes. Used by route guards in Phase 1. */
 export const ROLE_ROUTE_ACCESS: Record<UserRole, readonly string[]> = {
   admin: ["/admin"],
-  merchant: ["/dashboard"],
-  staff: ["/dashboard"],
+  merchant: ["/dashboard", "/onboarding"],
+  staff: ["/dashboard", "/onboarding"],
   customer: ["/account"],
 } as const;
 

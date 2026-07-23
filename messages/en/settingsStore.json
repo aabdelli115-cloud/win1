@@ -1,0 +1,150 @@
+{
+  "title": "Store settings",
+  "subtitle": "Manage your store identity, branding, localization, and SEO.",
+  "sections": {
+    "general": "General information",
+    "branding": "Branding",
+    "localization": "Localization",
+    "business": "Business information",
+    "social": "Social links",
+    "seo": "SEO"
+  },
+  "general": {
+    "storeName": "Store name",
+    "storeNamePlaceholder": "e.g. Elegance Store",
+    "storeSlug": "Store slug",
+    "storeSlugPlaceholder": "elegance-store",
+    "storeSlugHint": "Your storefront: winmax.dz/stores/{slug}",
+    "storeDescription": "Store description",
+    "storeDescriptionPlaceholder": "Tell customers what your store is about…",
+    "supportEmail": "Support email",
+    "supportEmailPlaceholder": "hello@example.com",
+    "supportPhone": "Support phone",
+    "supportPhonePlaceholder": "+213 555 00 00 00"
+  },
+  "branding": {
+    "description": "Upload logos and cover images stored securely in Supabase.",
+    "logo": "Store logo",
+    "logoDescription": "Square image, recommended 512×512 px.",
+    "favicon": "Favicon",
+    "faviconDescription": "Browser tab icon, 32×32 px or larger.",
+    "coverImage": "Cover image",
+    "coverDescription": "Hero banner for your storefront.",
+    "uploadHint": "Click or drop an image",
+    "replaceImage": "Replace image",
+    "removeImage": "Remove image"
+  },
+  "localization": {
+    "currency": "Currency",
+    "language": "Default language",
+    "timezone": "Timezone",
+    "dateFormat": "Date format",
+    "languages": {
+      "ar": "Arabic",
+      "fr": "French",
+      "en": "English"
+    },
+    "currencies": {
+      "DZD": "Algerian dinar (DZD)",
+      "EUR": "Euro (EUR)",
+      "USD": "US dollar (USD)",
+      "MAD": "Moroccan dirham (MAD)",
+      "TND": "Tunisian dinar (TND)"
+    },
+    "timezones": {
+      "Africa/Algiers": "Algiers (UTC+1)",
+      "Africa/Casablanca": "Casablanca",
+      "Africa/Tunis": "Tunis",
+      "Europe/Paris": "Paris",
+      "Europe/London": "London",
+      "UTC": "UTC"
+    }
+  },
+  "business": {
+    "companyName": "Company name",
+    "companyNamePlaceholder": "Legal business name",
+    "taxNumber": "Tax number",
+    "taxNumberPlaceholder": "NIF / VAT number",
+    "address": "Address",
+    "addressPlaceholder": "Street address",
+    "country": "Country",
+    "city": "City",
+    "cityPlaceholder": "City",
+    "postalCode": "Postal code",
+    "postalCodePlaceholder": "16000",
+    "countries": {
+      "DZ": "Algeria",
+      "MA": "Morocco",
+      "TN": "Tunisia",
+      "FR": "France",
+      "US": "United States",
+      "GB": "United Kingdom"
+    }
+  },
+  "social": {
+    "facebook": "Facebook",
+    "facebookPlaceholder": "https://facebook.com/your-page",
+    "instagram": "Instagram",
+    "instagramPlaceholder": "https://instagram.com/your-page",
+    "tiktok": "TikTok",
+    "tiktokPlaceholder": "https://tiktok.com/@your-page",
+    "youtube": "YouTube",
+    "youtubePlaceholder": "https://youtube.com/@your-channel",
+    "whatsapp": "WhatsApp",
+    "whatsappPlaceholder": "https://wa.me/213XXXXXXXXX"
+  },
+  "seo": {
+    "metaTitle": "Meta title",
+    "metaTitlePlaceholder": "Your store — tagline",
+    "metaTitleHint": "Recommended up to 60 characters.",
+    "metaDescription": "Meta description",
+    "metaDescriptionPlaceholder": "Short summary for search engines…",
+    "metaDescriptionHint": "Recommended up to 160 characters.",
+    "defaultSocialImage": "Default social image",
+    "defaultSocialImageDescription": "Used when sharing links on social networks."
+  },
+  "saveStatus": {
+    "idle": "All changes saved",
+    "dirty": "Unsaved changes",
+    "unsaved": "Unsaved changes",
+    "saving": "Saving…",
+    "saved": "All changes saved",
+    "error": "Save failed"
+  },
+  "toasts": {
+    "saved": "Store settings saved",
+    "saveFailed": "Could not save settings",
+    "imageUploaded": "Image uploaded"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "auth_required": "Please sign in to continue.",
+    "store_not_found": "Store not found.",
+    "save_failed": "Could not save settings.",
+    "validation_failed": "Please fix the highlighted fields.",
+    "name_required": "Store name is required.",
+    "name_too_long": "Store name is too long.",
+    "slug_invalid": "Use lowercase letters, numbers, and hyphens (3–63 characters).",
+    "slug_taken": "This store URL is already taken.",
+    "description_too_long": "Description is too long.",
+    "email_invalid": "Enter a valid email address.",
+    "phone_too_long": "Phone number is too long.",
+    "url_invalid": "Enter a valid URL starting with http:// or https://.",
+    "currency_invalid": "Select a valid currency.",
+    "language_invalid": "Select a valid language.",
+    "timezone_invalid": "Select a valid timezone.",
+    "date_format_invalid": "Select a valid date format.",
+    "company_name_too_long": "Company name is too long.",
+    "tax_number_too_long": "Tax number is too long.",
+    "address_too_long": "Address is too long.",
+    "country_invalid": "Select a valid country.",
+    "city_too_long": "City name is too long.",
+    "postal_code_too_long": "Postal code is too long.",
+    "meta_title_too_long": "Meta title is too long.",
+    "meta_description_too_long": "Meta description is too long.",
+    "image_type": "Unsupported image type.",
+    "image_size": "Image must be 5 MB or smaller.",
+    "storage_upload_failed": "Image upload failed.",
+    "upload_network_error": "Network error during upload."
+  }
+}

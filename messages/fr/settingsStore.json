@@ -1,0 +1,150 @@
+{
+  "title": "Paramètres boutique",
+  "subtitle": "Gérez l'identité, la marque, la localisation et le SEO de votre boutique.",
+  "sections": {
+    "general": "Informations générales",
+    "branding": "Image de marque",
+    "localization": "Localisation",
+    "business": "Informations légales",
+    "social": "Réseaux sociaux",
+    "seo": "SEO"
+  },
+  "general": {
+    "storeName": "Nom de la boutique",
+    "storeNamePlaceholder": "ex. Boutique Élégance",
+    "storeSlug": "Slug boutique",
+    "storeSlugPlaceholder": "boutique-elegance",
+    "storeSlugHint": "Vitrine : winmax.dz/stores/{slug}",
+    "storeDescription": "Description",
+    "storeDescriptionPlaceholder": "Présentez votre boutique aux clients…",
+    "supportEmail": "E-mail support",
+    "supportEmailPlaceholder": "hello@example.com",
+    "supportPhone": "Téléphone support",
+    "supportPhonePlaceholder": "+213 555 00 00 00"
+  },
+  "branding": {
+    "description": "Téléversez logo et couverture — stockés dans Supabase.",
+    "logo": "Logo",
+    "logoDescription": "Image carrée, 512×512 px recommandé.",
+    "favicon": "Favicon",
+    "faviconDescription": "Icône d'onglet, 32×32 px ou plus.",
+    "coverImage": "Image de couverture",
+    "coverDescription": "Bannière principale de la vitrine.",
+    "uploadHint": "Cliquez ou déposez une image",
+    "replaceImage": "Remplacer l'image",
+    "removeImage": "Supprimer l'image"
+  },
+  "localization": {
+    "currency": "Devise",
+    "language": "Langue par défaut",
+    "timezone": "Fuseau horaire",
+    "dateFormat": "Format de date",
+    "languages": {
+      "ar": "Arabe",
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "currencies": {
+      "DZD": "Dinar algérien (DZD)",
+      "EUR": "Euro (EUR)",
+      "USD": "Dollar US (USD)",
+      "MAD": "Dirham marocain (MAD)",
+      "TND": "Dinar tunisien (TND)"
+    },
+    "timezones": {
+      "Africa/Algiers": "Alger (UTC+1)",
+      "Africa/Casablanca": "Casablanca",
+      "Africa/Tunis": "Tunis",
+      "Europe/Paris": "Paris",
+      "Europe/London": "Londres",
+      "UTC": "UTC"
+    }
+  },
+  "business": {
+    "companyName": "Raison sociale",
+    "companyNamePlaceholder": "Nom légal de l'entreprise",
+    "taxNumber": "Numéro fiscal",
+    "taxNumberPlaceholder": "NIF / TVA",
+    "address": "Adresse",
+    "addressPlaceholder": "Adresse postale",
+    "country": "Pays",
+    "city": "Ville",
+    "cityPlaceholder": "Ville",
+    "postalCode": "Code postal",
+    "postalCodePlaceholder": "16000",
+    "countries": {
+      "DZ": "Algérie",
+      "MA": "Maroc",
+      "TN": "Tunisie",
+      "FR": "France",
+      "US": "États-Unis",
+      "GB": "Royaume-Uni"
+    }
+  },
+  "social": {
+    "facebook": "Facebook",
+    "facebookPlaceholder": "https://facebook.com/votre-page",
+    "instagram": "Instagram",
+    "instagramPlaceholder": "https://instagram.com/votre-page",
+    "tiktok": "TikTok",
+    "tiktokPlaceholder": "https://tiktok.com/@votre-page",
+    "youtube": "YouTube",
+    "youtubePlaceholder": "https://youtube.com/@votre-chaine",
+    "whatsapp": "WhatsApp",
+    "whatsappPlaceholder": "https://wa.me/213XXXXXXXXX"
+  },
+  "seo": {
+    "metaTitle": "Titre meta",
+    "metaTitlePlaceholder": "Votre boutique — slogan",
+    "metaTitleHint": "Recommandé : 60 caractères max.",
+    "metaDescription": "Description meta",
+    "metaDescriptionPlaceholder": "Résumé pour les moteurs de recherche…",
+    "metaDescriptionHint": "Recommandé : 160 caractères max.",
+    "defaultSocialImage": "Image sociale par défaut",
+    "defaultSocialImageDescription": "Utilisée lors du partage de liens."
+  },
+  "saveStatus": {
+    "idle": "Toutes les modifications sont enregistrées",
+    "dirty": "Modifications non enregistrées",
+    "unsaved": "Modifications non enregistrées",
+    "saving": "Enregistrement…",
+    "saved": "Toutes les modifications sont enregistrées",
+    "error": "Échec de l'enregistrement"
+  },
+  "toasts": {
+    "saved": "Paramètres boutique enregistrés",
+    "saveFailed": "Impossible d'enregistrer les paramètres",
+    "imageUploaded": "Image téléversée"
+  },
+  "errors": {
+    "generic": "Une erreur s'est produite. Réessayez.",
+    "auth_required": "Connectez-vous pour continuer.",
+    "store_not_found": "Boutique introuvable.",
+    "save_failed": "Impossible d'enregistrer les paramètres.",
+    "validation_failed": "Corrigez les champs en surbrillance.",
+    "name_required": "Le nom de la boutique est requis.",
+    "name_too_long": "Le nom est trop long.",
+    "slug_invalid": "Utilisez des minuscules, chiffres et tirets (3–63 car.).",
+    "slug_taken": "Cette URL est déjà prise.",
+    "description_too_long": "La description est trop longue.",
+    "email_invalid": "Entrez une adresse e-mail valide.",
+    "phone_too_long": "Le numéro est trop long.",
+    "url_invalid": "Entrez une URL valide (http:// ou https://).",
+    "currency_invalid": "Sélectionnez une devise valide.",
+    "language_invalid": "Sélectionnez une langue valide.",
+    "timezone_invalid": "Sélectionnez un fuseau horaire valide.",
+    "date_format_invalid": "Sélectionnez un format de date valide.",
+    "company_name_too_long": "La raison sociale est trop longue.",
+    "tax_number_too_long": "Le numéro fiscal est trop long.",
+    "address_too_long": "L'adresse est trop longue.",
+    "country_invalid": "Sélectionnez un pays valide.",
+    "city_too_long": "Le nom de ville est trop long.",
+    "postal_code_too_long": "Le code postal est trop long.",
+    "meta_title_too_long": "Le titre meta est trop long.",
+    "meta_description_too_long": "La description meta est trop longue.",
+    "image_type": "Type d'image non pris en charge.",
+    "image_size": "L'image doit faire 5 Mo maximum.",
+    "storage_upload_failed": "Échec du téléversement.",
+    "upload_network_error": "Erreur réseau lors du téléversement."
+  }
+}

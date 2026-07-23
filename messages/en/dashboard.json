@@ -19,9 +19,12 @@
     "customers": "Customers",
     "analytics": "Analytics",
     "marketing": "Marketing",
+    "integrations": "Integrations",
+    "seo": "SEO",
     "discounts": "Discounts",
     "apps": "Applications",
     "themes": "Themes",
+    "pages": "Landing pages",
     "storeSettings": "Store settings",
     "accountSettings": "Account settings"
   },

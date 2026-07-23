@@ -183,9 +183,7 @@ export function MerchantSidebar({
                     pathname === item.href ||
 
                     (item.href !== "/dashboard" &&
-
-                      item.href !== "/dashboard/settings" &&
-
+                      !item.href.startsWith("/dashboard/settings") &&
                       pathname.startsWith(`${item.href}/`));
 
 

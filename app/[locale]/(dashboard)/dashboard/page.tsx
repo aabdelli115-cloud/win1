@@ -92,7 +92,7 @@ export default async function DashboardHomePage({ params }: Props) {
                 },
                 {
                   label: t("home.quickActions.customizeTheme"),
-                  href: "/dashboard/themes",
+                  href: "/dashboard/theme",
                   icon: Palette,
                 },
                 {

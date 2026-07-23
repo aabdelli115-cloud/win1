@@ -1,15 +1,54 @@
 {
-  "title": "Administration",
-  "subtitle": "Aperçu de l'administration de la plateforme.",
-  "panelLabel": "Espace admin",
-  "emptyTitle": "Panneau admin bientôt disponible",
-  "emptyDescription": "L'espace admin est prêt. Connectez votre backend pour gérer boutiques et utilisateurs.",
-  "emptyAction": "Retour à l'accueil",
+  "title": "Administration plateforme",
+  "subtitle": "Exploitez WinMax de manière sécurisée pour les boutiques, utilisateurs et abonnements.",
+  "panelLabel": "Administration plateforme",
+  "actions": {
+    "save": "Enregistrer",
+    "suspend": "Suspendre",
+    "activate": "Activer",
+    "pause": "Mettre en pause",
+    "resolve": "Résoudre",
+    "dismiss": "Ignorer",
+    "approve": "Approuver",
+    "reject": "Rejeter"
+  },
+  "overview": {
+    "stores": "Boutiques",
+    "activeStores": "Boutiques actives",
+    "users": "Utilisateurs",
+    "newUsers": "Nouveaux utilisateurs ce mois",
+    "orders": "Commandes",
+    "gmv": "GMV plateforme",
+    "subscriptions": "Abonnements actifs",
+    "pastDue": "Abonnements en retard"
+  },
+  "table": {
+    "name": "Nom",
+    "owner": "Propriétaire",
+    "status": "Statut",
+    "plan": "Forfait",
+    "created": "Créé",
+    "actions": "Actions",
+    "email": "E-mail",
+    "role": "Rôle",
+    "target": "Cible",
+    "reason": "Motif",
+    "actor": "Acteur",
+    "action": "Action",
+    "entity": "Entité",
+    "periodEnd": "Fin de période"
+  },
+  "empty": "Aucun enregistrement trouvé.",
   "nav": {
     "overview": "Aperçu",
     "stores": "Boutiques",
     "users": "Utilisateurs",
+    "organizations": "Organisations",
     "billing": "Facturation",
-    "system": "Système"
+    "system": "Paramètres globaux",
+    "analytics": "Analytique",
+    "audit": "Journal d'audit",
+    "reports": "Signalements",
+    "moderation": "Modération"
   }
 }

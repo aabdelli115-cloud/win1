@@ -36,3 +36,14 @@ export async function requireAuthUser(): Promise<AuthUser> {
 
   return user;
 }
+
+/** Requires a platform administrator. Do not use this for merchant routes. */
+export async function requireAdminUser(): Promise<AuthUser> {
+  const user = await requireAuthUser();
+
+  if (user.role !== "admin") {
+    throw new Error("Platform administrator access required.");
+  }
+
+  return user;
+}

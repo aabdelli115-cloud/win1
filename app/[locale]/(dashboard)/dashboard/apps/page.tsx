@@ -1,13 +1,30 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { MessageSquare, Puzzle, Truck } from "lucide-react";
+import { createSupabaseServerClient } from "@/infrastructure/supabase/server";
+import { getMerchantStore } from "@/infrastructure/store/get-merchant-store";
 import { PageContainer } from "@/shared/ui/page-container";
-import { PageHeader } from "@/shared/ui/page-header";
-import { EmptyState } from "@/components/ui/empty-state";
-import { Button } from "@/components/ui/button";
-import { AppCard } from "@/features/dashboard/ui/app-card";
+import { localeRedirect } from "@/shared/i18n/server-redirect";
+import {
+  DEFAULT_MARKETPLACE_PAGE_SIZE,
+} from "@/features/apps/lib/constants";
+import type {
+  MarketplaceAppCategory,
+  MarketplaceSortOption,
+} from "@/features/apps/lib/types";
+import {
+  MarketplaceHomeClient,
+  getMarketplaceOverview,
+  listMarketplaceApps,
+} from "@/features/apps";
 
-type Props = { params: Promise<{ locale: string }> };
+type Props = {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+function first(value: string | string[] | undefined): string | undefined {
+  return Array.isArray(value) ? value[0] : value;
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -15,60 +32,53 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: t("dashboard.apps") };
 }
 
-export default async function AppsPage({ params }: Props) {
+export default async function AppsPage({ params, searchParams }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations("dashboard");
+
+  const sp = await searchParams;
+  const search = first(sp.q) ?? "";
+  const category =
+    (first(sp.category) as MarketplaceAppCategory | "all" | undefined) ?? "all";
+  const sort = (first(sp.sort) as MarketplaceSortOption | undefined) ?? "featured";
+  const page = Math.max(1, Number.parseInt(first(sp.page) ?? "1", 10) || 1);
+  const pageSize =
+    Number.parseInt(first(sp.pageSize) ?? String(DEFAULT_MARKETPLACE_PAGE_SIZE), 10) ||
+    DEFAULT_MARKETPLACE_PAGE_SIZE;
+
+  const supabase = await createSupabaseServerClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) {
+    await localeRedirect("/login");
+  }
+
+  const store = await getMerchantStore(supabase, user!.id);
+
+  if (!store) {
+    await localeRedirect("/onboarding");
+  }
+
+  const [result, overview] = await Promise.all([
+    listMarketplaceApps(supabase, store!.id, {
+      search,
+      category,
+      sort,
+      page,
+      pageSize,
+    }),
+    getMarketplaceOverview(supabase, store!.id),
+  ]);
 
   return (
     <PageContainer>
-      <PageHeader
-        title={t("apps.title")}
-        description={t("apps.subtitle")}
-        action={
-          <Button variant="outline" type="button">
-            {t("apps.browse")}
-          </Button>
-        }
+      <MarketplaceHomeClient
+        initial={result}
+        overview={overview}
+        query={{ search, category, sort, page, pageSize }}
       />
-
-      <section className="space-y-4">
-        <h2 className="text-sm font-semibold text-muted-foreground">
-          {t("apps.installed")}
-        </h2>
-        <EmptyState
-          icon={Puzzle}
-          title={t("apps.emptyTitle")}
-          description={t("apps.emptyDescription")}
-          action={{ label: t("apps.emptyAction") }}
-        />
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-sm font-semibold text-muted-foreground">
-          {t("apps.available")}
-        </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <AppCard
-            name={t("apps.items.shipping.name")}
-            description={t("apps.items.shipping.description")}
-            installLabel={t("apps.install")}
-            icon={Truck}
-          />
-          <AppCard
-            name={t("apps.items.sms.name")}
-            description={t("apps.items.sms.description")}
-            installLabel={t("apps.install")}
-            icon={MessageSquare}
-          />
-          <AppCard
-            name={t("apps.items.reviews.name")}
-            description={t("apps.items.reviews.description")}
-            installLabel={t("apps.install")}
-            icon={MessageSquare}
-          />
-        </div>
-      </section>
     </PageContainer>
   );
 }

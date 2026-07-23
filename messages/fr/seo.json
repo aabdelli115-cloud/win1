@@ -1,0 +1,199 @@
+{
+  "title": "Suite SEO",
+  "subtitle": "Optimisez chaque page de votre boutique pour les moteurs de recherche et le partage social.",
+  "tabsLabel": "Sections SEO",
+  "tabs": {
+    "overview": "Aperçu",
+    "global": "Paramètres globaux",
+    "pages": "SEO des pages",
+    "social": "SEO social",
+    "structured": "Données structurées",
+    "sitemap": "Plan du site",
+    "robots": "Robots.txt",
+    "redirects": "Redirections",
+    "brokenLinks": "Liens cassés",
+    "images": "SEO images",
+    "analyzer": "Analyseur SEO",
+    "content": "Vérificateur de contenu",
+    "searchConsole": "Search Console"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "runScan": "Lancer l'analyse SEO"
+  },
+  "toast": {
+    "saved": "Paramètres SEO enregistrés",
+    "scanComplete": "Analyse SEO terminée",
+    "redirectSaved": "Redirection enregistrée",
+    "imported": "{count} redirections importées",
+    "altUpdated": "Texte alternatif mis à jour"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue. Veuillez réessayer.",
+    "auth_required": "Vous devez être connecté.",
+    "store_not_found": "Boutique introuvable.",
+    "validation_failed": "Veuillez corriger les erreurs du formulaire."
+  },
+  "overview": {
+    "healthScore": "Score SEO",
+    "indexedPages": "Pages indexées",
+    "missingMetaTags": "Balises meta manquantes",
+    "brokenLinks": "Liens cassés",
+    "missingAltImages": "Images sans alt",
+    "redirectCount": "Redirections",
+    "pagesWithErrors": "Pages avec erreurs",
+    "searchPerformance": "Performance de recherche",
+    "searchConsolePending": "Connecter Search Console"
+  },
+  "global": {
+    "title": "Paramètres SEO globaux",
+    "subtitle": "Métadonnées par défaut appliquées à toute la boutique.",
+    "storeTitle": "Titre de la boutique",
+    "storeDescription": "Description de la boutique",
+    "defaultKeywords": "Mots-clés par défaut",
+    "keywordsPlaceholder": "ecommerce, algerie, boutique",
+    "canonicalDomain": "Domaine canonique",
+    "defaultOgImage": "Image Open Graph par défaut",
+    "brandName": "Nom de marque",
+    "favicon": "URL du favicon",
+    "language": "Langue de la boutique",
+    "twitterSite": "Compte Twitter @"
+  },
+  "pages": {
+    "title": "SEO des pages",
+    "subtitle": "État SEO des produits, collections, catégories et pages personnalisées.",
+    "empty": "Aucune page trouvée. Ajoutez des produits pour commencer.",
+    "complete": "Complet",
+    "incomplete": "Incomplet",
+    "edit": "Modifier",
+    "columns": {
+      "title": "Page",
+      "type": "Type",
+      "seoTitle": "Titre SEO",
+      "meta": "Statut meta",
+      "actions": "Actions"
+    },
+    "types": {
+      "landing": "Produit",
+      "collection": "Collection",
+      "category": "Catégorie",
+      "page": "Page personnalisée",
+      "blog": "Blog"
+    }
+  },
+  "social": {
+    "title": "Aperçus sociaux",
+    "subtitle": "Prévisualisez l'apparence de votre boutique sur les réseaux sociaux.",
+    "defaultDescription": "Découvrez nos produits et achetez en ligne.",
+    "platforms": {
+      "facebook": "Facebook",
+      "twitter": "Twitter / X",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram"
+    }
+  },
+  "structured": {
+    "title": "Données structurées (JSON-LD)",
+    "subtitle": "Activez le balisage schema.org pour des résultats enrichis.",
+    "preview": "Aperçu JSON-LD",
+    "previewHint": "Schéma généré selon les types activés.",
+    "valid": "Validation du schéma réussie.",
+    "invalid": "Problèmes de validation : {errors}",
+    "schemas": {
+      "organization": "Organisation",
+      "website": "Site web",
+      "product": "Produit",
+      "article": "Article",
+      "breadcrumb": "Fil d'Ariane",
+      "faq": "FAQ",
+      "review": "Avis",
+      "localBusiness": "Entreprise locale"
+    }
+  },
+  "sitemap": {
+    "title": "Configuration du sitemap",
+    "subtitle": "Contrôlez le contenu de votre sitemap.xml automatique.",
+    "preview": "Aperçu du sitemap",
+    "options": {
+      "includeProducts": "Produits",
+      "includeCollections": "Collections",
+      "includeCategories": "Catégories",
+      "includePages": "Pages personnalisées",
+      "includeImages": "Images",
+      "includeBlog": "Articles de blog"
+    }
+  },
+  "robots": {
+    "title": "Éditeur robots.txt",
+    "subtitle": "Contrôlez l'accès des robots d'indexation à votre boutique.",
+    "editor": "Contenu robots.txt",
+    "preview": "Aperçu en direct"
+  },
+  "redirects": {
+    "title": "Gestionnaire de redirections",
+    "subtitle": "Gérez les redirections 301 et 302 pour préserver le SEO.",
+    "add": "Ajouter une redirection",
+    "list": "Redirections actives",
+    "history": "Historique des redirections",
+    "fromPath": "Chemin source",
+    "toPath": "Chemin cible",
+    "statusCode": "Code HTTP",
+    "hits": "Visites",
+    "action": "Action",
+    "date": "Date",
+    "addButton": "Ajouter",
+    "import": "Import en masse",
+    "export": "Export en masse",
+    "delete": "Supprimer"
+  },
+  "brokenLinks": {
+    "title": "Liens cassés",
+    "subtitle": "Liens internes et images pouvant retourner des erreurs.",
+    "empty": "Aucun lien cassé détecté. Lancez une analyse.",
+    "url": "URL",
+    "type": "Type",
+    "status": "Statut",
+    "suggestion": "Suggestion",
+    "resolve": "Marquer comme résolu"
+  },
+  "images": {
+    "title": "SEO des images",
+    "subtitle": "Texte alternatif, détection WebP et statut d'optimisation.",
+    "stats": "{total} images · {missing} sans alt · {webp} WebP",
+    "product": "Produit",
+    "alt": "Texte alt",
+    "webp": "WebP",
+    "missing": "Manquant",
+    "autoFix": "Corriger auto."
+  },
+  "analyzer": {
+    "title": "Analyseur SEO",
+    "subtitle": "Scores et recommandations pour le SEO de votre boutique.",
+    "seoScore": "Score SEO",
+    "performanceScore": "Performance",
+    "accessibilityScore": "Accessibilité",
+    "bestPractices": "Bonnes pratiques",
+    "noIssues": "Aucun problème détecté. Votre SEO est excellent !"
+  },
+  "content": {
+    "title": "Vérificateur de contenu",
+    "subtitle": "Validez la longueur des titres, descriptions, mots-clés et doublons.",
+    "titleLength": "Longueur du titre",
+    "descriptionLength": "Longueur de la description",
+    "keywordDensity": "Densité des mots-clés",
+    "headingStructure": "Structure des titres",
+    "duplicateTitles": "Titres en double",
+    "duplicateDescriptions": "Descriptions en double"
+  },
+  "searchConsole": {
+    "title": "Search Console",
+    "subtitle": "Préparez votre boutique pour la vérification Google Search Console.",
+    "verificationToken": "Jeton de vérification Google",
+    "hint": "Ajoutez le contenu de votre balise google-site-verification. Il sera injecté dans vos pages.",
+    "siteUrl": "URL du site",
+    "status": "Statut de vérification",
+    "pending": "Vérification en attente"
+  }
+}

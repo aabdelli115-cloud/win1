@@ -1,0 +1,199 @@
+{
+  "title": "مجموعة SEO",
+  "subtitle": "حسّن كل صفحة في متجرك لمحركات البحث والمشاركة على وسائل التواصل.",
+  "tabsLabel": "أقسام SEO",
+  "tabs": {
+    "overview": "نظرة عامة",
+    "global": "الإعدادات العامة",
+    "pages": "SEO الصفحات",
+    "social": "SEO اجتماعي",
+    "structured": "البيانات المنظمة",
+    "sitemap": "خريطة الموقع",
+    "robots": "Robots.txt",
+    "redirects": "إعادة التوجيه",
+    "brokenLinks": "روابط معطلة",
+    "images": "SEO الصور",
+    "analyzer": "محلل SEO",
+    "content": "فحص المحتوى",
+    "searchConsole": "Search Console"
+  },
+  "actions": {
+    "save": "حفظ التغييرات",
+    "saved": "تم الحفظ",
+    "runScan": "تشغيل فحص SEO"
+  },
+  "toast": {
+    "saved": "تم حفظ إعدادات SEO",
+    "scanComplete": "اكتمل فحص SEO",
+    "redirectSaved": "تم حفظ إعادة التوجيه",
+    "imported": "تم استيراد {count} إعادة توجيه",
+    "altUpdated": "تم تحديث النص البديل"
+  },
+  "errors": {
+    "generic": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+    "auth_required": "يجب تسجيل الدخول.",
+    "store_not_found": "المتجر غير موجود.",
+    "validation_failed": "يرجى تصحيح أخطاء النموذج."
+  },
+  "overview": {
+    "healthScore": "درجة SEO",
+    "indexedPages": "الصفحات المفهرسة",
+    "missingMetaTags": "وسوم meta ناقصة",
+    "brokenLinks": "روابط معطلة",
+    "missingAltImages": "صور بدون alt",
+    "redirectCount": "عدد إعادات التوجيه",
+    "pagesWithErrors": "صفحات بها أخطاء",
+    "searchPerformance": "أداء البحث",
+    "searchConsolePending": "اربط Search Console"
+  },
+  "global": {
+    "title": "إعدادات SEO العامة",
+    "subtitle": "البيانات الوصفية الافتراضية لمتجرك بالكامل.",
+    "storeTitle": "عنوان المتجر",
+    "storeDescription": "وصف المتجر",
+    "defaultKeywords": "الكلمات المفتاحية الافتراضية",
+    "keywordsPlaceholder": "تجارة، الجزائر، متجر",
+    "canonicalDomain": "النطاق الأساسي",
+    "defaultOgImage": "رابط صورة Open Graph الافتراضية",
+    "brandName": "اسم العلامة",
+    "favicon": "رابط Favicon",
+    "language": "لغة المتجر",
+    "twitterSite": "حساب Twitter @"
+  },
+  "pages": {
+    "title": "SEO الصفحات",
+    "subtitle": "حالة SEO للمنتجات والمجموعات والفئات والصفحات المخصصة.",
+    "empty": "لا توجد صفحات. أضف منتجات للبدء.",
+    "complete": "مكتمل",
+    "incomplete": "ناقص",
+    "edit": "تعديل",
+    "columns": {
+      "title": "الصفحة",
+      "type": "النوع",
+      "seoTitle": "عنوان SEO",
+      "meta": "حالة Meta",
+      "actions": "إجراءات"
+    },
+    "types": {
+      "landing": "منتج",
+      "collection": "مجموعة",
+      "category": "فئة",
+      "page": "صفحة مخصصة",
+      "blog": "مدونة"
+    }
+  },
+  "social": {
+    "title": "معاينات اجتماعية",
+    "subtitle": "شاهد كيف يظهر متجرك عند المشاركة على المنصات.",
+    "defaultDescription": "اكتشف منتجاتنا وتسوق عبر الإنترنت.",
+    "platforms": {
+      "facebook": "Facebook",
+      "twitter": "Twitter / X",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram"
+    }
+  },
+  "structured": {
+    "title": "البيانات المنظمة (JSON-LD)",
+    "subtitle": "فعّل schema.org لنتائج بحث غنية.",
+    "preview": "معاينة JSON-LD",
+    "previewHint": "المخطط المُولَّد حسب الأنواع المفعّلة.",
+    "valid": "تم التحقق من المخطط بنجاح.",
+    "invalid": "مشاكل في التحقق: {errors}",
+    "schemas": {
+      "organization": "مؤسسة",
+      "website": "موقع",
+      "product": "منتج",
+      "article": "مقال",
+      "breadcrumb": "مسار التنقل",
+      "faq": "أسئلة شائعة",
+      "review": "تقييم",
+      "localBusiness": "نشاط محلي"
+    }
+  },
+  "sitemap": {
+    "title": "إعداد خريطة الموقع",
+    "subtitle": "تحكم في محتوى sitemap.xml التلقائي.",
+    "preview": "معاينة خريطة الموقع",
+    "options": {
+      "includeProducts": "المنتجات",
+      "includeCollections": "المجموعات",
+      "includeCategories": "الفئات",
+      "includePages": "صفحات مخصصة",
+      "includeImages": "الصور",
+      "includeBlog": "مقالات المدونة"
+    }
+  },
+  "robots": {
+    "title": "محرر robots.txt",
+    "subtitle": "تحكم في وصول زواحف محركات البحث لمتجرك.",
+    "editor": "محتوى robots.txt",
+    "preview": "معاينة مباشرة"
+  },
+  "redirects": {
+    "title": "مدير إعادة التوجيه",
+    "subtitle": "أدر إعادات التوجيه 301 و302 للحفاظ على SEO.",
+    "add": "إضافة إعادة توجيه",
+    "list": "إعادات التوجيه النشطة",
+    "history": "سجل إعادات التوجيه",
+    "fromPath": "المسار المصدر",
+    "toPath": "المسار الهدف",
+    "statusCode": "رمز الحالة",
+    "hits": "الزيارات",
+    "action": "الإجراء",
+    "date": "التاريخ",
+    "addButton": "إضافة",
+    "import": "استيراد جماعي",
+    "export": "تصدير جماعي",
+    "delete": "حذف"
+  },
+  "brokenLinks": {
+    "title": "روابط معطلة",
+    "subtitle": "روابط داخلية وصور قد تُرجع أخطاء.",
+    "empty": "لم يُكتشف روابط معطلة. شغّل فحصاً.",
+    "url": "الرابط",
+    "type": "النوع",
+    "status": "الحالة",
+    "suggestion": "اقتراح",
+    "resolve": "تحديد كمحلول"
+  },
+  "images": {
+    "title": "SEO الصور",
+    "subtitle": "النص البديل، كشف WebP، وحالة التحسين.",
+    "stats": "{total} صورة · {missing} بدون alt · {webp} WebP",
+    "product": "المنتج",
+    "alt": "نص Alt",
+    "webp": "WebP",
+    "missing": "ناقص",
+    "autoFix": "إصلاح تلقائي"
+  },
+  "analyzer": {
+    "title": "محلل SEO",
+    "subtitle": "درجات وتوصيات لـ SEO متجرك.",
+    "seoScore": "درجة SEO",
+    "performanceScore": "الأداء",
+    "accessibilityScore": "إمكانية الوصول",
+    "bestPractices": "أفضل الممارسات",
+    "noIssues": "لا توجد مشاكل. SEO متجرك ممتاز!"
+  },
+  "content": {
+    "title": "فحص المحتوى",
+    "subtitle": "تحقق من طول العناوين والأوصاف والكلمات المفتاحية والتكرار.",
+    "titleLength": "طول العنوان",
+    "descriptionLength": "طول الوصف",
+    "keywordDensity": "كثافة الكلمات المفتاحية",
+    "headingStructure": "هيكل العناوين",
+    "duplicateTitles": "عناوين مكررة",
+    "duplicateDescriptions": "أوصاف مكررة"
+  },
+  "searchConsole": {
+    "title": "Search Console",
+    "subtitle": "جهّز متجرك للتحقق من Google Search Console.",
+    "verificationToken": "رمز التحقق من Google",
+    "hint": "أضف محتوى وسم google-site-verification. سيُحقن في صفحات متجرك.",
+    "siteUrl": "رابط الموقع",
+    "status": "حالة التحقق",
+    "pending": "في انتظار التحقق"
+  }
+}

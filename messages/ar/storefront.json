@@ -1,9 +1,114 @@
 {
+  "nav": {
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "main": "تنقل المتجر",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "search": "بحث"
+  },
+  "home": {
+    "welcome": "مرحباً بك في",
+    "subtitle": "اكتشف منتجات عالية الجودة مع توصيل سريع في الجزائر.",
+    "shopNow": "تسوق الآن",
+    "collections": "المجموعات",
+    "allProducts": "جميع المنتجات",
+    "productsCount": "{count, plural, one {منتج واحد} other {# منتجات}}",
+    "emptyTitle": "لا توجد منتجات",
+    "emptyDescription": "المتجر قيد التجهيز. عد قريباً."
+  },
+  "collection": {
+    "emptyTitle": "لا توجد منتجات في هذه المجموعة",
+    "emptyDescription": "ستظهر المنتجات هنا عند إضافتها."
+  },
+  "product": {
+    "soldOut": "نفدت الكمية",
+    "details": "تفاصيل المنتج"
+  },
+  "search": {
+    "title": "بحث",
+    "placeholder": "ابحث عن المنتجات والمجموعات…",
+    "close": "إغلاق البحث",
+    "noResults": "لا توجد نتائج",
+    "noResultsDescription": "جرّب كلمات مختلفة أو تصفّح جميع المنتجات.",
+    "collection": "مجموعة",
+    "viewAll": "عرض جميع النتائج",
+    "resultsFor": "نتائج \"{query}\"",
+    "emptyQueryTitle": "ابدأ البحث",
+    "emptyQueryDescription": "أدخل اسم منتج أو فئة أو مجموعة.",
+    "collectionsHeading": "المجموعات",
+    "productsHeading": "{count, plural, one {منتج واحد} other {# منتجات}}"
+  },
+  "catalog": {
+    "sort": "ترتيب حسب",
+    "sortFeatured": "مميز",
+    "sortNewest": "الأحدث",
+    "sortPriceAsc": "السعر: من الأقل للأعلى",
+    "sortPriceDesc": "السعر: من الأعلى للأقل",
+    "sortName": "الاسم: أ–ي",
+    "category": "الفئة",
+    "allCategories": "جميع الفئات",
+    "inStockOnly": "متوفر فقط",
+    "onSaleOnly": "تخفيضات فقط",
+    "results": "{count, plural, one {نتيجة واحدة} other {# نتائج}}",
+    "emptyTitle": "لا توجد منتجات مطابقة",
+    "emptyDescription": "جرّب تعديل الفلاتر.",
+    "loadMore": "تحميل المزيد"
+  },
+  "discovery": {
+    "newArrivals": "وصل حديثاً",
+    "trending": "الأكثر رواجاً",
+    "related": "منتجات ذات صلة",
+    "recommended": "موصى به لك",
+    "recentlyViewed": "شاهدت مؤخراً"
+  },
+  "reviews": {
+    "title": "تقييمات العملاء",
+    "verified": "شراء موثّق",
+    "count": "{count, plural, one {تقييم واحد} other {# تقييمات}}"
+  },
+  "wishlist": {
+    "title": "قائمة الأمنيات",
+    "subtitle": "المنتجات التي حفظتها لاحقاً.",
+    "add": "أضف للقائمة",
+    "remove": "أزل من القائمة",
+    "added": "تمت الإضافة للقائمة",
+    "removed": "تمت الإزالة من القائمة",
+    "emptyTitle": "قائمتك فارغة",
+    "emptyDescription": "احفظ المنتجات التي تعجبك عبر أيقونة القلب."
+  },
+  "compare": {
+    "title": "مقارنة المنتجات",
+    "subtitle": "قارن حتى 4 منتجات جنباً إلى جنب.",
+    "add": "أضف للمقارنة",
+    "added": "تمت الإضافة للمقارنة",
+    "removed": "تمت الإزالة من المقارنة",
+    "full": "القائمة ممتلئة (4 كحد أقصى)",
+    "remove": "أزل من المقارنة",
+    "price": "السعر",
+    "category": "الفئة",
+    "brand": "العلامة",
+    "emptyTitle": "لا شيء للمقارنة",
+    "emptyDescription": "أضف منتجات عبر أيقونة الميزان على بطاقات المنتج."
+  },
+  "quickView": {
+    "title": "معاينة سريعة",
+    "viewDetails": "عرض التفاصيل الكاملة"
+  },
+  "quickBuy": {
+    "title": "شراء سريع"
+  },
+  "footer": {
+    "tagline": "تجربة تسوق مميزة مع الدفع عند الاستلام.",
+    "shop": "المتجر",
+    "copyright": "© {year} {storeName}. جميع الحقوق محفوظة.",
+    "codOnly": "الدفع عند الاستلام متاح"
+  },
   "form": {
     "badge": "أكمل طلبك",
     "title": "اطلب الآن",
-    "subtitle": "أدخل معلوماتك وسنتواصل معك قريباً لتأكيد طلبك.",
-    "customerName": "اسم العميل",
+    "subtitle": "املأ معلوماتك وسنتصل بك قريباً لتأكيد الطلب.",
+    "customerName": "الاسم الكامل",
     "customerNamePlaceholder": "أدخل اسمك الكامل",
     "phone": "رقم الهاتف",
     "phonePlaceholder": "0550XXXXXX",
@@ -11,7 +116,7 @@
     "provincePlaceholder": "اختر الولاية",
     "municipality": "البلدية",
     "municipalityPlaceholder": "اختر البلدية",
-    "searchPlaceholder": "ابحث...",
+    "searchPlaceholder": "بحث...",
     "noResults": "لا توجد نتائج",
     "quantity": "الكمية",
     "increaseQuantity": "زيادة الكمية",
@@ -21,9 +126,9 @@
   },
   "summary": {
     "productPrice": "سعر المنتج",
-    "shipping": "الشحن",
+    "shipping": "التوصيل",
     "discount": "الخصم",
-    "total": "الإجمالي",
+    "total": "المجموع",
     "free": "مجاني"
   },
   "trust": {
@@ -38,7 +143,7 @@
   },
   "success": {
     "title": "تم استلام طلبك بنجاح",
-    "message": "سيتواصل معك فريقنا قريباً لتأكيد طلبك.",
+    "message": "سيتواصل معك فريقنا قريباً لتأكيد الطلب.",
     "continue": "متابعة التسوق"
   },
   "errors": {
@@ -46,7 +151,10 @@
     "invalid": "قيمة غير صالحة",
     "store_unavailable": "المتجر غير متاح حالياً",
     "product_unavailable": "المنتج غير متاح",
-    "create_failed": "تعذّر إرسال الطلب. حاول مرة أخرى.",
-    "validation_failed": "يرجى التحقق من الحقول"
+    "create_failed": "تعذر إتمام الطلب. حاول مرة أخرى.",
+    "validation_failed": "تحقق من حقول النموذج",
+    "genericTitle": "حدث خطأ",
+    "genericDescription": "تعذر تحميل المحتوى. يرجى المحاولة مرة أخرى.",
+    "retry": "إعادة المحاولة"
   }
 }

@@ -31,11 +31,23 @@
     "customers": "العملاء",
     "analytics": "التحليلات",
     "marketing": "التسويق",
+    "seo": "SEO",
     "discounts": "الخصومات",
     "apps": "التطبيقات",
+    "appsInstalled": "التطبيقات المثبتة",
+    "appsSettings": "إعدادات التطبيق",
+    "appsDeveloper": "منصة المطور",
     "themes": "القوالب",
+    "pages": "صفحات الهبوط",
+    "theme": "منشئ القالب",
+    "themeCustomize": "تخصيص القالب",
     "storeSettings": "إعدادات المتجر",
-    "accountSettings": "إعدادات الحساب"
+    "accountSettings": "إعدادات الحساب",
+    "integrations": "التكاملات",
+    "integrationsWebhooks": "Webhooks",
+    "integrationsApiKeys": "مفاتيح API",
+    "integrationsSync": "مركز المزامنة",
+    "integrationsLogs": "سجلات التكامل"
   },
   "admin": {
     "title": "الإدارة"

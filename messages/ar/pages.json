@@ -1,0 +1,304 @@
+{
+  "title": "صفحات الهبوط",
+  "subtitle": "أنشئ صفحات تحويل عالية بالسحب والإفلات.",
+  "createPage": "إنشاء صفحة",
+  "searchPlaceholder": "البحث في الصفحات…",
+  "filters": {
+    "allStatuses": "كل الحالات"
+  },
+  "status": {
+    "draft": "مسودة",
+    "published": "منشورة",
+    "scheduled": "مجدولة",
+    "unpublished": "غير منشورة"
+  },
+  "table": {
+    "name": "الاسم",
+    "slug": "المسار",
+    "status": "الحالة",
+    "views": "المشاهدات",
+    "createdAt": "تاريخ الإنشاء",
+    "updatedAt": "آخر تحديث",
+    "actions": "إجراءات"
+  },
+  "pagination": {
+    "showing": "عرض {from}–{to} من {total}",
+    "pageOf": "صفحة {page} من {totalPages}",
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "actions": {
+    "edit": "تعديل",
+    "preview": "معاينة",
+    "publish": "نشر",
+    "draft": "إرجاع لمسودة",
+    "duplicate": "نسخ",
+    "delete": "حذف"
+  },
+  "deleteDialog": {
+    "title": "حذف الصفحة",
+    "description": "حذف «{name}»؟ لا يمكن التراجع.",
+    "cancel": "إلغاء",
+    "confirm": "حذف"
+  },
+  "empty": {
+    "title": "لا توجد صفحات بعد",
+    "description": "أنشئ أول صفحة لبدء البيع بتخطيطات مخصصة."
+  },
+  "toast": {
+    "saved": "تم حفظ المسودة",
+    "published": "تم النشر",
+    "drafted": "أصبحت مسودة",
+    "duplicated": "تم النسخ",
+    "deleted": "تم الحذف",
+    "restored": "تم استعادة النسخة",
+    "sectionSaved": "تم حفظ القسم",
+    "globalSaved": "تم حفظ المكوّن",
+    "folderCreated": "تم إنشاء المجلد",
+    "mediaUploaded": "تم رفع الوسائط",
+    "mediaDeleted": "تم حذف الوسائط"
+  },
+  "errors": {
+    "auth_required": "يلزم تسجيل الدخول",
+    "store_not_found": "المتجر غير موجود",
+    "invalid_input": "مدخلات غير صالحة",
+    "slug_conflict": "المسار مستخدم",
+    "not_found": "الصفحة غير موجودة",
+    "unknown": "حدث خطأ"
+  },
+  "newPage": {
+    "title": "إنشاء صفحة",
+    "subtitle": "ابدأ من قالب أو صفحة فارغة.",
+    "nameLabel": "اسم الصفحة",
+    "namePlaceholder": "تخفيضات الصيف",
+    "create": "إنشاء"
+  },
+  "builder": {
+    "pageName": "اسم الصفحة",
+    "devices": {
+      "desktop": "سطح المكتب",
+      "tablet": "جهاز لوحي",
+      "mobile": "جوال"
+    },
+    "history": "السجل",
+    "saveDraft": "حفظ مسودة",
+    "properties": "الخصائص",
+    "pageSettings": "إعدادات الصفحة",
+    "emptyCanvas": "أضف أقساماً من اللوحة اليسرى",
+    "saveAsReusable": "حفظ كقسم قابل لإعادة الاستخدام",
+    "saveSectionPrompt": "اسم القسم",
+    "revisionHistory": "سجل الإصدارات",
+    "noRevisions": "لا توجد إصدارات",
+    "restore": "استعادة",
+    "noSavedSections": "لا أقسام محفوظة",
+    "tabs": {
+      "sections": "الأقسام",
+      "blocks": "الكتل",
+      "templates": "القوالب",
+      "saved": "محفوظة",
+      "global": "عام",
+      "media": "الوسائط"
+    }
+  },
+  "seo": {
+    "slug": "مسار URL",
+    "metaTitle": "عنوان المeta",
+    "metaDescription": "وصف المeta",
+    "ogTitle": "عنوان Open Graph",
+    "ogDescription": "وصف Open Graph",
+    "ogImage": "رابط صورة Open Graph",
+    "twitterTitle": "عنوان Twitter",
+    "twitterDescription": "وصف Twitter",
+    "canonical": "رابط canonical",
+    "preview": "معاينة البحث"
+  },
+  "global": {
+    "header": "الترويسة",
+    "footer": "التذييل",
+    "announcement_bar": "شريط إعلان",
+    "sticky_buy_button": "زر شراء ثابت",
+    "floating_whatsapp": "واتساب عائم",
+    "textPlaceholder": "النص",
+    "urlPlaceholder": "الرابط",
+    "save": "حفظ"
+  },
+  "media": {
+    "search": "بحث",
+    "folderNamePrompt": "اسم المجلد",
+    "folders": "{count} مجلدات",
+    "empty": "لا وسائط بعد"
+  },
+  "sections": {
+    "hero": "Hero",
+    "features": "الميزات",
+    "benefits": "الفوائد",
+    "imageGallery": "معرض صور",
+    "video": "فيديو",
+    "testimonials": "آراء العملاء",
+    "beforeAfter": "قبل وبعد",
+    "faq": "الأسئلة الشائعة",
+    "pricing": "الأسعار",
+    "countdownTimer": "عدّ تنازلي",
+    "offer": "عرض",
+    "productInformation": "معلومات المنتج",
+    "productVariants": "المتغيرات",
+    "trustBadges": "شارات الثقة",
+    "guarantee": "الضمان",
+    "statistics": "إحصائيات",
+    "comparisonTable": "جدول مقارنة",
+    "cta": "دعوة للإجراء",
+    "newsletter": "النشرة",
+    "contact": "اتصل بنا",
+    "map": "خريطة",
+    "instagramFeed": "إنستغرام",
+    "tiktokFeed": "تيك توك",
+    "whatsappButton": "واتساب",
+    "footer": "تذييل",
+    "customHtml": "HTML مخصص",
+    "spacer": "مسافة",
+    "divider": "فاصل"
+  },
+  "templates": {
+    "productLanding": {
+      "name": "صفحة منتج",
+      "description": "Hero وتفاصيل وميزات وCTA."
+    },
+    "blackFriday": {
+      "name": "Black Friday",
+      "description": "عدّ تنازلي وعرض وأسعار."
+    },
+    "flashSale": {
+      "name": "تخفيض سريع",
+      "description": "تخطيط عاجل مع شارات ثقة."
+    },
+    "singleProduct": {
+      "name": "منتج واحد",
+      "description": "صفحة منتج مركّزة."
+    },
+    "multiProduct": {
+      "name": "منتجات متعددة",
+      "description": "معرض وشبكة ميزات."
+    },
+    "leadGeneration": {
+      "name": "جمع leads",
+      "description": "بريد مع فوائد وFAQ."
+    },
+    "comingSoon": {
+      "name": "قريباً",
+      "description": "عدّ تنازلي وتسجيل."
+    },
+    "thankYou": {
+      "name": "شكراً",
+      "description": "صفحة تأكيد."
+    }
+  },
+  "editor": {
+    "content": "المحتوى",
+    "noFields": "لا توجد حقول قابلة للتعديل في هذا القسم.",
+    "props": {
+      "headline": "العنوان",
+      "subheadline": "العنوان الفرعي",
+      "title": "العنوان",
+      "subtitle": "الوصف القصير",
+      "description": "الوصف",
+      "ctaLabel": "نص الزر",
+      "ctaUrl": "رابط الزر",
+      "imageUrl": "رابط الصورة",
+      "videoUrl": "رابط الفيديو",
+      "html": "HTML",
+      "alignment": "المحاذاة",
+      "columns": "الأعمدة",
+      "addItem": "إضافة عنصر",
+      "itemTitle": "عنوان العنصر",
+      "itemDescription": "وصف العنصر",
+      "icon": "الأيقونة",
+      "addImage": "إضافة صورة",
+      "altText": "النص البديل",
+      "caption": "التسمية التوضيحية",
+      "posterUrl": "رابط صورة المعاينة",
+      "autoplay": "تشغيل تلقائي",
+      "name": "الاسم",
+      "quote": "الاقتباس",
+      "rating": "التقييم",
+      "avatarUrl": "رابط الصورة الرمزية",
+      "beforeImage": "صورة قبل",
+      "afterImage": "صورة بعد",
+      "beforeLabel": "تسمية قبل",
+      "afterLabel": "تسمية بعد",
+      "question": "السؤال",
+      "answer": "الإجابة",
+      "addPlan": "إضافة باقة",
+      "planName": "اسم الباقة",
+      "price": "السعر",
+      "featuresList": "الميزات (كل ميزة في سطر)",
+      "highlighted": "مميز",
+      "endDate": "تاريخ الانتهاء",
+      "showDays": "إظهار الأيام",
+      "discountLabel": "تسمية الخصم",
+      "addVariant": "إضافة نوع",
+      "variantLabel": "تسمية النوع",
+      "variantValue": "قيمة النوع",
+      "addBadge": "إضافة شعار",
+      "label": "التسمية",
+      "addStat": "إضافة إحصائية",
+      "statValue": "القيمة",
+      "statLabel": "التسمية",
+      "tableHeaders": "عناوين الجدول (كل عنوان في سطر)",
+      "tableRows": "صفوف الجدول (كل صف في سطر)",
+      "buttonLabel": "نص الزر",
+      "placeholder": "نص توضيحي",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "showForm": "إظهار النموذج",
+      "embedUrl": "رابط التضمين",
+      "height": "الارتفاع",
+      "profileUrl": "رابط الملف الشخصي",
+      "embedHtml": "كود HTML للتضمين",
+      "message": "الرسالة",
+      "copyright": "نص حقوق النشر",
+      "addLink": "إضافة رابط",
+      "linkLabel": "تسمية الرابط",
+      "linkUrl": "رابط",
+      "dividerStyle": "نمط الفاصل",
+      "dividerSolid": "متصل",
+      "dividerDashed": "متقطع",
+      "dividerDotted": "منقط",
+      "dividerColor": "لون الفاصل"
+    },
+    "styles": {
+      "title": "الأنماط",
+      "breakpointHint": "تعديل الأنماط لمقاس {breakpoint}",
+      "spacing": "المسافات",
+      "paddingTop": "حشو علوي",
+      "paddingBottom": "حشو سفلي",
+      "paddingStart": "حشو البداية",
+      "paddingEnd": "حشو النهاية",
+      "marginTop": "هامش علوي",
+      "marginBottom": "هامش سفلي",
+      "background": "الخلفية",
+      "backgroundColor": "لون الخلفية",
+      "backgroundImage": "رابط صورة الخلفية",
+      "backgroundSize": "حجم الخلفية",
+      "backgroundPosition": "موضع الخلفية",
+      "overlayColor": "لون الطبقة الشفافة",
+      "overlayOpacity": "شفافية الطبقة",
+      "typography": "الخط",
+      "textColor": "لون النص",
+      "fontSize": "حجم الخط",
+      "fontWeight": "وزن الخط",
+      "textAlign": "محاذاة النص",
+      "alignStart": "البداية",
+      "alignCenter": "الوسط",
+      "alignEnd": "النهاية",
+      "border": "الحد",
+      "borderWidth": "عرض الحد",
+      "borderColor": "لون الحد",
+      "borderRadius": "الانحناء",
+      "boxShadow": "الظل",
+      "shadow": "الظل",
+      "visibility": "الظهور",
+      "hidden": "مخفي على هذا المقاس"
+    }
+  }
+}

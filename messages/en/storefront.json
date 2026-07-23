@@ -1,4 +1,109 @@
 {
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "main": "Store navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "search": "Search"
+  },
+  "home": {
+    "welcome": "Welcome to",
+    "subtitle": "Discover quality products with fast delivery across Algeria.",
+    "shopNow": "Shop now",
+    "collections": "Collections",
+    "allProducts": "All products",
+    "productsCount": "{count, plural, one {# product} other {# products}}",
+    "emptyTitle": "No products yet",
+    "emptyDescription": "This store is getting ready. Check back soon."
+  },
+  "collection": {
+    "emptyTitle": "No products in this collection",
+    "emptyDescription": "Products will appear here when they are added to this collection."
+  },
+  "product": {
+    "soldOut": "Sold out",
+    "details": "Product details"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search products and collections…",
+    "close": "Close search",
+    "noResults": "No results found",
+    "noResultsDescription": "Try different keywords or browse all products.",
+    "collection": "Collection",
+    "viewAll": "View all results",
+    "resultsFor": "Results for \"{query}\"",
+    "emptyQueryTitle": "Start searching",
+    "emptyQueryDescription": "Enter a product name, category, or collection to find what you need.",
+    "collectionsHeading": "Collections",
+    "productsHeading": "{count, plural, one {# product} other {# products}}"
+  },
+  "catalog": {
+    "sort": "Sort by",
+    "sortFeatured": "Featured",
+    "sortNewest": "Newest",
+    "sortPriceAsc": "Price: low to high",
+    "sortPriceDesc": "Price: high to low",
+    "sortName": "Name: A–Z",
+    "category": "Category",
+    "allCategories": "All categories",
+    "inStockOnly": "In stock only",
+    "onSaleOnly": "On sale only",
+    "results": "{count, plural, one {# result} other {# results}}",
+    "emptyTitle": "No matching products",
+    "emptyDescription": "Try adjusting your filters.",
+    "loadMore": "Load more"
+  },
+  "discovery": {
+    "newArrivals": "New arrivals",
+    "trending": "Trending now",
+    "related": "Related products",
+    "recommended": "Recommended for you",
+    "recentlyViewed": "Recently viewed"
+  },
+  "reviews": {
+    "title": "Customer reviews",
+    "verified": "Verified purchase",
+    "count": "{count, plural, one {# review} other {# reviews}}"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "subtitle": "Products you saved for later.",
+    "add": "Add to wishlist",
+    "remove": "Remove from wishlist",
+    "added": "Added to wishlist",
+    "removed": "Removed from wishlist",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyDescription": "Save products you love by tapping the heart icon."
+  },
+  "compare": {
+    "title": "Compare products",
+    "subtitle": "Compare up to 4 products side by side.",
+    "add": "Add to compare",
+    "added": "Added to compare",
+    "removed": "Removed from compare",
+    "full": "Compare list is full (max 4)",
+    "remove": "Remove from compare",
+    "price": "Price",
+    "category": "Category",
+    "brand": "Brand",
+    "emptyTitle": "Nothing to compare",
+    "emptyDescription": "Add products using the scale icon on product cards."
+  },
+  "quickView": {
+    "title": "Quick view",
+    "viewDetails": "View full details"
+  },
+  "quickBuy": {
+    "title": "Quick buy"
+  },
+  "footer": {
+    "tagline": "Premium shopping experience with cash on delivery.",
+    "shop": "Shop",
+    "copyright": "© {year} {storeName}. All rights reserved.",
+    "codOnly": "Cash on delivery available"
+  },
   "form": {
     "badge": "Complete your order",
     "title": "Order now",
@@ -47,6 +152,9 @@
     "store_unavailable": "This store is currently unavailable",
     "product_unavailable": "This product is unavailable",
     "create_failed": "Could not place your order. Please try again.",
-    "validation_failed": "Please check the form fields"
+    "validation_failed": "Please check the form fields",
+    "genericTitle": "Something went wrong",
+    "genericDescription": "We could not load this content. Please try again.",
+    "retry": "Try again"
   }
 }

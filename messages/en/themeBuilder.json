@@ -1,0 +1,288 @@
+{
+  "manager": {
+    "title": "Theme Builder",
+    "subtitle": "Customize your store appearance without writing code.",
+    "free": "Free",
+    "active": "Active",
+    "system": "Built-in",
+    "customize": "Customize",
+    "activate": "Activate",
+    "preview": "Preview",
+    "export": "Export",
+    "import": "Import",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "createNew": "Create new theme",
+    "moreActions": "More actions",
+    "customDescription": "Custom theme configuration",
+    "activateSuccess": "Theme activated successfully",
+    "createSuccess": "Theme created successfully",
+    "duplicateSuccess": "Theme duplicated successfully",
+    "deleteSuccess": "Theme deleted successfully",
+    "exportSuccess": "Theme exported successfully",
+    "importSuccess": "Theme imported successfully"
+  },
+  "presets": {
+    "default": {
+      "name": "WinMax Default",
+      "description": "Clean, modern design for every store."
+    },
+    "modern": {
+      "name": "Modern",
+      "description": "Bold blue accents with a contemporary feel."
+    },
+    "minimal": {
+      "name": "Minimal",
+      "description": "Product-focused with a calm layout."
+    },
+    "luxury": {
+      "name": "Luxury",
+      "description": "Elegant serif typography and gold accents."
+    },
+    "fashion": {
+      "name": "Fashion",
+      "description": "Editorial style for apparel and accessories."
+    },
+    "electronics": {
+      "name": "Electronics",
+      "description": "Tech-forward cyan palette and sharp layout."
+    },
+    "home": {
+      "name": "Home",
+      "description": "Warm greens for home and lifestyle products."
+    },
+    "beauty": {
+      "name": "Beauty",
+      "description": "Soft pinks and elegant typography."
+    },
+    "kids": {
+      "name": "Kids",
+      "description": "Playful purple tones and rounded shapes."
+    }
+  },
+  "customizer": {
+    "back": "Back to themes",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "unsaved": "Unsaved changes",
+    "allSaved": "All changes saved",
+    "leftSidebar": "Theme settings",
+    "rightSidebar": "Section settings",
+    "viewport": {
+      "label": "Preview viewport",
+      "desktop": "Desktop preview",
+      "tablet": "Tablet preview",
+      "mobile": "Mobile preview"
+    },
+    "nav": {
+      "branding": "Branding",
+      "colors": "Colors",
+      "typography": "Typography",
+      "buttons": "Buttons",
+      "header": "Header",
+      "footer": "Footer",
+      "navigation": "Navigation",
+      "productCard": "Product cards",
+      "announcementBar": "Announcement bar",
+      "blog": "Blog",
+      "checkout": "Checkout",
+      "animations": "Animations",
+      "customCss": "Custom CSS",
+      "customJs": "Custom JavaScript"
+    },
+    "sections": {
+      "branding": {
+        "title": "Branding",
+        "logo": "Logo",
+        "favicon": "Favicon",
+        "storeIcon": "Store icon",
+        "loadingLogo": "Loading screen logo",
+        "browserColor": "Browser theme color",
+        "upload": "Upload",
+        "removeImage": "Remove image"
+      },
+      "colors": {
+        "title": "Colors",
+        "mode": "Color mode",
+        "contrast": "Text contrast ratio",
+        "modes": {
+          "light": "Light",
+          "dark": "Dark",
+          "system": "System"
+        },
+        "palette": {
+          "primary": "Primary",
+          "secondary": "Secondary",
+          "accent": "Accent",
+          "background": "Background",
+          "surface": "Surface",
+          "card": "Card",
+          "border": "Border",
+          "text": "Text",
+          "mutedText": "Muted text",
+          "success": "Success",
+          "warning": "Warning",
+          "error": "Error",
+          "info": "Info"
+        }
+      },
+      "typography": {
+        "title": "Typography",
+        "headingFont": "Heading font",
+        "bodyFont": "Body font",
+        "buttonFont": "Button font",
+        "rtlFont": "RTL font override",
+        "baseSize": "Base font size",
+        "lineHeight": "Line height",
+        "letterSpacing": "Letter spacing"
+      },
+      "buttons": {
+        "title": "Buttons",
+        "borderRadius": "Border radius",
+        "hoverAnimation": "Hover animation",
+        "focusRing": "Focus ring width",
+        "animations": {
+          "none": "None",
+          "lift": "Lift",
+          "glow": "Glow",
+          "scale": "Scale"
+        }
+      },
+      "header": {
+        "title": "Header",
+        "logoPosition": "Logo position",
+        "menuPosition": "Menu position",
+        "search": "Search",
+        "wishlist": "Wishlist",
+        "cart": "Cart",
+        "account": "Account",
+        "languageSwitcher": "Language switcher",
+        "currencySwitcher": "Currency switcher",
+        "sticky": "Sticky header",
+        "transparent": "Transparent header",
+        "height": "Header height",
+        "positions": {
+          "left": "Left",
+          "center": "Center",
+          "right": "Right"
+        }
+      },
+      "footer": {
+        "title": "Footer",
+        "newsletter": "Newsletter signup",
+        "socialLinks": "Social links",
+        "paymentIcons": "Payment icons",
+        "backgroundColor": "Background color"
+      },
+      "navigation": {
+        "title": "Navigation",
+        "desktopStyle": "Desktop menu style",
+        "mobileStyle": "Mobile menu style",
+        "activeState": "Active state",
+        "icons": "Show icons",
+        "megaMenu": "Mega menu",
+        "megaMenuHint": "Future-ready — mega menu support coming soon",
+        "styles": {
+          "horizontal": "Horizontal",
+          "centered": "Centered",
+          "split": "Split",
+          "drawer": "Drawer",
+          "fullscreen": "Fullscreen"
+        },
+        "active": {
+          "underline": "Underline",
+          "pill": "Pill",
+          "bold": "Bold"
+        }
+      },
+      "productCard": {
+        "title": "Product cards",
+        "imageRatio": "Image ratio",
+        "hoverEffect": "Hover effect",
+        "borderRadius": "Border radius",
+        "saleBadge": "Sale badge",
+        "discountBadge": "Discount badge",
+        "quickView": "Quick view",
+        "addToCart": "Add to cart button",
+        "wishlist": "Wishlist button",
+        "rating": "Rating",
+        "stockStatus": "Stock status",
+        "effects": {
+          "none": "None",
+          "lift": "Lift",
+          "zoom": "Zoom",
+          "overlay": "Overlay"
+        }
+      },
+      "announcementBar": {
+        "title": "Announcement bar",
+        "enabled": "Show announcement bar",
+        "text": "Announcement text",
+        "dismissible": "Allow dismiss"
+      },
+      "blog": {
+        "title": "Blog",
+        "enabled": "Enable blog section",
+        "layout": "Layout",
+        "layouts": {
+          "grid": "Grid",
+          "list": "List"
+        }
+      },
+      "checkout": {
+        "title": "Checkout styles",
+        "layout": "Layout",
+        "trustBadges": "Trust badges",
+        "layouts": {
+          "single": "Single page",
+          "multiStep": "Multi-step"
+        }
+      },
+      "animations": {
+        "title": "Animations",
+        "pageTransition": "Page transition",
+        "cardAnimation": "Card animation",
+        "hoverEffects": "Hover effects",
+        "reducedMotion": "Respect reduced motion",
+        "types": {
+          "none": "None",
+          "fade": "Fade",
+          "slide": "Slide",
+          "scale": "Scale",
+          "fadeUp": "Fade up",
+          "stagger": "Stagger"
+        }
+      },
+      "customCss": {
+        "title": "Custom CSS",
+        "hint": "Use theme CSS variables like var(--theme-primary). Unsafe patterns are blocked."
+      },
+      "customJs": {
+        "title": "Custom JavaScript",
+        "hint": "Optional. Restricted for security — eval, fetch, and storage access are blocked."
+      }
+    }
+  },
+  "errors": {
+    "authRequired": "Please sign in to continue.",
+    "storeNotFound": "Store not found.",
+    "themeNotFound": "Theme not found.",
+    "saveFailed": "Failed to save theme.",
+    "deleteFailed": "Failed to delete theme.",
+    "activateFailed": "Failed to activate theme.",
+    "duplicateFailed": "Failed to duplicate theme.",
+    "importFailed": "Failed to import theme.",
+    "exportFailed": "Failed to export theme.",
+    "invalidConfig": "Invalid theme configuration.",
+    "cssTooLong": "Custom CSS exceeds the maximum length.",
+    "cssUnsafe": "Custom CSS contains unsafe patterns.",
+    "jsTooLong": "Custom JavaScript exceeds the maximum length.",
+    "jsUnsafe": "Custom JavaScript contains restricted patterns.",
+    "slugTaken": "A theme with this name already exists.",
+    "cannotDeleteSystem": "Built-in themes cannot be deleted.",
+    "cannotDeleteActive": "Cannot delete the active theme.",
+    "invalidImport": "Invalid theme import file.",
+    "generic": "Something went wrong. Please try again."
+  }
+}

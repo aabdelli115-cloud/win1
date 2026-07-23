@@ -5,7 +5,7 @@ import type { Database } from "@/infrastructure/supabase/database.types";
 
 export type StoreBySlug = Pick<
   Database["public"]["Tables"]["stores"]["Row"],
-  "id" | "name" | "slug" | "status"
+  "id" | "name" | "slug" | "status" | "logo_url" | "description"
 >;
 
 export async function getStoreBySlug(
@@ -14,7 +14,7 @@ export async function getStoreBySlug(
 ): Promise<StoreBySlug | null> {
   const { data, error } = await supabase
     .from("stores")
-    .select("id, name, slug, status")
+    .select("id, name, slug, status, logo_url, description")
     .eq("slug", slug)
     .maybeSingle();
 

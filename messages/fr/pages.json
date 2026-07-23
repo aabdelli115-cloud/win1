@@ -1,0 +1,304 @@
+{
+  "title": "Pages de destination",
+  "subtitle": "Créez des pages à forte conversion par glisser-déposer.",
+  "createPage": "Créer une page",
+  "searchPlaceholder": "Rechercher des pages…",
+  "filters": {
+    "allStatuses": "Tous les statuts"
+  },
+  "status": {
+    "draft": "Brouillon",
+    "published": "Publiée",
+    "scheduled": "Planifiée",
+    "unpublished": "Dépubliée"
+  },
+  "table": {
+    "name": "Nom",
+    "slug": "Slug",
+    "status": "Statut",
+    "views": "Vues",
+    "createdAt": "Créée",
+    "updatedAt": "Modifiée",
+    "actions": "Actions"
+  },
+  "pagination": {
+    "showing": "{from}–{to} sur {total}",
+    "pageOf": "Page {page} sur {totalPages}",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "actions": {
+    "edit": "Modifier",
+    "preview": "Aperçu",
+    "publish": "Publier",
+    "draft": "Mettre en brouillon",
+    "duplicate": "Dupliquer",
+    "delete": "Supprimer"
+  },
+  "deleteDialog": {
+    "title": "Supprimer la page",
+    "description": "Supprimer « {name} » ? Action irréversible.",
+    "cancel": "Annuler",
+    "confirm": "Supprimer"
+  },
+  "empty": {
+    "title": "Aucune page pour l'instant",
+    "description": "Créez votre première page pour vendre avec des mises en page sur mesure."
+  },
+  "toast": {
+    "saved": "Brouillon enregistré",
+    "published": "Page publiée",
+    "drafted": "Passée en brouillon",
+    "duplicated": "Page dupliquée",
+    "deleted": "Page supprimée",
+    "restored": "Version restaurée",
+    "sectionSaved": "Section enregistrée",
+    "globalSaved": "Composant global enregistré",
+    "folderCreated": "Dossier créé",
+    "mediaUploaded": "Média téléversé",
+    "mediaDeleted": "Média supprimé"
+  },
+  "errors": {
+    "auth_required": "Connexion requise",
+    "store_not_found": "Boutique introuvable",
+    "invalid_input": "Saisie invalide",
+    "slug_conflict": "Slug déjà utilisé",
+    "not_found": "Page introuvable",
+    "unknown": "Une erreur est survenue"
+  },
+  "newPage": {
+    "title": "Créer une page",
+    "subtitle": "Partez d'un modèle ou d'une page vierge.",
+    "nameLabel": "Nom de la page",
+    "namePlaceholder": "Soldes d'été",
+    "create": "Créer"
+  },
+  "builder": {
+    "pageName": "Nom de la page",
+    "devices": {
+      "desktop": "Ordinateur",
+      "tablet": "Tablette",
+      "mobile": "Mobile"
+    },
+    "history": "Historique",
+    "saveDraft": "Enregistrer",
+    "properties": "Propriétés",
+    "pageSettings": "Paramètres",
+    "emptyCanvas": "Ajoutez des sections depuis le panneau gauche",
+    "saveAsReusable": "Enregistrer comme section",
+    "saveSectionPrompt": "Nom de la section",
+    "revisionHistory": "Historique des versions",
+    "noRevisions": "Aucune version",
+    "restore": "Restaurer",
+    "noSavedSections": "Aucune section enregistrée",
+    "tabs": {
+      "sections": "Sections",
+      "blocks": "Blocs",
+      "templates": "Modèles",
+      "saved": "Enregistrées",
+      "global": "Global",
+      "media": "Médias"
+    }
+  },
+  "seo": {
+    "slug": "Slug URL",
+    "metaTitle": "Titre meta",
+    "metaDescription": "Description meta",
+    "ogTitle": "Titre Open Graph",
+    "ogDescription": "Description Open Graph",
+    "ogImage": "Image Open Graph",
+    "twitterTitle": "Titre Twitter",
+    "twitterDescription": "Description Twitter",
+    "canonical": "URL canonique",
+    "preview": "Aperçu recherche"
+  },
+  "global": {
+    "header": "En-tête",
+    "footer": "Pied de page",
+    "announcement_bar": "Bandeau",
+    "sticky_buy_button": "Bouton d'achat fixe",
+    "floating_whatsapp": "WhatsApp flottant",
+    "textPlaceholder": "Texte",
+    "urlPlaceholder": "URL",
+    "save": "Enregistrer"
+  },
+  "media": {
+    "search": "Rechercher",
+    "folderNamePrompt": "Nom du dossier",
+    "folders": "{count} dossiers",
+    "empty": "Aucun média"
+  },
+  "sections": {
+    "hero": "Hero",
+    "features": "Fonctionnalités",
+    "benefits": "Avantages",
+    "imageGallery": "Galerie",
+    "video": "Vidéo",
+    "testimonials": "Témoignages",
+    "beforeAfter": "Avant / Après",
+    "faq": "FAQ",
+    "pricing": "Tarifs",
+    "countdownTimer": "Compte à rebours",
+    "offer": "Offre",
+    "productInformation": "Fiche produit",
+    "productVariants": "Variantes",
+    "trustBadges": "Badges confiance",
+    "guarantee": "Garantie",
+    "statistics": "Statistiques",
+    "comparisonTable": "Comparatif",
+    "cta": "Appel à l'action",
+    "newsletter": "Newsletter",
+    "contact": "Contact",
+    "map": "Carte",
+    "instagramFeed": "Instagram",
+    "tiktokFeed": "TikTok",
+    "whatsappButton": "WhatsApp",
+    "footer": "Pied de page",
+    "customHtml": "HTML personnalisé",
+    "spacer": "Espacement",
+    "divider": "Séparateur"
+  },
+  "templates": {
+    "productLanding": {
+      "name": "Landing produit",
+      "description": "Hero, fiche, fonctionnalités et CTA."
+    },
+    "blackFriday": {
+      "name": "Black Friday",
+      "description": "Compte à rebours, offre et tarifs."
+    },
+    "flashSale": {
+      "name": "Vente flash",
+      "description": "Mise en page urgente avec badges."
+    },
+    "singleProduct": {
+      "name": "Produit unique",
+      "description": "Page produit focalisée."
+    },
+    "multiProduct": {
+      "name": "Multi produits",
+      "description": "Galerie et grille de fonctionnalités."
+    },
+    "leadGeneration": {
+      "name": "Génération de leads",
+      "description": "Emails avec avantages et FAQ."
+    },
+    "comingSoon": {
+      "name": "Bientôt disponible",
+      "description": "Compte à rebours et inscription."
+    },
+    "thankYou": {
+      "name": "Merci",
+      "description": "Page de confirmation."
+    }
+  },
+  "editor": {
+    "content": "Contenu",
+    "noFields": "Cette section n'a aucun champ modifiable.",
+    "props": {
+      "headline": "Titre",
+      "subheadline": "Sous-titre",
+      "title": "Titre",
+      "subtitle": "Sous-titre",
+      "description": "Description",
+      "ctaLabel": "Libellé du bouton",
+      "ctaUrl": "URL du bouton",
+      "imageUrl": "URL de l'image",
+      "videoUrl": "URL vidéo",
+      "html": "HTML",
+      "alignment": "Alignement",
+      "columns": "Colonnes",
+      "addItem": "Ajouter un élément",
+      "itemTitle": "Titre de l'élément",
+      "itemDescription": "Description de l'élément",
+      "icon": "Icône",
+      "addImage": "Ajouter une image",
+      "altText": "Texte alternatif",
+      "caption": "Légende",
+      "posterUrl": "URL de l'image d'aperçu",
+      "autoplay": "Lecture automatique",
+      "name": "Nom",
+      "quote": "Citation",
+      "rating": "Note",
+      "avatarUrl": "URL de l'avatar",
+      "beforeImage": "Image avant",
+      "afterImage": "Image après",
+      "beforeLabel": "Libellé avant",
+      "afterLabel": "Libellé après",
+      "question": "Question",
+      "answer": "Réponse",
+      "addPlan": "Ajouter une offre",
+      "planName": "Nom de l'offre",
+      "price": "Prix",
+      "featuresList": "Fonctionnalités (une par ligne)",
+      "highlighted": "Mis en avant",
+      "endDate": "Date de fin",
+      "showDays": "Afficher les jours",
+      "discountLabel": "Libellé de la remise",
+      "addVariant": "Ajouter une variante",
+      "variantLabel": "Libellé de la variante",
+      "variantValue": "Valeur de la variante",
+      "addBadge": "Ajouter un badge",
+      "label": "Libellé",
+      "addStat": "Ajouter une statistique",
+      "statValue": "Valeur",
+      "statLabel": "Libellé",
+      "tableHeaders": "En-têtes du tableau (une par ligne)",
+      "tableRows": "Lignes du tableau (une par ligne)",
+      "buttonLabel": "Libellé du bouton",
+      "placeholder": "Texte indicatif",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "showForm": "Afficher le formulaire",
+      "embedUrl": "URL d'intégration",
+      "height": "Hauteur",
+      "profileUrl": "URL du profil",
+      "embedHtml": "HTML d'intégration",
+      "message": "Message",
+      "copyright": "Texte de copyright",
+      "addLink": "Ajouter un lien",
+      "linkLabel": "Libellé du lien",
+      "linkUrl": "URL du lien",
+      "dividerStyle": "Style du séparateur",
+      "dividerSolid": "Plein",
+      "dividerDashed": "Tirets",
+      "dividerDotted": "Pointillés",
+      "dividerColor": "Couleur du séparateur"
+    },
+    "styles": {
+      "title": "Styles",
+      "breakpointHint": "Modification des styles pour le format {breakpoint}",
+      "spacing": "Espacement",
+      "paddingTop": "Marge haute",
+      "paddingBottom": "Marge basse",
+      "paddingStart": "Marge de début",
+      "paddingEnd": "Marge de fin",
+      "marginTop": "Marge extérieure haute",
+      "marginBottom": "Marge extérieure basse",
+      "background": "Arrière-plan",
+      "backgroundColor": "Couleur de fond",
+      "backgroundImage": "URL de l'image de fond",
+      "backgroundSize": "Taille de fond",
+      "backgroundPosition": "Position du fond",
+      "overlayColor": "Couleur du calque",
+      "overlayOpacity": "Opacité du calque",
+      "typography": "Typographie",
+      "textColor": "Couleur du texte",
+      "fontSize": "Taille",
+      "fontWeight": "Épaisseur",
+      "textAlign": "Alignement du texte",
+      "alignStart": "Début",
+      "alignCenter": "Centre",
+      "alignEnd": "Fin",
+      "border": "Bordure",
+      "borderWidth": "Épaisseur de bordure",
+      "borderColor": "Couleur de bordure",
+      "borderRadius": "Rayon",
+      "boxShadow": "Ombre",
+      "shadow": "Ombre",
+      "visibility": "Visibilité",
+      "hidden": "Masqué sur ce format"
+    }
+  }
+}

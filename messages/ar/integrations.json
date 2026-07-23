@@ -1,0 +1,330 @@
+{
+  "nav": {
+    "label": "تنقل التكاملات",
+    "home": "كل التكاملات",
+    "webhooks": "Webhooks",
+    "apiKeys": "مفاتيح API",
+    "sync": "مركز المزامنة",
+    "logs": "السجلات"
+  },
+  "home": {
+    "title": "التكاملات",
+    "subtitle": "اربط أدوات التسويق والتحليلات والرسائل والخدمات الخارجية من مكان واحد.",
+    "searchPlaceholder": "ابحث في التكاملات...",
+    "developerTools": "أدوات المطور",
+    "webhooksHint": "Webhooks صادرة وواردة مع سجلات التسليم",
+    "apiKeysHint": "إنشاء وإدارة مفاتيح API بصلاحيات محددة",
+    "emptyTitle": "لا توجد تكاملات مطابقة",
+    "emptyDescription": "جرّب كلمة بحث أو فئة مختلفة.",
+    "stats": {
+      "connected": "متصل",
+      "webhooks": "Webhooks",
+      "apiKeys": "مفاتيح API نشطة"
+    }
+  },
+  "categories": {
+    "all": "الكل",
+    "advertising": "الإعلانات",
+    "analytics": "التحليلات",
+    "data": "البيانات",
+    "messaging": "الرسائل",
+    "developer": "المطور"
+  },
+  "status": {
+    "disconnected": "غير متصل",
+    "connected": "متصل",
+    "error": "خطأ",
+    "pending": "قيد الانتظار"
+  },
+  "health": {
+    "healthy": "سليم",
+    "degraded": "متدهور",
+    "unhealthy": "غير سليم",
+    "unknown": "غير معروف"
+  },
+  "card": {
+    "actions": "إجراءات",
+    "configure": "إعداد",
+    "connect": "ربط",
+    "enable": "تفعيل التكامل",
+    "remove": "إزالة",
+    "reconnect": "إعادة الربط",
+    "testConnection": "اختبار الاتصال",
+    "lastSync": "آخر مزامنة"
+  },
+  "config": {
+    "save": "حفظ",
+    "enabled": "تفعيل هذا التكامل",
+    "secretPlaceholder": "اتركه فارغاً للاحتفاظ بالسر الحالي",
+    "events": "الأحداث المدعومة",
+    "autoSync": "مزامنة تلقائية",
+    "autoSyncDescription": "تشغيل المزامنة في الخلفية حسب جدول",
+    "syncInterval": "فترة المزامنة (دقائق)",
+    "syncNow": "مزامنة الآن",
+    "testConnection": "اختبار الاتصال",
+    "testEmail": "بريد الاختبار",
+    "testPhone": "رقم الاختبار",
+    "sendTest": "إرسال اختبار"
+  },
+  "fields": {
+    "pixelId": "معرف Pixel",
+    "accessToken": "رمز الوصول",
+    "datasetId": "معرف Dataset",
+    "testEventCode": "رمز حدث الاختبار",
+    "autoEventMapping": "ربط الأحداث تلقائياً",
+    "measurementId": "معرف القياس",
+    "measurementIdPlaceholder": "G-XXXXXXXXXX",
+    "containerId": "معرف الحاوية",
+    "siteUrl": "رابط الموقع",
+    "verificationToken": "رمز التحقق",
+    "merchantId": "معرف التاجر",
+    "customerId": "معرف العميل",
+    "conversionId": "معرف التحويل",
+    "conversionLabel": "تسمية التحويل",
+    "projectId": "معرف المشروع",
+    "heatmapsEnabled": "تفعيل الخرائط الحرارية",
+    "sessionRecordingEnabled": "تفعيل تسجيل الجلسات",
+    "eventMapping": "ربط الأحداث (JSON)",
+    "spreadsheetId": "معرف جدول البيانات",
+    "worksheetName": "اسم ورقة العمل",
+    "exportOrders": "تصدير الطلبات",
+    "exportCustomers": "تصدير العملاء",
+    "exportProducts": "تصدير المنتجات",
+    "exportInventory": "تصدير المخزون",
+    "exportLeads": "تصدير العملاء المحتملين",
+    "smtpHost": "خادم SMTP",
+    "smtpPort": "منفذ SMTP",
+    "smtpUsername": "اسم مستخدم SMTP",
+    "password": "كلمة المرور",
+    "fromEmail": "البريد المرسل",
+    "fromName": "اسم المرسل",
+    "useTls": "استخدام TLS",
+    "apiKey": "مفتاح API",
+    "mailgunDomain": "نطاق Mailgun",
+    "accessKeyId": "معرف مفتاح الوصول",
+    "secretAccessKey": "المفتاح السري",
+    "awsRegion": "منطقة AWS",
+    "authToken": "رمز المصادقة",
+    "accountSid": "Account SID",
+    "fromNumber": "رقم الإرسال",
+    "phoneNumberId": "معرف رقم الهاتف",
+    "businessAccountId": "معرف حساب الأعمال",
+    "webhookVerifyToken": "رمز التحقق من Webhook"
+  },
+  "events": {
+    "purchase": "شراء",
+    "initiate_checkout": "بدء الدفع",
+    "add_to_cart": "إضافة للسلة",
+    "view_content": "عرض المحتوى",
+    "lead": "عميل محتمل",
+    "complete_registration": "إكمال التسجيل",
+    "custom": "أحداث مخصصة"
+  },
+  "providers": {
+    "meta_pixel": {
+      "name": "Meta Pixel",
+      "description": "تتبع التحويلات وتحسين حملات Meta الإعلانية."
+    },
+    "meta_conversions_api": {
+      "name": "Meta Conversions API",
+      "description": "تتبع الأحداث من الخادم مع Dataset ID ورمز الوصول."
+    },
+    "google_analytics_4": {
+      "name": "Google Analytics 4",
+      "description": "قياس الزيارات والتحويلات بمعرف GA4."
+    },
+    "google_tag_manager": {
+      "name": "Google Tag Manager",
+      "description": "إدارة وسوم التسويق دون تعديل الكود."
+    },
+    "google_search_console": {
+      "name": "Google Search Console",
+      "description": "مراقبة أداء البحث والتحقق من الملكية."
+    },
+    "google_merchant_center": {
+      "name": "Google Merchant Center",
+      "description": "مزامنة كatalog المنتجات مع Google Shopping."
+    },
+    "google_ads": {
+      "name": "Google Ads",
+      "description": "تتبع التحويلات لحملات Google Ads."
+    },
+    "microsoft_clarity": {
+      "name": "Microsoft Clarity",
+      "description": "خرائط حرارية وتسجيل جلسات لمتجرك."
+    },
+    "tiktok_pixel": {
+      "name": "TikTok Pixel",
+      "description": "تتبع أداء إعلانات TikTok والتحويلات."
+    },
+    "tiktok_events_api": {
+      "name": "TikTok Events API",
+      "description": "تتبع أحداث TikTok من الخادم برمز الوصول."
+    },
+    "snapchat_pixel": {
+      "name": "Snap Pixel",
+      "description": "تتبع تحويلات Snap مع ربط الأحداث."
+    },
+    "google_sheets": {
+      "name": "Google Sheets",
+      "description": "مزامنة الطلبات والعملاء والمنتجات والمخزون تلقائياً."
+    },
+    "email_smtp": {
+      "name": "SMTP",
+      "description": "إرسال البريد عبر خادم SMTP الخاص بك."
+    },
+    "email_resend": {
+      "name": "Resend",
+      "description": "واجهة بريد حديثة للرسائل المعاملاتية."
+    },
+    "email_mailgun": {
+      "name": "Mailgun",
+      "description": "تسليم بريد موثوق عبر Mailgun."
+    },
+    "email_sendgrid": {
+      "name": "SendGrid",
+      "description": "تكامل SendGrid للبريد."
+    },
+    "email_ses": {
+      "name": "Amazon SES",
+      "description": "بريد قابل للتوسع عبر Amazon SES."
+    },
+    "sms_twilio": {
+      "name": "Twilio SMS",
+      "description": "إرسال SMS للعملاء عبر Twilio."
+    },
+    "whatsapp_cloud": {
+      "name": "WhatsApp Cloud API",
+      "description": "رسائل WhatsApp Business مع التحقق من Webhook."
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "إنشاء webhooks صادرة وواردة مع توقيع وآلية إعادة المحاولة.",
+    "create": "إنشاء webhook",
+    "emptyTitle": "لا webhooks بعد",
+    "emptyDescription": "أنشئ webhooks لاستقبال أو إرسال أحداث المتجر.",
+    "enabled": "مفعّل",
+    "disabled": "معطّل",
+    "retry": "إعادة المحاولة",
+    "failedDeliveries": "عمليات تسليم فاشلة",
+    "secretLabel": "سر التوقيع (انسخه الآن — يُعرض مرة واحدة)",
+    "direction": {
+      "outgoing": "صادر",
+      "incoming": "وارد"
+    },
+    "form": {
+      "name": "اسم Webhook",
+      "url": "رابط الوجهة"
+    },
+    "table": {
+      "name": "الاسم",
+      "direction": "الاتجاه",
+      "url": "الرابط / المسار",
+      "status": "الحالة",
+      "lastTriggered": "آخر تشغيل",
+      "actions": "إجراءات",
+      "attempts": "المحاولات",
+      "error": "الخطأ"
+    }
+  },
+  "apiKeys": {
+    "title": "مفاتيح API",
+    "subtitle": "إنشاء مفاتيح API بصلاحيات محددة.",
+    "create": "إنشاء مفتاح",
+    "emptyTitle": "لا مفاتيح API بعد",
+    "emptyDescription": "أنشئ مفتاح API لربط الأدوات الخارجية بأمان.",
+    "revoked": "ملغى",
+    "copyOnce": "انسخ المفتاح الآن — لن يُعرض مرة أخرى",
+    "form": {
+      "name": "اسم المفتاح",
+      "permissions": "الصلاحيات"
+    },
+    "table": {
+      "name": "الاسم",
+      "prefix": "البادئة",
+      "permissions": "الصلاحيات",
+      "usage": "الاستخدام",
+      "expires": "الانتهاء",
+      "actions": "إجراءات"
+    }
+  },
+  "sync": {
+    "title": "مركز المزامنة",
+    "subtitle": "مزامنة يدوية وجداول تلقائية وسجل المزامنة.",
+    "manualSync": "مزامنة يدوية",
+    "history": "سجل المزامنة",
+    "lastSync": "آخر مزامنة",
+    "nextSync": "المزامنة القادمة",
+    "runNow": "تشغيل المزامنة",
+    "emptyTitle": "لا تكاملات مفعّلة",
+    "emptyDescription": "فعّل تكاملاً مع المزامنة التلقائية لإدارته هنا.",
+    "noHistory": "لا سجل مزامنة",
+    "noHistoryDescription": "ستظهر عمليات المزامنة بعد أول تشغيل.",
+    "status": {
+      "pending": "قيد الانتظار",
+      "running": "قيد التشغيل",
+      "completed": "مكتمل",
+      "failed": "فشل"
+    },
+    "trigger": {
+      "manual": "يدوي",
+      "auto": "تلقائي",
+      "retry": "إعادة"
+    },
+    "table": {
+      "provider": "التكامل",
+      "status": "الحالة",
+      "records": "السجلات",
+      "trigger": "المشغّل",
+      "started": "بدء"
+    }
+  },
+  "logs": {
+    "title": "سجلات التكامل",
+    "subtitle": "سجلات الاتصال والمزامنة والأخطاء وAPI وWebhooks.",
+    "searchPlaceholder": "ابحث في السجلات...",
+    "export": "تصدير CSV",
+    "emptyTitle": "لا سجلات بعد",
+    "emptyDescription": "ستظهر النشاطات عند ربط واستخدام التكاملات.",
+    "types": {
+      "all": "الكل",
+      "connection": "اتصال",
+      "sync": "مزامنة",
+      "error": "خطأ",
+      "api": "API",
+      "webhook": "Webhook"
+    },
+    "table": {
+      "time": "الوقت",
+      "type": "النوع",
+      "level": "المستوى",
+      "message": "الرسالة"
+    }
+  },
+  "toast": {
+    "success": "تم تنفيذ الإجراء",
+    "saved": "تم حفظ التكامل",
+    "testPassed": "نجح اختبار الاتصال",
+    "testEmailSent": "تم إرسال بريد الاختبار",
+    "testMessageSent": "تم التحقق من رسالة الاختبار",
+    "syncCompleted": "اكتملت المزامنة ({count} سجل)",
+    "webhookCreated": "تم إنشاء Webhook",
+    "apiKeyCreated": "تم إنشاء مفتاح API",
+    "keyRotated": "تم تدوير المفتاح",
+    "deleted": "تم الحذف",
+    "retryQueued": "تمت جدولة إعادة المحاولة",
+    "exported": "تم تصدير السجلات"
+  },
+  "errors": {
+    "auth_required": "يرجى تسجيل الدخول",
+    "store_not_found": "المتجر غير موجود",
+    "not_found": "التكامل غير موجود",
+    "validation_failed": "يرجى التحقق من المدخلات",
+    "save_failed": "تعذر حفظ التغييرات",
+    "delete_failed": "تعذر الحذف",
+    "test_failed": "فشل اختبار الاتصال",
+    "sync_failed": "فشلت المزامنة",
+    "encryption_unavailable": "التشفير غير مهيأ على الخادم"
+  }
+}

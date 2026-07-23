@@ -1,0 +1,288 @@
+{
+  "manager": {
+    "title": "منشئ القالب",
+    "subtitle": "خصص مظهر متجرك دون كتابة أي كود.",
+    "free": "مجاني",
+    "active": "نشط",
+    "system": "مدمج",
+    "customize": "تخصيص",
+    "activate": "تفعيل",
+    "preview": "معاينة",
+    "export": "تصدير",
+    "import": "استيراد",
+    "duplicate": "نسخ",
+    "delete": "حذف",
+    "createNew": "إنشاء قالب جديد",
+    "moreActions": "المزيد من الإجراءات",
+    "customDescription": "إعدادات قالب مخصصة",
+    "activateSuccess": "تم تفعيل القالب بنجاح",
+    "createSuccess": "تم إنشاء القالب بنجاح",
+    "duplicateSuccess": "تم نسخ القالب بنجاح",
+    "deleteSuccess": "تم حذف القالب بنجاح",
+    "exportSuccess": "تم تصدير القالب بنجاح",
+    "importSuccess": "تم استيراد القالب بنجاح"
+  },
+  "presets": {
+    "default": {
+      "name": "WinMax الافتراضي",
+      "description": "تصميم نظيف وعصري لكل متجر."
+    },
+    "modern": {
+      "name": "عصري",
+      "description": "لمسات زرقاء جريئة ومظهر معاصر."
+    },
+    "minimal": {
+      "name": "بسيط",
+      "description": "تركيز على المنتجات بتخطيط هادئ."
+    },
+    "luxury": {
+      "name": "فاخر",
+      "description": "خطوط serif أنيقة ولمسات ذهبية."
+    },
+    "fashion": {
+      "name": "أزياء",
+      "description": "أسلوب تحريري للملابس والإكسسوارات."
+    },
+    "electronics": {
+      "name": "إلكترونيات",
+      "description": "لوحة سماوية تقنية وتخطيط حاد."
+    },
+    "home": {
+      "name": "منزل",
+      "description": "أخضر دافئ لمنتجات المنزل ونمط الحياة."
+    },
+    "beauty": {
+      "name": "جمال",
+      "description": "وردي ناعم وخطوط أنيقة."
+    },
+    "kids": {
+      "name": "أطفال",
+      "description": "ألوان بنفسجية مرحة وأشكال مستديرة."
+    }
+  },
+  "customizer": {
+    "back": "العودة إلى القوالب",
+    "save": "حفظ",
+    "saving": "جاري الحفظ…",
+    "saved": "تم الحفظ",
+    "unsaved": "تغييرات غير محفوظة",
+    "allSaved": "تم حفظ جميع التغييرات",
+    "leftSidebar": "إعدادات القالب",
+    "rightSidebar": "إعدادات القسم",
+    "viewport": {
+      "label": "معاينة العرض",
+      "desktop": "معاينة سطح المكتب",
+      "tablet": "معاينة الجهاز اللوحي",
+      "mobile": "معاينة الجوال"
+    },
+    "nav": {
+      "branding": "الهوية البصرية",
+      "colors": "الألوان",
+      "typography": "الخطوط",
+      "buttons": "الأزرار",
+      "header": "الرأس",
+      "footer": "التذييل",
+      "navigation": "التنقل",
+      "productCard": "بطاقات المنتج",
+      "announcementBar": "شريط الإعلان",
+      "blog": "المدونة",
+      "checkout": "الدفع",
+      "animations": "الحركات",
+      "customCss": "CSS مخصص",
+      "customJs": "JavaScript مخصص"
+    },
+    "sections": {
+      "branding": {
+        "title": "الهوية البصرية",
+        "logo": "الشعار",
+        "favicon": "أيقونة المفضلة",
+        "storeIcon": "أيقونة المتجر",
+        "loadingLogo": "شعار شاشة التحميل",
+        "browserColor": "لون المتصفح",
+        "upload": "رفع",
+        "removeImage": "إزالة الصورة"
+      },
+      "colors": {
+        "title": "الألوان",
+        "mode": "وضع الألوان",
+        "contrast": "نسبة تباين النص",
+        "modes": {
+          "light": "فاتح",
+          "dark": "داكن",
+          "system": "النظام"
+        },
+        "palette": {
+          "primary": "أساسي",
+          "secondary": "ثانوي",
+          "accent": "تمييز",
+          "background": "الخلفية",
+          "surface": "السطح",
+          "card": "البطاقة",
+          "border": "الحد",
+          "text": "النص",
+          "mutedText": "نص خافت",
+          "success": "نجاح",
+          "warning": "تحذير",
+          "error": "خطأ",
+          "info": "معلومات"
+        }
+      },
+      "typography": {
+        "title": "الخطوط",
+        "headingFont": "خط العناوين",
+        "bodyFont": "خط النص",
+        "buttonFont": "خط الأزرار",
+        "rtlFont": "خط RTL",
+        "baseSize": "حجم الخط الأساسي",
+        "lineHeight": "ارتفاع السطر",
+        "letterSpacing": "تباعد الحروف"
+      },
+      "buttons": {
+        "title": "الأزرار",
+        "borderRadius": "انحناء الحواف",
+        "hoverAnimation": "حركة التمرير",
+        "focusRing": "حلقة التركيز",
+        "animations": {
+          "none": "بدون",
+          "lift": "رفع",
+          "glow": "توهج",
+          "scale": "تكبير"
+        }
+      },
+      "header": {
+        "title": "الرأس",
+        "logoPosition": "موضع الشعار",
+        "menuPosition": "موضع القائمة",
+        "search": "بحث",
+        "wishlist": "المفضلة",
+        "cart": "السلة",
+        "account": "الحساب",
+        "languageSwitcher": "مبدل اللغة",
+        "currencySwitcher": "مبدل العملة",
+        "sticky": "رأس ثابت",
+        "transparent": "رأس شفاف",
+        "height": "ارتفاع الرأس",
+        "positions": {
+          "left": "يسار",
+          "center": "وسط",
+          "right": "يمين"
+        }
+      },
+      "footer": {
+        "title": "التذييل",
+        "newsletter": "اشتراك النشرة",
+        "socialLinks": "روابط التواصل",
+        "paymentIcons": "أيقونات الدفع",
+        "backgroundColor": "لون الخلفية"
+      },
+      "navigation": {
+        "title": "التنقل",
+        "desktopStyle": "قائمة سطح المكتب",
+        "mobileStyle": "قائمة الجوال",
+        "activeState": "الحالة النشطة",
+        "icons": "إظهار الأيقونات",
+        "megaMenu": "قائمة ضخمة",
+        "megaMenuHint": "جاهز للمستقبل — دعم القائمة الضخمة قريباً",
+        "styles": {
+          "horizontal": "أفقي",
+          "centered": "متمركز",
+          "split": "مقسم",
+          "drawer": "درج",
+          "fullscreen": "ملء الشاشة"
+        },
+        "active": {
+          "underline": "تسطير",
+          "pill": "حبة",
+          "bold": "عريض"
+        }
+      },
+      "productCard": {
+        "title": "بطاقات المنتج",
+        "imageRatio": "نسبة الصورة",
+        "hoverEffect": "تأثير التمرير",
+        "borderRadius": "انحناء الحواف",
+        "saleBadge": "شارة التخفيض",
+        "discountBadge": "شارة الخصم",
+        "quickView": "معاينة سريعة",
+        "addToCart": "زر إضافة للسلة",
+        "wishlist": "زر المفضلة",
+        "rating": "التقييم",
+        "stockStatus": "حالة المخزون",
+        "effects": {
+          "none": "بدون",
+          "lift": "رفع",
+          "zoom": "تكبير",
+          "overlay": "تراكب"
+        }
+      },
+      "announcementBar": {
+        "title": "شريط الإعلان",
+        "enabled": "إظهار شريط الإعلان",
+        "text": "نص الإعلان",
+        "dismissible": "السماح بالإغلاق"
+      },
+      "blog": {
+        "title": "المدونة",
+        "enabled": "تفعيل قسم المدونة",
+        "layout": "التخطيط",
+        "layouts": {
+          "grid": "شبكة",
+          "list": "قائمة"
+        }
+      },
+      "checkout": {
+        "title": "أنماط الدفع",
+        "layout": "التخطيط",
+        "trustBadges": "شارات الثقة",
+        "layouts": {
+          "single": "صفحة واحدة",
+          "multiStep": "متعدد الخطوات"
+        }
+      },
+      "animations": {
+        "title": "الحركات",
+        "pageTransition": "انتقال الصفحة",
+        "cardAnimation": "حركة البطاقات",
+        "hoverEffects": "تأثيرات التمرير",
+        "reducedMotion": "احترام تقليل الحركة",
+        "types": {
+          "none": "بدون",
+          "fade": "تلاشي",
+          "slide": "انزلاق",
+          "scale": "تكبير",
+          "fadeUp": "تلاشي للأعلى",
+          "stagger": "متتابع"
+        }
+      },
+      "customCss": {
+        "title": "CSS مخصص",
+        "hint": "استخدم متغيرات CSS مثل var(--theme-primary). يتم حظر الأنماط غير الآمنة."
+      },
+      "customJs": {
+        "title": "JavaScript مخصص",
+        "hint": "اختياري. مقيد للأمان — eval و fetch والوصول للتخزين محظورة."
+      }
+    }
+  },
+  "errors": {
+    "authRequired": "يرجى تسجيل الدخول للمتابعة.",
+    "storeNotFound": "المتجر غير موجود.",
+    "themeNotFound": "القالب غير موجود.",
+    "saveFailed": "فشل حفظ القالب.",
+    "deleteFailed": "فشل حذف القالب.",
+    "activateFailed": "فشل تفعيل القالب.",
+    "duplicateFailed": "فشل نسخ القالب.",
+    "importFailed": "فشل استيراد القالب.",
+    "exportFailed": "فشل تصدير القالب.",
+    "invalidConfig": "إعدادات القالب غير صالحة.",
+    "cssTooLong": "CSS المخصص يتجاوز الحد الأقصى.",
+    "cssUnsafe": "CSS المخصص يحتوي على أنماط غير آمنة.",
+    "jsTooLong": "JavaScript المخصص يتجاوز الحد الأقصى.",
+    "jsUnsafe": "JavaScript المخصص يحتوي على أنماط محظورة.",
+    "slugTaken": "يوجد قالب بهذا الاسم بالفعل.",
+    "cannotDeleteSystem": "لا يمكن حذف القوالب المدمجة.",
+    "cannotDeleteActive": "لا يمكن حذف القالب النشط.",
+    "invalidImport": "ملف استيراد القالب غير صالح.",
+    "generic": "حدث خطأ. يرجى المحاولة مرة أخرى."
+  }
+}
