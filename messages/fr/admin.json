@@ -45,9 +45,15 @@
     "users": "Utilisateurs",
     "organizations": "Organisations",
     "billing": "Facturation",
+    "features": "Fonctionnalités",
+    "providers": "Fournisseurs",
+    "apps": "Applications marketplace",
+    "themes": "Thèmes",
+    "promotions": "Promotions",
     "system": "Paramètres globaux",
     "analytics": "Analytique",
     "audit": "Journal d'audit",
+    "monitoring": "Surveillance",
     "reports": "Signalements",
     "moderation": "Modération"
   }

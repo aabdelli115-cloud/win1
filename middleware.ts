@@ -61,8 +61,16 @@ export async function middleware(request: NextRequest) {
   }
 
   if (isAuthRoute(pathWithoutLocale) && user) {
+    const { data: profile } = await supabase
+      .from("profiles")
+      .select("role")
+      .eq("id", user.id)
+      .maybeSingle();
     const redirectUrl = request.nextUrl.clone();
-    redirectUrl.pathname = withLocalePath("/dashboard", locale);
+    redirectUrl.pathname = withLocalePath(
+      profile?.role === "admin" ? "/admin" : "/dashboard",
+      locale,
+    );
     redirectUrl.search = "";
 
     return copyResponseCookies(supabaseResponse, NextResponse.redirect(redirectUrl));

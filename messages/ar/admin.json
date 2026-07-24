@@ -45,9 +45,15 @@
     "users": "المستخدمون",
     "organizations": "المنظمات",
     "billing": "الفوترة",
+    "features": "أعلام الميزات",
+    "providers": "المزودون",
+    "apps": "تطبيقات المتجر",
+    "themes": "القوالب",
+    "promotions": "العروض",
     "system": "إعدادات المنصة",
     "analytics": "التحليلات",
     "audit": "سجل التدقيق",
+    "monitoring": "المراقبة",
     "reports": "البلاغات",
     "moderation": "الإشراف"
   }

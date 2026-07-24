@@ -45,9 +45,15 @@
     "users": "Users",
     "organizations": "Organizations",
     "billing": "Billing",
+    "features": "Feature flags",
+    "providers": "Providers",
+    "apps": "Marketplace apps",
+    "themes": "Themes",
+    "promotions": "Promotions",
     "system": "Global settings",
     "analytics": "Analytics",
     "audit": "Audit logs",
+    "monitoring": "Monitoring",
     "reports": "Reports",
     "moderation": "Moderation"
   }
